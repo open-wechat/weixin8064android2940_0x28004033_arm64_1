@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="lc">12dp</dimen>
+    <dimen name="af3">48dp</dimen>
+    <dimen name="af4">48dp</dimen>
+    <dimen name="af5">72dp</dimen>
+    <dimen name="a2x">70dp</dimen>
+    <dimen name="a2y">50dp</dimen>
+    <dimen name="a2z">20dp</dimen>
+    <dimen name="a31">37dp</dimen>
+    <dimen name="a32">24dp</dimen>
+    <dimen name="a33">12dp</dimen>
+    <dimen name="abm">130dp</dimen>
+</resources>

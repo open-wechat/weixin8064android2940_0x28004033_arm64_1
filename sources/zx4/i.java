@@ -1,0 +1,10 @@
+package zx4;
+
+/* loaded from: classes3.dex */
+public interface i {
+    long a();
+
+    int getType();
+
+    int priority();
+}

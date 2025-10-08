@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/nv5"
+    android:background="@color/a9e"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/r"
+        android:textStyle="bold"
+        android:textColor="@color/f5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/cz"
+        android:layout_marginTop="@dimen/db"
+        android:layout_marginRight="@dimen/cz"
+        android:layout_marginBottom="@dimen/cn"
+        android:text="@string/e81"/>
+</FrameLayout>

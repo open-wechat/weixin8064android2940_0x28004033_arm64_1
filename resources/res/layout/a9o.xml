@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    style="@style/n6">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        style="@style/ij">
+        <com.tencent.mm.plugin.exdevice.ui.ExdeviceConnectedRouterStateView
+            android:id="@+id/diy"
+            style="@style/fu"/>
+        <TextView
+            android:id="@+id/dix"
+            style="@style/ft"/>
+        <TextView
+            android:id="@+id/diz"
+            style="@style/fv"/>
+    </LinearLayout>
+</LinearLayout>

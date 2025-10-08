@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.wallet_core.ui.formview.WalletFormView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:wallet="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:background="@drawable/aw1"
+    android:paddingLeft="8dp"
+    android:paddingRight="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:minWidth="100dp"
+    android:hint="@string/g_q"
+    wallet:contentGravity="0x11"
+    wallet:contentTextColor="@color/a0c"
+    wallet:layoutRes="@layout/cbq"
+    wallet:titleText="@string/hpk"
+    wallet:typeface="1"
+    style="@style/sx"/>

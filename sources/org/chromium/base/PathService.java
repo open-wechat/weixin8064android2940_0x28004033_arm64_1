@@ -1,0 +1,20 @@
+package org.chromium.base;
+
+import org.chromium.base.annotations.JNINamespace;
+
+@JNINamespace("base::android")
+/* loaded from: classes15.dex */
+public abstract class PathService {
+    public static final int DIR_MODULE = 3;
+
+    public interface Natives {
+        void override(int i16, String str);
+    }
+
+    private PathService() {
+    }
+
+    public static void override(int i16, String str) {
+        PathServiceJni.get().override(i16, str);
+    }
+}

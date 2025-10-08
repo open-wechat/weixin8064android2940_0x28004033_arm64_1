@@ -1,0 +1,23 @@
+package com.tencent.mm.pluginsdk.ui.chat;
+
+import android.animation.ValueAnimator;
+import android.view.ViewGroup;
+
+/* loaded from: classes6.dex */
+public class d4 implements ValueAnimator.AnimatorUpdateListener {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ ChatFooter f179970d;
+
+    public d4(ChatFooter chatFooter) {
+        this.f179970d = chatFooter;
+    }
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public void onAnimationUpdate(ValueAnimator valueAnimator) {
+        int iIntValue = ((Integer) valueAnimator.getAnimatedValue()).intValue();
+        ChatFooter chatFooter = this.f179970d;
+        ((ViewGroup.MarginLayoutParams) chatFooter.C3.getLayoutParams()).width = iIntValue;
+        chatFooter.C3.requestLayout();
+    }
+}

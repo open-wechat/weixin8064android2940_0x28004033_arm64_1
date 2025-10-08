@@ -1,0 +1,53 @@
+package d80;
+
+import java.util.Collections;
+
+/* loaded from: classes4.dex */
+public enum m2 implements zq.q {
+    INSTANCE;
+
+
+    /* renamed from: d */
+    public volatile Object f208893d = null;
+
+    m2() {
+    }
+
+    @Override // zq.q
+    public Object get() {
+        Object l2Var = this.f208893d;
+        if (l2Var == null) {
+            synchronized (this) {
+                l2Var = this.f208893d;
+                if (l2Var == null) {
+                    l2Var = new l2();
+                    this.f208893d = l2Var;
+                }
+            }
+        }
+        return (l2) l2Var;
+    }
+
+    @Override // zq.q
+    public Object getQualifierAttribute(String str) {
+        str.getClass();
+        switch (str) {
+        }
+        return Collections.EMPTY_LIST;
+    }
+
+    @Override // zq.q
+    public boolean hasKey(Object obj) {
+        return false;
+    }
+
+    @Override // zq.q
+    public boolean hasNoKeys() {
+        return true;
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return "provider ".concat(l2.class.getName());
+    }
+}

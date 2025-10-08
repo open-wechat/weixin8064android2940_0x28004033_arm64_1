@@ -1,0 +1,12 @@
+package fj1;
+
+import android.content.Context;
+
+@cv4.b
+/* loaded from: classes5.dex */
+public class n0 extends bv4.w {
+    @Override // bv4.w
+    public void onCreate(Context context) {
+        super.onCreate(context);
+    }
+}

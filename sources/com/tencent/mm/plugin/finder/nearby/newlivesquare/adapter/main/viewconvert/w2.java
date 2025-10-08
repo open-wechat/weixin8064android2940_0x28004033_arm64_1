@@ -1,0 +1,53 @@
+package com.tencent.mm.plugin.finder.nearby.newlivesquare.adapter.main.viewconvert;
+
+import android.content.Context;
+import com.tencent.mm.ui.MMActivity;
+import wq4.gl1;
+import wq4.h40;
+
+/* loaded from: classes2.dex */
+public final class w2 implements a65.a {
+
+    /* renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ String f115047a;
+
+    /* renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ String f115048b;
+
+    /* renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ Context f115049c;
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ b3 f115050d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ String f115051e;
+
+    public w2(String str, String str2, Context context, b3 b3Var, String str3) {
+        this.f115047a = str;
+        this.f115048b = str2;
+        this.f115049c = context;
+        this.f115050d = b3Var;
+        this.f115051e = str3;
+    }
+
+    @Override // a65.a
+    public Object call(Object obj) {
+        com.tencent.mm.modelbase.f fVar = (com.tencent.mm.modelbase.f) obj;
+        if (fVar.f66520a == 0 && fVar.f66521b == 0) {
+            h40 h40Var = (h40) ((gl1) fVar.f66523d).getCustom(1);
+            boolean z16 = h40Var != null ? h40Var.getBoolean(6) : false;
+            if (!z16) {
+                com.tencent.mm.sdk.platformtools.m2.j("NoticeOfSpecialColumnConvert", "ticket hasReceived: " + z16, null);
+                ma5.g gVarJ = new g32.t1(this.f115047a, null, null, 0L, 0L, this.f115048b, 1, false, 158, null).j();
+                Context context = this.f115049c;
+                gVarJ.K(new v2(context, this.f115050d, this.f115051e));
+                kotlin.jvm.internal.o.e(context, "null cannot be cast to non-null type com.tencent.mm.ui.MMActivity");
+                gVarJ.m((MMActivity) context);
+            }
+        } else {
+            com.tencent.mm.sdk.platformtools.m2.j("NoticeOfSpecialColumnConvert", "Cgi getConcertTicket failed errType: " + fVar.f66520a + ", errMsg: " + fVar.f66522c + ", errCode: " + fVar.f66521b, null);
+        }
+        return oh5.f0.f319900a;
+    }
+}

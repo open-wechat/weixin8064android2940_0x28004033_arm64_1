@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" style="@style/yu">
+    <com.tencent.mm.ui.chatting.view.AlphaGradientTextView
+        android:textStyle="bold"
+        android:id="@+id/rte"
+        style="@style/yv"/>
+    <View
+        android:id="@+id/u3z"
+        android:background="@color/tk"
+        android:layout_width="1px"
+        android:layout_height="10dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginHorizontal="8dp"/>
+    <com.tencent.mm.ui.chatting.view.AlphaGradientTextView
+        android:ellipsize="end"
+        android:id="@+id/thk"
+        android:maxLines="1"
+        style="@style/yv"/>
+    <com.tencent.mm.ui.chatting.view.AlphaGradientTextView
+        android:id="@+id/tho"
+        android:visibility="gone"
+        android:text="@string/o1k"
+        style="@style/yv"/>
+</merge>

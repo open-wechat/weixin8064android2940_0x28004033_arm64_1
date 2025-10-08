@@ -1,0 +1,38 @@
+package com.tencent.mm.plugin.setting.ui.setting;
+
+import android.app.ProgressDialog;
+
+/* loaded from: classes9.dex */
+public class in implements com.tencent.mm.sdk.platformtools.d4 {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ com.tencent.mm.modelsimple.w0 f151675d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ SettingsUI f151676e;
+
+    public in(SettingsUI settingsUI, com.tencent.mm.modelsimple.w0 w0Var) {
+        this.f151676e = settingsUI;
+        this.f151675d = w0Var;
+    }
+
+    @Override // com.tencent.mm.sdk.platformtools.d4
+    public boolean onTimerExpired() {
+        rg0.j1.d().d(this.f151675d);
+        com.tencent.mm.modelbase.s1 s1VarD = rg0.j1.d();
+        SettingsUI settingsUI = this.f151676e;
+        s1VarD.s(255, settingsUI.f151336p);
+        settingsUI.f151336p = null;
+        com.tencent.mm.sdk.platformtools.e4 e4Var = settingsUI.f151334n;
+        if (e4Var != null) {
+            e4Var.d();
+            settingsUI.f151334n = null;
+        }
+        ProgressDialog progressDialog = settingsUI.f151330g;
+        if (progressDialog != null) {
+            progressDialog.cancel();
+        }
+        SettingsUI.M6(settingsUI);
+        return false;
+    }
+}

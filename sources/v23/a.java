@@ -1,0 +1,35 @@
+package v23;
+
+import android.text.TextUtils;
+import com.tencent.mm.plugin.appbrand.jsapi.f;
+import com.tencent.mm.plugin.appbrand.jsapi.l;
+import com.tencent.mm.plugin.magicbrush.MBAppBrandAdaptor;
+import com.tencent.mm.sdk.platformtools.m2;
+import com.tencent.mm.sdk.platformtools.z;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* loaded from: classes8.dex */
+public class a extends f {
+    public static final int CTRL_INDEX = -2;
+    public static final String NAME = "finishLoading";
+
+    @Override // com.tencent.mm.plugin.appbrand.jsapi.f
+    public void A(l lVar, JSONObject jSONObject, int i16) throws JSONException {
+        MBAppBrandAdaptor mBAppBrandAdaptor = (MBAppBrandAdaptor) lVar;
+        m2.j("MicroMsg.JsApiFinishLoading", "[mb] finish loading.", null);
+        mBAppBrandAdaptor.getFileSystem().release();
+        String str = TextUtils.isEmpty(null) ? "ok" : null;
+        if (str == null) {
+            str = "";
+        }
+        String str2 = z.f182616a;
+        JSONObject jSONObject2 = new JSONObject();
+        try {
+            jSONObject2.put("errno", 0);
+        } catch (Exception e16) {
+            m2.e("MicroMsg.AppBrandJsApi", "makeReturnJson with JSONObject, put errno, e=%s", e16);
+        }
+        mBAppBrandAdaptor.a(i16, u(str, jSONObject2));
+    }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/n6">
+    <LinearLayout style="@style/ij">
+        <EditText
+            android:id="@+id/aim"
+            android:hint="@string/aij"
+            android:inputType="number"
+            style="@style/jq"/>
+        <View style="@style/jm"/>
+        <EditText
+            android:id="@+id/ail"
+            android:hint="@string/aii"
+            style="@style/jp"/>
+    </LinearLayout>
+</LinearLayout>

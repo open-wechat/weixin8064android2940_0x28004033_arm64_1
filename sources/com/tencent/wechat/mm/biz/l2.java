@@ -1,0 +1,69 @@
+package com.tencent.wechat.mm.biz;
+
+import java.util.LinkedList;
+
+/* loaded from: classes8.dex */
+public class l2 extends com.tencent.mm.protobuf.f {
+
+    /* renamed from: e */
+    public static final l2 f203292e = new l2();
+
+    /* renamed from: d */
+    public final LinkedList f203293d = new LinkedList();
+
+    @Override // com.tencent.mm.protobuf.f
+    public boolean compareContent(com.tencent.mm.protobuf.f fVar) {
+        return fVar != null && (fVar instanceof l2) && oy0.f.a(this.f203293d, ((l2) fVar).f203293d);
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public com.tencent.mm.protobuf.f newInstance() {
+        return new l2();
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public final int op(int i16, Object... objArr) {
+        LinkedList linkedList = this.f203293d;
+        if (i16 == 0) {
+            ((ll5.a) objArr[0]).g(1, 8, linkedList);
+            return 0;
+        }
+        if (i16 == 1) {
+            return gl5.a.g(1, 8, linkedList) + 0;
+        }
+        if (i16 == 2) {
+            linkedList.clear();
+            hl5.a aVar = new hl5.a((byte[]) objArr[0], com.tencent.mm.protobuf.f.unknownTagHandler);
+            for (int nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar); nextFieldNumber > 0; nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar)) {
+                if (!super.populateBuilderWithField(aVar, this, nextFieldNumber)) {
+                    aVar.b();
+                }
+            }
+            return 0;
+        }
+        if (i16 != 3) {
+            return -1;
+        }
+        hl5.a aVar2 = (hl5.a) objArr[0];
+        int iIntValue = ((Integer) objArr[2]).intValue();
+        if (iIntValue != 1) {
+            return -1;
+        }
+        LinkedList linkedListJ = aVar2.j(iIntValue);
+        int size = linkedListJ.size();
+        for (int i17 = 0; i17 < size; i17++) {
+            byte[] bArr = (byte[]) linkedListJ.get(i17);
+            k2 k2Var = new k2();
+            if (bArr != null && bArr.length > 0) {
+                k2Var.parseFrom(bArr);
+            }
+            linkedList.add(k2Var);
+        }
+        return 0;
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public com.tencent.mm.protobuf.f parseFrom(byte[] bArr) {
+        return (l2) super.parseFrom(bArr);
+    }
+}

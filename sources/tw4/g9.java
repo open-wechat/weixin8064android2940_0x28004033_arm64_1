@@ -1,0 +1,27 @@
+package tw4;
+
+import android.view.View;
+import com.tencent.mm.ui.base.TalkRoomPopupNav;
+import java.util.ArrayList;
+
+/* loaded from: classes7.dex */
+public class g9 implements View.OnClickListener {
+
+    /* renamed from: d */
+    public final /* synthetic */ TalkRoomPopupNav f367643d;
+
+    public g9(TalkRoomPopupNav talkRoomPopupNav) {
+        this.f367643d = talkRoomPopupNav;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(view);
+        Object[] array = arrayList.toArray();
+        arrayList.clear();
+        ie0.a.b("com/tencent/mm/ui/base/TalkRoomPopupNav$4", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V", this, array);
+        this.f367643d.k(300L);
+        ie0.a.h(this, "com/tencent/mm/ui/base/TalkRoomPopupNav$4", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V");
+    }
+}

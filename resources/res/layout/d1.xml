@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.sns.ad.widget.living.LivingStatusLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="6dp"
+    android:paddingRight="8dp"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/kc"
+        android:layout_width="14dp"
+        android:layout_height="14dp"/>
+    <TextView
+        android:textSize="11dp"
+        android:textColor="@color/an"
+        android:gravity="center"
+        android:id="@+id/kd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="0dp"/>
+</com.tencent.mm.plugin.sns.ad.widget.living.LivingStatusLayout>

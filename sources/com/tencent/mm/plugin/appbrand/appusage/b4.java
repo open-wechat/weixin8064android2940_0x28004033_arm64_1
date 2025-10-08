@@ -1,0 +1,28 @@
+package com.tencent.mm.plugin.appbrand.appusage;
+
+import java.util.Iterator;
+
+/* loaded from: classes5.dex */
+public class b4 implements Iterator {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f71985d = 0;
+
+    public b4(c4 c4Var, a4 a4Var) {
+    }
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.f71985d < 1;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        int i16 = this.f71985d;
+        this.f71985d = i16 + 1;
+        if (i16 == 0) {
+            return e0.INSTANCE;
+        }
+        throw new IndexOutOfBoundsException("No more elements, total count: 1");
+    }
+}

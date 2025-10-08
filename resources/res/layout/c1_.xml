@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.ui.widget.RoundCornerLinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:background="@color/adp"
+        android:paddingTop="@dimen/ahx"
+        android:paddingBottom="@dimen/ahx"
+        android:layout_width="@dimen/aie"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/aie"
+        app:cornerRadius="@dimen/ahq">
+        <ProgressBar
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/jm_"
+            android:layout_width="@dimen/amz"
+            android:layout_height="@dimen/amy"
+            style="@style/wa"/>
+        <TextView
+            android:textSize="@dimen/r"
+            android:textColor="@color/ab0"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/jma"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/an0"
+            android:layout_marginTop="@dimen/amx"
+            android:layout_marginRight="@dimen/an0"/>
+    </com.tencent.mm.ui.widget.RoundCornerLinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="@dimen/ais"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <CheckBox
+        android:textColor="@color/ai8"
+        android:gravity="center"
+        android:id="@+id/t23"
+        android:background="@drawable/d0b"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ail"/>
+</FrameLayout>

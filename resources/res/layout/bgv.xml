@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/piw"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp">
+        <ImageView
+            android:gravity="center_vertical"
+            android:layout_gravity="center_vertical"
+            android:id="@+id/ifp"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_marginTop="1dp"
+            android:layout_marginRight="4dp"
+            android:layout_marginBottom="1dp"
+            android:src="@raw/finder_live_icon"/>
+        <TextView
+            android:textSize="17dp"
+            android:textColor="@color/bx"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:id="@+id/kbq"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:layout_weight="1"
+            android:layout_alignBaseline="@+id/m3c"/>
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:gravity="center_vertical"
+            android:layout_gravity="center_vertical"
+            android:id="@+id/m3c"
+            android:layout_width="10dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="4dp"
+            android:src="@raw/webview_topbar_right_arrow"
+            android:scaleType="fitXY"
+            app:iconColor="@color/f5"/>
+    </LinearLayout>
+</LinearLayout>

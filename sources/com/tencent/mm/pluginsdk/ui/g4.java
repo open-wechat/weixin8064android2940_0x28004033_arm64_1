@@ -1,0 +1,5 @@
+package com.tencent.mm.pluginsdk.ui;
+
+/* loaded from: classes7.dex */
+public interface g4 {
+}

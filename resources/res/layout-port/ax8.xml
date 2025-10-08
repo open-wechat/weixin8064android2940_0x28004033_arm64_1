@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.plugin.finder.live.view.FinderMaxSizeLayout
+        android:id="@+id/f_g"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:max_height="@dimen/d3">
+        <com.tencent.mm.view.recyclerview.WxRecyclerView
+            android:id="@+id/fgm"
+            android:fadingEdgeLength="@dimen/dd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="always"
+            android:overScrollHeader="@android:color/transparent"
+            android:overScrollFooter="@android:color/transparent"
+            android:requiresFadingEdge="vertical"
+            app:layout_constraintTop_toTopOf="0"/>
+    </com.tencent.mm.plugin.finder.live.view.FinderMaxSizeLayout>
+    <FrameLayout
+        android:id="@+id/fgy"
+        android:background="@drawable/a5q"
+        android:layout_width="@dimen/db"
+        android:layout_height="@dimen/cn"
+        android:layout_marginTop="@dimen/dv"
+        app:layout_constraintLeft_toLeftOf="0"
+        app:layout_constraintRight_toRightOf="0"
+        app:layout_constraintTop_toBottomOf="@+id/f_g">
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:layout_gravity="center"
+            android:layout_width="@dimen/dv"
+            android:layout_height="@dimen/bl"
+            android:src="@raw/arrow_up"
+            app:iconColor="@color/an"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingLeft="@dimen/bn"
+    android:paddingRight="@dimen/bn"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/bn">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/q42"
+        android:background="@drawable/c49"
+        android:paddingLeft="@dimen/dv"
+        android:paddingRight="@dimen/dv"
+        android:layout_width="114dp"
+        android:layout_height="114dp"
+        android:paddingHorizontal="@dimen/dv">
+        <include layout="@layout/apb"/>
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:orientation="horizontal"
+            android:id="@+id/pvy"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:layout_width="@dimen/ca"
+                android:layout_height="@dimen/ca"
+                android:src="@raw/wecoin_balance_icons"
+                app:iconColor="@color/BW_100_Alpha_0_5_5"/>
+            <TextView
+                android:textSize="@dimen/r"
+                android:textColor="@color/BW_100_Alpha_0_5_5"
+                android:id="@+id/q41"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <TextView
+            android:textSize="@dimen/r"
+            android:textColor="@color/BW_100_Alpha_0_5_5"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/pvx"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</FrameLayout>

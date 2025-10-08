@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/nva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/nv_"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/nv8"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            app:tabBackground="@null"
+            app:tabGravity="1"
+            app:tabIndicatorHeight="0dp"
+            app:tabMaxWidth="@dimen/d_"
+            app:tabMinWidth="@dimen/d1"
+            app:tabMode="0"
+            app:tabPaddingBottom="@dimen/dv"
+            app:tabPaddingEnd="@dimen/bl"
+            app:tabPaddingStart="@dimen/bl"
+            app:tabPaddingTop="@dimen/dv"
+            app:tabRippleColor="@null"
+            app:tabSelectedTextColor="@color/a0c"
+            app:tabTextColor="@color/jj"/>
+    </FrameLayout>
+    <com.tencent.mm.plugin.finder.view.FinderViewPager
+        android:orientation="horizontal"
+        android:id="@+id/p16"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

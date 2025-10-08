@@ -1,0 +1,47 @@
+package com.tencent.mm.plugin.finder.feed.model;
+
+import com.tencent.mm.R;
+import com.tencent.mm.plugin.finder.feed.model.internal.IResponse;
+import java.util.List;
+
+/* loaded from: classes2.dex */
+public final class n7 extends com.tencent.mm.plugin.finder.feed.model.internal.h {
+
+    /* renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ FinderRecommendReasonLoader f102345a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public n7(FinderRecommendReasonLoader finderRecommendReasonLoader) {
+        super(finderRecommendReasonLoader, false, 1, null);
+        this.f102345a = finderRecommendReasonLoader;
+    }
+
+    @Override // com.tencent.mm.plugin.finder.feed.model.internal.h, com.tencent.mm.plugin.finder.feed.model.internal.a0
+    public void mergeRefresh(IResponse response, di5.l lVar) {
+        kotlin.jvm.internal.o.g(response, "response");
+        int pullType = response.getPullType();
+        s65.q3 q3Var = new s65.q3(pullType);
+        if (response.getErrType() == 0 && response.getErrCode() == 0) {
+            q3Var.f352590c = com.tencent.mm.sdk.platformtools.a3.f181960a.getResources().getString(R.string.mam);
+            q3Var.f352589b = 1;
+        }
+        q3Var.f352594g = response.getPullType() != 0;
+        q3Var.f352593f = response.getHasMore();
+        int i16 = 4;
+        if ((pullType == 0 || pullType == 4) && q3Var.f352595h > 0) {
+            q3Var.f352590c = null;
+        }
+        FinderRecommendReasonLoader finderRecommendReasonLoader = this.f102345a;
+        com.tencent.mm.sdk.platformtools.m2.j(finderRecommendReasonLoader.getB(), "[onFetchRefreshDone]  reason=" + q3Var, null);
+        List incrementList = response.getIncrementList();
+        int size = incrementList != null ? incrementList.size() : 0;
+        if (response.getHasMore()) {
+            if (size <= finderRecommendReasonLoader.getDataList().size()) {
+                i16 = 2;
+            }
+        } else if (finderRecommendReasonLoader.getDataList().size() == 0 || size == 0 || finderRecommendReasonLoader.getDataList().size() <= size) {
+            i16 = 6;
+        }
+        ah0.v.V(new m7(this, new com.tencent.mm.plugin.finder.feed.model.internal.b1(i16, response.getIncrementList(), response.getIsNeedClear(), null, 8, null), q3Var, this.f102345a, lVar, response));
+    }
+}

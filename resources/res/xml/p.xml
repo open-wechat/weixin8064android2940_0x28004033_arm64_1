@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.pluginsdk.ui.preference.HelperHeaderPreference
+        android:key="contact_info_header_helper"
+        android:layout="@layout/c9y"/>
+    <PreferenceSmallCategory android:key="contact_info_facebookapp_cat"/>
+    <Preference
+        android:key="contact_info_facebookapp_listfriend"
+        android:layout="@layout/byv"
+        android:title="@string/bdf"/>
+    <Preference
+        android:key="contact_info_facebookapp_account"
+        android:layout="@layout/byv"
+        android:title="@string/bdc"/>
+    <Preference
+        android:key="contact_info_facebookapp_addr"
+        android:layout="@layout/byv"
+        android:title="@string/fu7"/>
+    <PreferenceSmallCategory android:key="contact_info_facebookapp_cat2"/>
+    <Preference
+        android:key="contact_info_facebookapp_install"
+        android:layout="@layout/bl_"
+        android:title="@string/iwn"/>
+    <Preference
+        android:key="contact_info_facebookapp_uninstall"
+        android:layout="@layout/bt3"
+        android:title="@string/iwr"/>
+    <PreferenceCategory/>
+</PreferenceScreen>

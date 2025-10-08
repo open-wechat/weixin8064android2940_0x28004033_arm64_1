@@ -1,0 +1,74 @@
+package wq4;
+
+/* loaded from: classes4.dex */
+public class am0 extends com.tencent.mm.protobuf.f {
+
+    /* renamed from: d, reason: collision with root package name */
+    public String f394894d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public int f394895e;
+
+    /* renamed from: f, reason: collision with root package name */
+    public String f394896f;
+
+    @Override // com.tencent.mm.protobuf.f
+    public boolean compareContent(com.tencent.mm.protobuf.f fVar) {
+        if (fVar == null || !(fVar instanceof am0)) {
+            return false;
+        }
+        am0 am0Var = (am0) fVar;
+        return oy0.f.a(this.f394894d, am0Var.f394894d) && oy0.f.a(Integer.valueOf(this.f394895e), Integer.valueOf(am0Var.f394895e)) && oy0.f.a(this.f394896f, am0Var.f394896f);
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public final int op(int i16, Object... objArr) {
+        if (i16 == 0) {
+            ll5.a aVar = (ll5.a) objArr[0];
+            String str = this.f394894d;
+            if (str != null) {
+                aVar.j(1, str);
+            }
+            aVar.e(2, this.f394895e);
+            String str2 = this.f394896f;
+            if (str2 != null) {
+                aVar.j(3, str2);
+            }
+            return 0;
+        }
+        if (i16 == 1) {
+            String str3 = this.f394894d;
+            int iJ = (str3 != null ? 0 + gl5.a.j(1, str3) : 0) + gl5.a.e(2, this.f394895e);
+            String str4 = this.f394896f;
+            return str4 != null ? iJ + gl5.a.j(3, str4) : iJ;
+        }
+        if (i16 == 2) {
+            hl5.a aVar2 = new hl5.a((byte[]) objArr[0], com.tencent.mm.protobuf.f.unknownTagHandler);
+            for (int nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2); nextFieldNumber > 0; nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2)) {
+                if (!super.populateBuilderWithField(aVar2, this, nextFieldNumber)) {
+                    aVar2.b();
+                }
+            }
+            return 0;
+        }
+        if (i16 != 3) {
+            return -1;
+        }
+        hl5.a aVar3 = (hl5.a) objArr[0];
+        am0 am0Var = (am0) objArr[1];
+        int iIntValue = ((Integer) objArr[2]).intValue();
+        if (iIntValue == 1) {
+            am0Var.f394894d = aVar3.k(iIntValue);
+            return 0;
+        }
+        if (iIntValue == 2) {
+            am0Var.f394895e = aVar3.g(iIntValue);
+            return 0;
+        }
+        if (iIntValue != 3) {
+            return -1;
+        }
+        am0Var.f394896f = aVar3.k(iIntValue);
+        return 0;
+    }
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android1="http://schemas.android.com/apk/res/android" xmlns:android="http://schemas.android.com/apk/res-auto">
+    <PreferenceSmallCategory/>
+    <PreferenceSmallCategory/>
+    <CheckBoxPreference
+        android:defaultValue="true"
+        android:dependency="settings_new_msg_notification"
+        android:key="settings_specail_scene_sound"
+        android:persistent="false"
+        android:title="@string/iyq"/>
+    <CheckBoxPreference
+        android:defaultValue="true"
+        android:dependency="settings_new_msg_notification"
+        android:key="settings_specail_scene_shake"
+        android:layout="@layout/c11"
+        android:persistent="false"
+        android:title="@string/iy5"/>
+    <PreferenceSmallCategory/>
+    <PreferenceSmallCategory/>
+    <Preference
+        android:key="room_openim_about"
+        android:layout="@layout/c0d"
+        android:title="@string/iyr"/>
+</PreferenceScreen>

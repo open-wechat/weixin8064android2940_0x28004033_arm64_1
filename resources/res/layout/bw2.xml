@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/anp"
+    android:paddingTop="20dp"
+    android:paddingBottom="16dp"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1">
+    <com.tencent.mm.pluginsdk.ui.applet.CdnImageView
+        android:id="@+id/hhz"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@raw/icons_outlined_card"
+        android:layout_centerHorizontal="true"/>
+    <TextView
+        android:textSize="@dimen/ia"
+        android:textColor="@color/ab0"
+        android:gravity="center_horizontal"
+        android:id="@+id/hjn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:singleLine="false"
+        android:layout_below="@+id/hhz"
+        android:layout_centerHorizontal="true"/>
+    <TextView
+        android:textSize="@dimen/h2"
+        android:textColor="@color/BW_100_Alpha_0_5"
+        android:ellipsize="end"
+        android:id="@+id/hhg"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:singleLine="true"
+        android:layout_below="@+id/hjn"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

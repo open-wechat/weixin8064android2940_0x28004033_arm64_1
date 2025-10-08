@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <View
+        android:id="@+id/ow1"
+        android:background="@android:color/black"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0"/>
+    <com.tencent.mm.ui.halfscreen.custom.WSHalfScreenDraggableLayout
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/t84"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <FrameLayout
+            android:id="@+id/gwe"
+            android:background="@color/a07"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </com.tencent.mm.ui.halfscreen.custom.WSHalfScreenDraggableLayout>
+</FrameLayout>

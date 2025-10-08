@@ -1,0 +1,14 @@
+package rf0;
+
+import java.util.Iterator;
+
+/* loaded from: classes.dex */
+public class m implements Iterable {
+    public m(k kVar) {
+    }
+
+    @Override // java.lang.Iterable
+    public Iterator iterator() {
+        return new l(this, null);
+    }
+}

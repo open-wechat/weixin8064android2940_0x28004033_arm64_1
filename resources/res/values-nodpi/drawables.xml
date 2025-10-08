@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="cjk">r/ai/cjk.webp</drawable>
+    <drawable name="icon_toast_ok">r/ai/icon_toast_ok.png</drawable>
+    <drawable name="cjl">r/ai/cjl.png</drawable>
+    <drawable name="cjm">r/ai/cjm.webp</drawable>
+    <drawable name="cjn">r/ai/cjn.png</drawable>
+</resources>

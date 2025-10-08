@@ -1,0 +1,19 @@
+package com.tencent.mm.plugin.finder.storage;
+
+/* loaded from: classes6.dex */
+public final class y4 extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public static final y4 f120687d = new y4();
+
+    public y4() {
+        super(0);
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        r32.a aVar = new r32.a(7500, "\u89c6\u9891\u53f7\u5f39\u5e55-\u7ad6\u5c4f-\u901f\u5ea6", null);
+        aVar.a("FINDER_BULLET_DURATION_VERTICAL", ph5.c0.i(6500, 7500), ph5.c0.i("6500", "7500"));
+        return aVar;
+    }
+}

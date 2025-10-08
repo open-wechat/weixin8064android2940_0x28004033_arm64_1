@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tencent.mm.view.MMPAGView
+        android:id="@+id/ml_"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <LinearLayout
+        android:gravity="bottom"
+        android:layout_gravity="bottom|center_horizontal"
+        android:orientation="horizontal"
+        android:id="@+id/mlb"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp">
+        <TextView
+            android:textSize="@dimen/ja"
+            android:textColor="@color/an"
+            android:id="@+id/mla"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <com.tencent.mm.plugin.finder.live.view.FinderLiveGiftTextView
+            android:textColor="@color/ab0"
+            android:id="@+id/mlc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/bl"
+            android:maxLines="1"
+            android:includeFontPadding="false"/>
+    </LinearLayout>
+</merge>

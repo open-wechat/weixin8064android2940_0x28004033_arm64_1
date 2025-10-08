@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.sandbox.updater.Updater xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingLeft="10dp"
+    android:paddingRight="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/gr8"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="70dp">
+        <ProgressBar
+            android:id="@+id/oth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/x4"/>
+        <View style="@style/l3"/>
+        <TextView
+            android:textColor="@color/a0c"
+            android:gravity="center_vertical"
+            android:autoLink="web"
+            android:id="@+id/jma"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/k39"/>
+    </LinearLayout>
+</com.tencent.mm.sandbox.updater.Updater>

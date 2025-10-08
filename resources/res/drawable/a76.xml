@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#ff6146"
+                android:endColor="#e7ba2a"
+                android:angle="0"
+                android:centerColor="#ee9616"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#00ffffff"
+                android:endColor="#00ffffff"
+                android:angle="0"
+                android:centerColor="#99ffffff"/>
+        </shape>
+    </item>
+    <item
+        android:left="1dp"
+        android:top="1dp"
+        android:right="1dp"
+        android:bottom="1dp">
+        <shape>
+            <gradient
+                android:startColor="#ff6146"
+                android:endColor="#e7ba2a"
+                android:angle="0"
+                android:centerColor="#ee9616"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,21 @@
+package com.tencent.mm.plugin.brandservice.ui.timeline;
+
+/* loaded from: classes6.dex */
+public final class c extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ BizTestUI f88687d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public c(BizTestUI bizTestUI) {
+        super(0);
+        this.f88687d = bizTestUI;
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        com.tencent.mm.pluginsdk.model.z.f179182a.g().C("forceOpenLive", true);
+        BizTestUI.K6(this.f88687d);
+        return oh5.f0.f319900a;
+    }
+}

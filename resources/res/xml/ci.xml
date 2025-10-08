@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android1="http://schemas.android.com/apk/res/android" xmlns:android="http://schemas.android.com/apk/res-auto">
+    <PreferenceTitleCategory android:title="@string/lxs"/>
+    <IconPreference
+        android:key="settings_dark"
+        android:layout="@layout/byv"
+        android:title="@string/iqf"/>
+    <CheckBoxPreference
+        android:defaultValue="false"
+        android:key="settings_landscape_mode"
+        android:title="@string/iro"/>
+    <CheckBoxPreference
+        android:defaultValue="false"
+        android:key="settings_nfc_switch"
+        android:title="@string/iub"/>
+    <Preference
+        android:key="settings_silence_update_mode"
+        android:layout="@layout/byv"
+        android:title="@string/iy9"/>
+    <Preference
+        android:key="settings_language"
+        android:layout="@layout/byv"
+        android:title="@string/irp"/>
+    <Preference
+        android:key="settings_translate_language_introduce"
+        android:layout="@layout/byv"
+        android:title="@string/lxz"/>
+    <PreferenceTitleCategory android:title="@string/lxt"/>
+    <Preference
+        android:key="settngs_clean"
+        android:layout="@layout/byv"
+        android:title="@string/iu2"/>
+    <Preference
+        android:key="settings_text_size"
+        android:layout="@layout/byv"
+        android:title="@string/izv"/>
+    <Preference
+        android:key="settings_take_photo"
+        android:layout="@layout/byv"
+        android:title="@string/iwf"/>
+    <Preference
+        android:key="settings_music_and_audio"
+        android:layout="@layout/byv"
+        android:title="@string/lfp"/>
+    <Preference
+        android:key="settings_manage_findmoreui"
+        android:layout="@layout/byv"
+        android:title="@string/is_"/>
+    <com.tencent.mm.plugin.newtips.NormalIconNewTipPreference
+        android:key="settings_plugins"
+        android:path="wechattools"
+        android:title="@string/iwi"/>
+    <Preference
+        android:key="settings_traffic_statistic"
+        android:layout="@layout/byv"
+        android:title="@string/j00"/>
+    <Preference
+        android:key="settngs_matrix_trace"
+        android:layout="@layout/byv"
+        android:title="@string/isp"/>
+    <PreferenceCategory/>
+</PreferenceScreen>

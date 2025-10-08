@@ -1,0 +1,6 @@
+package sd1;
+
+/* loaded from: classes8.dex */
+public interface c {
+    boolean h();
+}

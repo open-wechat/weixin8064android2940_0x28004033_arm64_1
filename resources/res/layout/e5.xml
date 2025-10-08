@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProgressBar xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="end|center_vertical"
+    android:id="@+id/gu"
+    android:padding="3dp"
+    android:visibility="gone"
+    android:layout_width="24dp"
+    android:layout_height="24dp"
+    style="@style/w9"/>

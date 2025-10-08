@@ -1,0 +1,15 @@
+package p40;
+
+import xu4.c0;
+
+/* loaded from: classes.dex */
+public final class e implements c0 {
+
+    /* renamed from: a */
+    public static final e f324138a = new e();
+
+    @Override // xu4.c0
+    public final String[] a() {
+        return yi0.e.f437026f;
+    }
+}

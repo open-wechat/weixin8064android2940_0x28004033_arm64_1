@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/gy"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="15dp"
+        android:textColor="@color/FG_0"
+        android:id="@+id/a8j"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/bbs"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toStartOf="0"/>
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@raw/biz_item_more_icon"
+        android:layout_marginEnd="16dp"
+        app:iconColor="@color/FG_0"
+        app:layout_constraintBottom_toBottomOf="@+id/a8j"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintTop_toTopOf="@+id/a8j"/>
+    <View
+        android:background="@drawable/he"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintStart_toStartOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

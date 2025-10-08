@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/m7j"
+        android:background="@color/c"
+        android:paddingLeft="@dimen/cn"
+        android:paddingRight="@dimen/cn"
+        android:paddingBottom="@dimen/cn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/cn">
+        <LinearLayout
+            android:id="@+id/trs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dv"/>
+        <com.tencent.mm.ui.base.FlowLayout
+            android:id="@+id/trt"
+            android:paddingLeft="@dimen/dv"
+            android:paddingRight="@dimen/dv"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/dv"
+            app:horizontalSpacing="@dimen/dv"
+            app:verticalSpacing="@dimen/dv"/>
+        <TextView
+            android:textSize="@dimen/b3"
+            android:textColor="@color/tk"
+            android:id="@+id/tru"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/bl"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

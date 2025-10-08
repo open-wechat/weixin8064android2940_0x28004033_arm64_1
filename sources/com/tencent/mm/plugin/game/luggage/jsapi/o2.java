@@ -1,0 +1,17 @@
+package com.tencent.mm.plugin.game.luggage.jsapi;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* loaded from: classes6.dex */
+public class o2 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public Object createFromParcel(Parcel parcel) {
+        return new JsApiOpenGameUrlWithExtraWebView$OpenLiteAppData(parcel);
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public Object[] newArray(int i16) {
+        return new JsApiOpenGameUrlWithExtraWebView$OpenLiteAppData[i16];
+    }
+}

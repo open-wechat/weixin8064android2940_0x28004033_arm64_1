@@ -1,0 +1,22 @@
+package sj2;
+
+import android.content.Context;
+import kotlin.jvm.internal.o;
+import po2.y;
+
+/* loaded from: classes2.dex */
+public final class j extends y {
+    @Override // po2.y, po2.z
+    public void a(Context context, po2.i tab) {
+        o.g(context, "context");
+        o.g(tab, "tab");
+        super.a(context, tab);
+    }
+
+    @Override // po2.y, po2.z
+    public void b(Context context, po2.i tab) {
+        o.g(context, "context");
+        o.g(tab, "tab");
+        super.b(context, tab);
+    }
+}

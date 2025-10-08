@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.ActionBarContainer xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="top"
+    android:id="@+id/ei"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:touchscreenBlocksFocus="true"
+    style="@style/ib">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/ef"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="?attr/kn"/>
+    <androidx.appcompat.widget.ActionBarContextView
+        android:theme="?attr/s"
+        android:id="@+id/f3"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="?attr/a8"/>
+</androidx.appcompat.widget.ActionBarContainer>

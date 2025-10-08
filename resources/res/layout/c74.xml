@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tencent.mm.view.HardTouchableLayout
+        android:id="@+id/nv3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/nv8"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/db"
+            app:tabBackground="@null"
+            app:tabGravity="1"
+            app:tabIndicatorHeight="0dp"
+            app:tabMaxWidth="@dimen/d_"
+            app:tabMinWidth="@dimen/d1"
+            app:tabMode="0"
+            app:tabPaddingEnd="@dimen/bl"
+            app:tabPaddingStart="@dimen/bl"
+            app:tabRippleColor="@null"
+            app:tabSelectedTextColor="@color/a0c"
+            app:tabTextColor="@color/jj"/>
+    </com.tencent.mm.view.HardTouchableLayout>
+    <com.tencent.mm.plugin.finder.view.FinderViewPager
+        android:orientation="horizontal"
+        android:id="@+id/p16"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

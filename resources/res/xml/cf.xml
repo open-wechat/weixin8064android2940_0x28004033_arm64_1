@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res-auto">
+    <Preference
+        android:key="settings_sex"
+        android:layout="@layout/byv"
+        android:title="@string/iy4"/>
+    <Preference
+        android:key="settings_district"
+        android:layout="@layout/byv"
+        android:title="@string/iqg"/>
+    <com.tencent.mm.chatroom.ui.preference.SignaturePreference
+        android:key="settings_signature"
+        android:layout="@layout/byv"
+        android:title="@string/iy7"/>
+    <PreferenceSmallCategory/>
+    <Preference
+        android:key="settings_linkedin"
+        android:layout="@layout/byv"
+        android:title="@string/irt"/>
+    <PreferenceSmallCategory/>
+</PreferenceScreen>

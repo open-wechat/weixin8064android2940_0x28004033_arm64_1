@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.view.recyclerview.WxRecyclerView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lqa"
+    android:paddingLeft="20dp"
+    android:paddingBottom="-20dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>

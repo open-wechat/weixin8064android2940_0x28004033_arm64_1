@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/root_view"
+    android:background="@color/jf"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tencent.mm.plugin.appbrand.widget.recyclerview.LoadMoreRecyclerView
+        android:id="@+id/cnr"
+        android:focusable="false"
+        android:scrollbars="none"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:dividerHeight="12dp"
+        android:overScrollMode="never"/>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@+id/bv1"
+        android:background="@color/jf"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:id="@+id/bv0"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="96dp"
+            android:src="@raw/coupon"
+            android:importantForAccessibility="no"
+            app:iconColor="@color/FG_2"/>
+        <TextView
+            android:textSize="@dimen/h2"
+            android:textColor="@color/FG_2"
+            android:id="@+id/bv2"
+            android:focusable="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/asx"/>
+    </LinearLayout>
+</RelativeLayout>

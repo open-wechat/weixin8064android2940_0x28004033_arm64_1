@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/n6">
+    <TextView
+        android:textColor="@color/a0c"
+        android:gravity="center"
+        android:background="@drawable/ap3"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:clickable="false"
+        android:text="@string/gio"
+        android:singleLine="false"
+        style="@style/jq"/>
+    <FrameLayout
+        android:padding="@dimen/hf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.tencent.mm.ui.base.MMClearEditText
+            android:id="@+id/hc4"
+            android:background="@drawable/sd"
+            android:hint="@string/gin"
+            android:imeOptions="actionDone"
+            style="@style/jp"/>
+    </FrameLayout>
+    <RelativeLayout
+        android:orientation="horizontal"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_marginTop="15dp"
+        style="@style/ii">
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true">
+            <Button
+                android:layout_gravity="bottom|left"
+                android:id="@+id/ipe"
+                style="@style/or"/>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="14dp"
+            android:textColor="@color/BW_0_Alpha_0_5"
+            android:id="@+id/oml"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:text="展开小组"/>
+        <ImageView
+            android:id="@+id/hk9"
+            android:layout_width="12dp"
+            android:layout_height="8dp"
+            android:scaleType="fitXY"
+            android:layout_marginStart="2dp"/>
+        <ImageView
+            android:id="@+id/hnd"
+            android:visibility="gone"
+            android:layout_marginStart="4dp"
+            style="@style/ry"/>
+    </LinearLayout>
+</FrameLayout>

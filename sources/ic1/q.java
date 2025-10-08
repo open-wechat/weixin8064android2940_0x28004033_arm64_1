@@ -1,0 +1,60 @@
+package ic1;
+
+import java.util.Objects;
+
+/* loaded from: classes5.dex */
+public enum q implements zq.q {
+    INSTANCE;
+
+
+    /* renamed from: d */
+    public volatile Object f269251d = null;
+
+    q() {
+    }
+
+    @Override // zq.q
+    public Object get() {
+        Object oVar = this.f269251d;
+        if (oVar == null) {
+            synchronized (this) {
+                oVar = this.f269251d;
+                if (oVar == null) {
+                    oVar = new o();
+                    this.f269251d = oVar;
+                }
+            }
+        }
+        return (o) oVar;
+    }
+
+    @Override // zq.q
+    public Object getQualifierAttribute(String str) {
+        str.getClass();
+        switch (str) {
+            case "onProcess":
+                return p.f269248a;
+            case "creator":
+                return Void.class;
+            case "accountAware":
+                return Boolean.FALSE;
+            default:
+                return null;
+        }
+    }
+
+    @Override // zq.q
+    public boolean hasKey(Object obj) {
+        return Objects.equals(obj, "mm_miniapp_wxa_tipsmsg_newxml");
+    }
+
+    @Override // zq.q
+    public boolean hasNoKeys() {
+        return false;
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return "provider ".concat(o.class.getName());
+    }
+}

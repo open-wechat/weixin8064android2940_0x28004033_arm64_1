@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:id="@+id/e4r"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp">
+        <com.tencent.mm.view.recyclerview.WxRecyclerView
+            android:layout_gravity="center_vertical"
+            android:id="@+id/e4q"
+            android:descendantFocusability="blocksDescendants"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/d7"/>
+        <FrameLayout
+            android:layout_gravity="end|center_vertical"
+            android:id="@+id/e4c"
+            android:background="@drawable/h8"
+            android:visibility="gone"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="noHideDescendants"
+            android:layout_marginEnd="@dimen/c8">
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:layout_gravity="center"
+                android:id="@+id/e4b"
+                android:layout_width="10dp"
+                android:layout_height="5dp"
+                android:src="@raw/unfold_down_arrow"
+                app:iconColor="@color/a1p"/>
+        </FrameLayout>
+    </FrameLayout>
+    <com.tencent.mm.view.recyclerview.WxRecyclerView
+        android:id="@+id/e4s"
+        android:visibility="gone"
+        android:descendantFocusability="blocksDescendants"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginLeft="10dp"
+        android:layout_below="@+id/e4r"
+        android:layout_marginEnd="@dimen/d7"/>
+</RelativeLayout>

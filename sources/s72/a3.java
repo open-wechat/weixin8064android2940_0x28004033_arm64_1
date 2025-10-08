@@ -1,0 +1,75 @@
+package s72;
+
+import android.view.View;
+import com.tencent.mm.plugin.finder.model.BaseFinderFeed;
+import com.tencent.mm.plugin.finder.storage.FinderItem;
+import nt0.kc;
+import org.json.JSONException;
+import org.json.JSONObject;
+import wq4.al2;
+import wq4.jp1;
+
+/* loaded from: classes2.dex */
+public final class a3 extends s65.n0 {
+
+    /* renamed from: a */
+    public final /* synthetic */ n3 f352779a;
+
+    public a3(n3 n3Var) {
+        this.f352779a = n3Var;
+    }
+
+    @Override // s65.n0
+    public void onViewExposed(View view, long j16, long j17, boolean z16) throws JSONException {
+        String string;
+        FinderItem feedObject;
+        jp1 liveInfo;
+        kotlin.jvm.internal.o.g(view, "view");
+        n3 n3Var = this.f352779a;
+        v42.e eVar = (v42.e) n3Var.B3(v42.e.class);
+        al2 al2VarQ3 = eVar != null ? ((v32.l) eVar).Q3() : null;
+        com.tencent.mm.plugin.finder.assist.u3 u3Var = com.tencent.mm.plugin.finder.assist.u3.f97096a;
+        if (z16) {
+            n3Var.f353158p = kc.c();
+            BaseFinderFeed baseFinderFeed = n3Var.f369882d.f369889h;
+            if (baseFinderFeed != null) {
+                JSONObject jSONObject = new JSONObject();
+                jSONObject.put("feedActionType", 87);
+                jSONObject.put("feedActionSubType", 3);
+                jSONObject.put("value", 1);
+                jSONObject.put("strValue", n3Var.f353161s);
+                String string2 = jSONObject.toString();
+                kotlin.jvm.internal.o.f(string2, "toString(...)");
+                u3Var.a(al2VarQ3, baseFinderFeed, string2);
+                return;
+            }
+            return;
+        }
+        long jC = kc.c() - n3Var.f353158p;
+        yc2.r1 r1Var = yc2.r1.f434454r2;
+        oh5.l[] lVarArr = new oh5.l[3];
+        BaseFinderFeed baseFinderFeed2 = n3Var.f369882d.f369889h;
+        if (baseFinderFeed2 == null || (feedObject = baseFinderFeed2.getFeedObject()) == null || (liveInfo = feedObject.getLiveInfo()) == null || (string = Long.valueOf(liveInfo.getLong(0)).toString()) == null) {
+            string = "";
+        }
+        lVarArr[0] = new oh5.l("liveid", string);
+        lVarArr[1] = new oh5.l("exp_time", String.valueOf(jC));
+        String str = n3Var.f353161s;
+        if (str == null) {
+            str = "";
+        }
+        lVarArr[2] = new oh5.l("productid", str);
+        u3Var.c(al2VarQ3, r1Var, ph5.c1.h(lVarArr));
+        BaseFinderFeed baseFinderFeed3 = n3Var.f369882d.f369889h;
+        if (baseFinderFeed3 != null) {
+            JSONObject jSONObject2 = new JSONObject();
+            jSONObject2.put("feedActionType", 89);
+            jSONObject2.put("feedActionSubType", 3);
+            jSONObject2.put("value", jC);
+            jSONObject2.put("strValue", n3Var.f353161s);
+            String string3 = jSONObject2.toString();
+            kotlin.jvm.internal.o.f(string3, "toString(...)");
+            u3Var.a(al2VarQ3, baseFinderFeed3, string3);
+        }
+    }
+}

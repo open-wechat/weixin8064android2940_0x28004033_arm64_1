@@ -1,0 +1,35 @@
+package et;
+
+import android.os.Bundle;
+import androidx.appcompat.app.AppCompatActivity;
+import com.tencent.mm.sdk.coroutines.LifecycleScope;
+
+/* loaded from: classes7.dex */
+public final class g extends ob3.a {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public g(AppCompatActivity activity) {
+        super(activity);
+        kotlin.jvm.internal.o.g(activity, "activity");
+    }
+
+    @Override // com.tencent.mm.ui.component.UIComponent
+    public void onCreate(Bundle bundle) {
+        ft4.f fVarD3 = D3();
+        if (fVarD3 != null) {
+            fVarD3.l3(getActivity(), new b(this));
+        }
+        ft4.f fVarD32 = D3();
+        if (fVarD32 != null) {
+            fVarD32.r(getActivity(), new c(this));
+        }
+    }
+
+    @Override // com.tencent.mm.ui.component.UIComponent, d05.g
+    public void onCreateAfter(Bundle bundle) {
+        super.onCreateAfter(bundle);
+        LifecycleScope lifecycleScopeB3 = B3();
+        if (lifecycleScopeB3 != null) {
+            us4.i.d(lifecycleScopeB3, null, new f(this, null), 1, null);
+        }
+    }
+}

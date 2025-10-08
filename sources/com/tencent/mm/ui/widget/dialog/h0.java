@@ -1,0 +1,30 @@
+package com.tencent.mm.ui.widget.dialog;
+
+import android.view.View;
+import java.util.ArrayList;
+
+/* loaded from: classes.dex */
+public class h0 implements View.OnClickListener {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ i1 f198439d;
+
+    public h0(i1 i1Var, int i16) {
+        this.f198439d = i1Var;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(view);
+        Object[] array = arrayList.toArray();
+        arrayList.clear();
+        ie0.a.b("com/tencent/mm/ui/widget/dialog/MMBottomSheet$10", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V", this, array);
+        i1 i1Var = this.f198439d;
+        i1Var.getClass();
+        if (!i1Var.L1) {
+            i1Var.t();
+        }
+        ie0.a.h(this, "com/tencent/mm/ui/widget/dialog/MMBottomSheet$10", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V");
+    }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.sns.ui.widget.SnsDrawGestureView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="left"
+    android:id="@+id/n82"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>

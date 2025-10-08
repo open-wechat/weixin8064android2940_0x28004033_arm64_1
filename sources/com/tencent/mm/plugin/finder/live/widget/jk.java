@@ -1,0 +1,6 @@
+package com.tencent.mm.plugin.finder.live.widget;
+
+/* loaded from: classes3.dex */
+public interface jk {
+    void i(boolean z16);
+}

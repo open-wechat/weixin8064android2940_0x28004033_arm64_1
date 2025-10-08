@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/sny"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:paddingTop="@dimen/cn"
+        android:paddingBottom="@dimen/cn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="@dimen/cn">
+        <LinearLayout
+            android:gravity="start|center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="@dimen/r"
+                android:textColor="@color/agx"
+                android:id="@+id/snx"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_weight="1"
+                style="@style/s5"/>
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:id="@+id/snw"
+                android:layout_width="@dimen/cz"
+                android:layout_height="@dimen/cz"
+                android:src="@raw/copy_regular"
+                app:iconColor="@color/ah1"/>
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:id="@+id/snv"
+                android:layout_width="@dimen/cz"
+                android:layout_height="@dimen/cz"
+                android:src="@raw/call_on_regular"
+                android:layout_marginStart="@dimen/cz"
+                app:iconColor="@color/ah1"/>
+        </LinearLayout>
+    </LinearLayout>
+    <View
+        android:background="@color/FG_3"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bg"/>
+</LinearLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/epp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="18dp"
+        android:layout_above="@+id/f97"/>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/f97"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true">
+        <RelativeLayout
+            android:id="@+id/f8z"
+            android:background="@drawable/ayv"
+            android:layout_width="@dimen/dj"
+            android:layout_height="@dimen/d9"
+            app:layout_constraintBottom_toBottomOf="0"
+            app:layout_constraintLeft_toLeftOf="0"
+            app:layout_constraintRight_toRightOf="0"
+            app:layout_constraintTop_toTopOf="0">
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:layout_width="@dimen/cn"
+                android:layout_height="@dimen/dv"
+                android:src="@raw/icons_filled_down_arrow"
+                android:layout_centerInParent="true"
+                app:iconColor="@color/BW_100_Alpha_0_3"/>
+        </RelativeLayout>
+        <com.tencent.mm.plugin.finder.live.view.FinderLiveGoToSkinSettingView
+            android:id="@+id/p1i"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="0"
+            app:layout_constraintRight_toRightOf="0"
+            app:layout_constraintTop_toTopOf="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

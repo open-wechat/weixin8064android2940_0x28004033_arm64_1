@@ -1,0 +1,22 @@
+package com.tencent.mm.plugin.appbrand;
+
+import kotlin.Metadata;
+
+@Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\t\u001a\u00020\u00062\u000e\u0010\u0002\u001a\n \u0001*\u0004\u0018\u00010\u00000\u00002*\u0010\u0005\u001a&\u0012\f\u0012\n \u0001*\u0004\u0018\u00010\u00040\u0004 \u0001*\u0012\u0012\f\u0012\n \u0001*\u0004\u0018\u00010\u00040\u0004\u0018\u00010\u00030\u0003H\n\u00a2\u0006\u0004\b\u0007\u0010\b"}, d2 = {"Lcom/tencent/mm/plugin/appbrand/BindRemoteServiceData;", "kotlin.jvm.PlatformType", "data", "Lcom/tencent/mm/ipcinvoker/r;", "Lcom/tencent/mm/plugin/appbrand/BindRemoteServiceResult;", "callback", "Loh5/f0;", "invoke", "(Lcom/tencent/mm/plugin/appbrand/BindRemoteServiceData;Lcom/tencent/mm/ipcinvoker/r;)V", "<anonymous>"}, k = 3, mv = {1, 9, 0})
+/* loaded from: classes8.dex */
+final class p1<InputType, ResultType> implements com.tencent.mm.ipcinvoker.i {
+
+    /* renamed from: d, reason: collision with root package name */
+    public static final p1 f81266d = new p1();
+
+    @Override // com.tencent.mm.ipcinvoker.j
+    public void invoke(Object obj, com.tencent.mm.ipcinvoker.r rVar) {
+        BindRemoteServiceData bindRemoteServiceData = (BindRemoteServiceData) obj;
+        if (bindRemoteServiceData != null) {
+            ((rd5.t0) rd5.t0.f344539d).B(new dd(bindRemoteServiceData, new o1(rVar)));
+        } else if (rVar != null) {
+            int i16 = -4;
+            rVar.a(new BindRemoteServiceResult(i16, null, 2, 0 == true ? 1 : 0));
+        }
+    }
+}

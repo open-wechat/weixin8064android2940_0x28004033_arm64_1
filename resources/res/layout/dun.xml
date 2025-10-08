@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/a"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/kj">
+    <RelativeLayout
+        android:background="@color/a"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <include
+            android:id="@+id/rr7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            layout="@layout/duj"/>
+        <include
+            android:id="@+id/s23"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:layout_below="@+id/rr7"
+            layout="@layout/duj"/>
+        <include
+            android:id="@+id/rrc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:layout_below="@+id/s23"
+            layout="@layout/duj"/>
+    </RelativeLayout>
+</ScrollView>

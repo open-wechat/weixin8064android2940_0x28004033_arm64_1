@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fromDegrees="45"
+    android:pivotX="134.9976%"
+    android:pivotY="15%">
+    <shape android:shape="rectangle">
+        <size
+            android:height="@dimen/dv"
+            android:width="@dimen/dv"/>
+        <solid android:color="@color/aaw"/>
+        <corners android:radius="4px"/>
+    </shape>
+</rotate>

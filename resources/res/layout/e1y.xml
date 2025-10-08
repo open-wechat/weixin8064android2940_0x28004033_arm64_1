@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/snc"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/bl">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/snf"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@+id/snb"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintLeft_toLeftOf="0"
+        app:layout_constraintTop_toTopOf="0">
+        <com.tencent.mm.ui.widget.MMTextView
+            android:textSize="@dimen/ja"
+            android:textColor="@color/FG_2"
+            android:id="@+id/sne"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nth"/>
+        <ProgressBar
+            android:id="@+id/snd"
+            android:visibility="gone"
+            android:layout_width="@dimen/c9"
+            android:layout_height="@dimen/c9"
+            android:layout_marginLeft="@dimen/bl"
+            style="@style/w9"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="@dimen/a9x"
+        android:textColor="@color/abw"
+        android:id="@+id/snb"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/bl"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintLeft_toLeftOf="0"
+        app:layout_constraintTop_toBottomOf="@+id/snf"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

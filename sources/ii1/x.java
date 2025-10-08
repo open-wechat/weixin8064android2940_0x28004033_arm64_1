@@ -1,0 +1,19 @@
+package ii1;
+
+/* loaded from: classes13.dex */
+public final class x extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d */
+    public final /* synthetic */ z f270239d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public x(z zVar) {
+        super(0);
+        this.f270239d = zVar;
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        return new w(this.f270239d);
+    }
+}

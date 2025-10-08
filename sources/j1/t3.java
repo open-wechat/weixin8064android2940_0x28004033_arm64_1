@@ -1,0 +1,21 @@
+package j1;
+
+/* loaded from: classes12.dex */
+public final class t3 extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d */
+    public final /* synthetic */ p1 f275797d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t3(p1 p1Var) {
+        super(1);
+        this.f275797d = p1Var;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object value) {
+        kotlin.jvm.internal.o.g(value, "value");
+        ((j1) this.f275797d).q(value);
+        return oh5.f0.f319900a;
+    }
+}

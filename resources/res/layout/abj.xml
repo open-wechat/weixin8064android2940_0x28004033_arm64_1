@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/duw"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/gr">
+    <include layout="@layout/abd"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:padding="@dimen/f0"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/gj">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <FrameLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                    <com.tencent.mm.ui.widget.MMRoundCornerImageView
+                        android:id="@+id/duu"
+                        style="@style/gi"/>
+                    <ImageView
+                        android:layout_gravity="center"
+                        android:layout_width="@dimen/db"
+                        android:layout_height="@dimen/db"
+                        android:src="@drawable/as8"/>
+                    <TextView
+                        android:layout_gravity="bottom|right"
+                        android:id="@+id/dx7"
+                        android:paddingRight="8dp"
+                        android:paddingBottom="8dp"
+                        android:text="{11:32}"
+                        style="@style/gm"/>
+                </FrameLayout>
+            </LinearLayout>
+            <include layout="@layout/abg"/>
+            <include layout="@layout/abf"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

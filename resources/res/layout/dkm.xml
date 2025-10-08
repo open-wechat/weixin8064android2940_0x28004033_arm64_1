@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.ui.widget.RoundCornerRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/f8q"
+    android:background="@color/q1"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="14dp"
+    android:minWidth="24dp"
+    app:cornerRadius="@dimen/dv">
+    <com.tencent.mm.view.MMPAGView
+        android:id="@+id/iy7"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_centerInParent="true"/>
+    <com.tencent.mm.plugin.finder.live.view.FinderLiveGiftTextView
+        android:textSize="8dp"
+        android:textColor="@color/ab0"
+        android:id="@+id/c03"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:layout_toRightOf="@+id/iy7"/>
+</com.tencent.mm.ui.widget.RoundCornerRelativeLayout>

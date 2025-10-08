@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingLeft="@dimen/dv"
+    android:paddingRight="@dimen/bj"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.plugin.finder.live.view.FinderLiveEmojiView
+        android:id="@+id/td5"
+        android:visibility="visible"
+        android:layout_width="@dimen/bu"
+        android:layout_height="@dimen/bu"
+        android:foreground="@drawable/auo"/>
+    <LinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/td6"
+        android:background="@color/b"
+        android:visibility="gone"
+        android:layout_width="@dimen/bu"
+        android:layout_height="@dimen/bu">
+        <ProgressBar
+            android:layout_gravity="center"
+            android:id="@+id/tdd"
+            android:visibility="visible"
+            android:layout_width="@dimen/cn"
+            android:layout_height="@dimen/cn"
+            style="@style/w9"/>
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:id="@+id/tdb"
+            android:visibility="gone"
+            android:layout_width="@dimen/d7"
+            android:layout_height="@dimen/d7"
+            android:src="@raw/smile_filled"
+            app:iconColor="@color/FG_3"/>
+        <TextView
+            android:textSize="@dimen/ja"
+            android:textColor="@color/FG_4"
+            android:id="@+id/tdc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/bl"
+            android:text="@string/niq"/>
+    </LinearLayout>
+</FrameLayout>

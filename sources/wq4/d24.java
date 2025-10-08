@@ -1,0 +1,11 @@
+package wq4;
+
+/* loaded from: classes9.dex */
+public class d24 extends com.tencent.mm.protobuf.e {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public d24() {
+        Boolean bool = Boolean.FALSE;
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "appId", 1, false, null), com.tencent.mm.protobuf.j.c(2, "productId", 1, false, null), com.tencent.mm.protobuf.j.c(3, "realProductId", 1, false, null), com.tencent.mm.protobuf.j.c(4, "shareDirectly", 7, false, bool), com.tencent.mm.protobuf.j.c(5, "ecSource", 1, false, null), com.tencent.mm.protobuf.j.c(6, "token", 1, false, null), com.tencent.mm.protobuf.j.c(7, "finderUsername", 1, false, null), com.tencent.mm.protobuf.j.c(8, "gmsgId", 1, false, null), com.tencent.mm.protobuf.j.c(9, "promoterKey", 1, false, null), com.tencent.mm.protobuf.j.c(10, "showQRCodeEntrance", 7, false, bool), com.tencent.mm.protobuf.j.c(11, "showCopyLinkEntrance", 7, false, bool), com.tencent.mm.protobuf.j.c(12, "showComplaintEntrance", 7, false, bool), com.tencent.mm.protobuf.j.c(13, "complaintliteAppId", 1, false, null), com.tencent.mm.protobuf.j.c(14, "complaintliteQuery", 1, false, null), com.tencent.mm.protobuf.j.c(15, "quickShareUsername", 1, false, null), com.tencent.mm.protobuf.j.c(16, "shopWindowInfo", 1, false, null), com.tencent.mm.protobuf.j.c(17, "copyLinkContent", 1, false, null), com.tencent.mm.protobuf.j.c(18, "shopWindowQuery", 1, false, null), com.tencent.mm.protobuf.j.c(19, "shareType", 2, false, 0), com.tencent.mm.protobuf.j.c(20, "useShopWindowCardV2", 7, false, bool), com.tencent.mm.protobuf.j.c(21, "enableGiveGiftEntrance", 7, false, bool), com.tencent.mm.protobuf.j.c(22, "hideGiveGiftEntrance", 7, false, bool), com.tencent.mm.protobuf.j.c(23, "cpsProductId", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(24, "shareDirectlyWithoutConfirmDialog", 7, false, bool), com.tencent.mm.protobuf.j.c(25, "showSuccessTips", 7, false, bool), com.tencent.mm.protobuf.j.c(26, "showShareTimeline", 7, false, bool), com.tencent.mm.protobuf.j.c(27, "enableShareTimeline", 7, false, bool), com.tencent.mm.protobuf.j.c(28, "passBuffer", 1, false, null)});
+        this.__printBytes = true;
+    }
+}

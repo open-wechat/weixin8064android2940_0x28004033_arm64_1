@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="c7">r/am/c7.webp</drawable>
+    <drawable name="cdf">r/am/cdf.xml</drawable>
+    <drawable name="cib">r/am/cib.xml</drawable>
+    <drawable name="si">r/am/si.webp</drawable>
+    <drawable name="cyw">r/am/cyw.xml</drawable>
+    <drawable name="a52">r/am/a52.xml</drawable>
+    <drawable name="d0t">r/am/d0t.webp</drawable>
+    <drawable name="csd">r/am/csd.png</drawable>
+    <drawable name="bdf">r/am/bdf.xml</drawable>
+    <drawable name="icon_backup_to_cloud_default">r/am/icon_backup_to_cloud_default.xml</drawable>
+    <drawable name="icon_backup_to_cloud_doing">r/am/icon_backup_to_cloud_doing.xml</drawable>
+    <drawable name="icon_backup_to_computer_default">r/am/icon_backup_to_computer_default.xml</drawable>
+    <drawable name="icon_backup_to_computer_doing">r/am/icon_backup_to_computer_doing.xml</drawable>
+    <drawable name="icon_backup_to_usb_default">r/am/icon_backup_to_usb_default.xml</drawable>
+    <drawable name="icon_backup_to_usb_doing">r/am/icon_backup_to_usb_doing.xml</drawable>
+    <drawable name="icon_connect_usb_from_pc">r/am/icon_connect_usb_from_pc.xml</drawable>
+    <drawable name="icon_connect_usb_to_pc">r/am/icon_connect_usb_to_pc.xml</drawable>
+    <drawable name="icon_restore_from_cloud_default">r/am/icon_restore_from_cloud_default.xml</drawable>
+    <drawable name="icon_restore_from_cloud_doing">r/am/icon_restore_from_cloud_doing.xml</drawable>
+    <drawable name="icon_restore_from_computer_default">r/am/icon_restore_from_computer_default.xml</drawable>
+    <drawable name="icon_restore_from_computer_doing">r/am/icon_restore_from_computer_doing.xml</drawable>
+    <drawable name="icon_restore_from_usb_default">r/am/icon_restore_from_usb_default.xml</drawable>
+    <drawable name="icon_restore_from_usb_doing">r/am/icon_restore_from_usb_doing.xml</drawable>
+    <drawable name="cny">r/am/cny.xml</drawable>
+    <drawable name="ckt">r/am/ckt.xml</drawable>
+</resources>

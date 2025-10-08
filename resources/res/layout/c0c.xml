@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.ui.base.MaskLayout
+        android:layout_gravity="center"
+        android:id="@+id/h_2"
+        android:padding="2dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="2dp">
+        <ImageView
+            android:id="@+id/h88"
+            android:focusable="false"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </com.tencent.mm.ui.base.MaskLayout>
+    <ImageView
+        android:layout_gravity="center"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="2dp"
+        android:src="@drawable/ap1"/>
+</LinearLayout>

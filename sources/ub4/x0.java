@@ -1,0 +1,22 @@
+package ub4;
+
+import android.view.ViewGroup;
+import com.tencent.mm.R;
+
+/* loaded from: classes7.dex */
+public final class x0 extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d */
+    public final /* synthetic */ g1 f371993d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public x0(g1 g1Var) {
+        super(0);
+        this.f371993d = g1Var;
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        return (ViewGroup) this.f371993d.findViewById(R.id.loo);
+    }
+}

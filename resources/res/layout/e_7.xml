@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@null"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/n6">
+    <com.tencent.mm.xcompat.viewpager2.widget.ViewPager2
+        android:id="@+id/t7r"
+        android:background="@null"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:spacing="0dp"
+        android:layout_below="@+id/mkn"
+        android:layout_centerHorizontal="true"
+        android:unselectedAlpha="1.2"
+        android:transitionGroup="true"/>
+    <com.tencent.mm.plugin.media.view.gesture.XGestureInterceptorView
+        android:id="@+id/u6f"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</RelativeLayout>

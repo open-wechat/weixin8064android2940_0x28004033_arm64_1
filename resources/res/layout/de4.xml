@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/py5"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@raw/wallet_article"/>
+    <TextView
+        android:textSize="15dp"
+        android:textColor="@color/FG_1"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/lh2"
+        android:maxLines="2"/>
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/FG_2"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/lh1"
+        android:maxLines="2"/>
+</LinearLayout>

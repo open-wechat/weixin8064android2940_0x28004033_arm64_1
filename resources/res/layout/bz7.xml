@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="top|center_horizontal"
+    android:orientation="horizontal"
+    android:id="@+id/ceh"
+    android:background="@color/c"
+    android:paddingTop="@dimen/hx"
+    android:paddingBottom="@dimen/hx"
+    android:focusable="false"
+    android:clickable="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false">
+    <include
+        layout="@layout/chc"
+        style="@style/f9"/>
+    <include
+        layout="@layout/chc"
+        style="@style/f9"/>
+    <include
+        layout="@layout/chc"
+        style="@style/f9"/>
+    <include
+        layout="@layout/chc"
+        style="@style/f9"/>
+    <include
+        layout="@layout/chc"
+        style="@style/f9"/>
+</LinearLayout>

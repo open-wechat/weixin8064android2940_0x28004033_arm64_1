@@ -1,0 +1,19 @@
+package com.tencent.mm.plugin.finder.extension.reddot;
+
+import android.util.SparseArray;
+
+/* loaded from: classes3.dex */
+public final class y5 extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public static final y5 f100246d = new y5();
+
+    public y5() {
+        super(0);
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        return new SparseArray();
+    }
+}

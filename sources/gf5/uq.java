@@ -1,0 +1,82 @@
+package gf5;
+
+/* loaded from: classes8.dex */
+public class uq extends com.tencent.mm.protobuf.f {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f245111d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public int f245112e;
+
+    /* renamed from: f, reason: collision with root package name */
+    public final boolean[] f245113f = new boolean[3];
+
+    static {
+        new uq();
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    /* renamed from: b, reason: merged with bridge method [inline-methods] */
+    public uq parseFrom(byte[] bArr) {
+        return (uq) super.parseFrom(bArr);
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public boolean compareContent(com.tencent.mm.protobuf.f fVar) {
+        if (fVar == null || !(fVar instanceof uq)) {
+            return false;
+        }
+        uq uqVar = (uq) fVar;
+        return oy0.f.a(Integer.valueOf(this.f245111d), Integer.valueOf(uqVar.f245111d)) && oy0.f.a(Integer.valueOf(this.f245112e), Integer.valueOf(uqVar.f245112e));
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public com.tencent.mm.protobuf.f newInstance() {
+        return new uq();
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public final int op(int i16, Object... objArr) {
+        boolean[] zArr = this.f245113f;
+        if (i16 == 0) {
+            ll5.a aVar = (ll5.a) objArr[0];
+            if (zArr[1]) {
+                aVar.e(1, this.f245111d);
+            }
+            if (zArr[2]) {
+                aVar.e(2, this.f245112e);
+            }
+            return 0;
+        }
+        if (i16 == 1) {
+            int iE = zArr[1] ? 0 + gl5.a.e(1, this.f245111d) : 0;
+            return zArr[2] ? iE + gl5.a.e(2, this.f245112e) : iE;
+        }
+        if (i16 == 2) {
+            hl5.a aVar2 = new hl5.a((byte[]) objArr[0], com.tencent.mm.protobuf.f.unknownTagHandler);
+            for (int nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2); nextFieldNumber > 0; nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2)) {
+                if (!super.populateBuilderWithField(aVar2, this, nextFieldNumber)) {
+                    aVar2.b();
+                }
+            }
+            return 0;
+        }
+        if (i16 != 3) {
+            return -1;
+        }
+        hl5.a aVar3 = (hl5.a) objArr[0];
+        int iIntValue = ((Integer) objArr[2]).intValue();
+        if (iIntValue == 1) {
+            this.f245111d = aVar3.g(iIntValue);
+            zArr[1] = true;
+            return 0;
+        }
+        if (iIntValue != 2) {
+            return -1;
+        }
+        this.f245112e = aVar3.g(iIntValue);
+        zArr[2] = true;
+        return 0;
+    }
+}

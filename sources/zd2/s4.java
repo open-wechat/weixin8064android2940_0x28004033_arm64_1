@@ -1,0 +1,120 @@
+package zd2;
+
+import java.util.LinkedList;
+import wq4.e15;
+import wq4.jb4;
+import wq4.o00;
+import wq4.ob4;
+import wq4.wa4;
+import wq4.ws1;
+import wq4.xa4;
+
+/* loaded from: classes3.dex */
+public abstract class s4 {
+    public static final void a(ws1 ws1Var, String tag, String prefix) {
+        LinkedList<o00> linkedList;
+        LinkedList linkedList2;
+        e15 e15Var;
+        com.tencent.mm.protobuf.g gVar;
+        e15 e15Var2;
+        e15 e15Var3;
+        kotlin.jvm.internal.o.g(ws1Var, "<this>");
+        kotlin.jvm.internal.o.g(tag, "tag");
+        kotlin.jvm.internal.o.g(prefix, "prefix");
+        com.tencent.mm.sdk.platformtools.m2.j(tag, "FinderLiveMilestoneLotteryInfo logInfo " + prefix + " id:" + ws1Var.f413671d + ", ext_flag:" + ws1Var.f413674g, null);
+        StringBuilder sb6 = new StringBuilder();
+        sb6.append(prefix);
+        sb6.append(" id:");
+        sb6.append(ws1Var.f413671d);
+        sb6.append(", base_info, begin_time:");
+        xa4 xa4Var = ws1Var.f413672e;
+        sb6.append(xa4Var != null ? Integer.valueOf(xa4Var.f414160d) : null);
+        sb6.append(", end_time:");
+        xa4 xa4Var2 = ws1Var.f413672e;
+        sb6.append(xa4Var2 != null ? Integer.valueOf(xa4Var2.f414161e) : null);
+        sb6.append(", remain_time:");
+        xa4 xa4Var3 = ws1Var.f413672e;
+        sb6.append(xa4Var3 != null ? Integer.valueOf(xa4Var3.f414162f) : null);
+        sb6.append(", status:");
+        xa4 xa4Var4 = ws1Var.f413672e;
+        sb6.append(xa4Var4 != null ? Integer.valueOf(xa4Var4.f414163g) : null);
+        sb6.append(", attend_type:");
+        xa4 xa4Var5 = ws1Var.f413672e;
+        sb6.append(xa4Var5 != null ? Integer.valueOf(xa4Var5.f414164h) : null);
+        sb6.append(",participate_count:");
+        xa4 xa4Var6 = ws1Var.f413672e;
+        sb6.append(xa4Var6 != null ? Integer.valueOf(xa4Var6.f414165i) : null);
+        sb6.append(",show_count:");
+        xa4 xa4Var7 = ws1Var.f413672e;
+        sb6.append(xa4Var7 != null ? Integer.valueOf(xa4Var7.f414166m) : null);
+        com.tencent.mm.sdk.platformtools.m2.j(tag, sb6.toString(), null);
+        StringBuilder sb7 = new StringBuilder();
+        sb7.append(prefix);
+        sb7.append(" id:");
+        sb7.append(ws1Var.f413671d);
+        sb7.append(", prize_info, count:");
+        jb4 jb4Var = ws1Var.f413673f;
+        sb7.append(jb4Var != null ? Integer.valueOf(jb4Var.f402245f) : null);
+        sb7.append(", prize_type:");
+        jb4 jb4Var2 = ws1Var.f413673f;
+        sb7.append(jb4Var2 != null ? Integer.valueOf(jb4Var2.f402246g) : null);
+        sb7.append(", wording:");
+        jb4 jb4Var3 = ws1Var.f413673f;
+        sb7.append(jb4Var3 != null ? jb4Var3.f402244e : null);
+        sb7.append(", img_url:");
+        jb4 jb4Var4 = ws1Var.f413673f;
+        sb7.append(jb4Var4 != null ? jb4Var4.f402243d : null);
+        com.tencent.mm.sdk.platformtools.m2.j(tag, sb7.toString(), null);
+        StringBuilder sb8 = new StringBuilder();
+        sb8.append(prefix);
+        sb8.append(" id:");
+        sb8.append(ws1Var.f413671d);
+        sb8.append(", prize_info, product_jump_info:coupon_id: ");
+        jb4 jb4Var5 = ws1Var.f413673f;
+        sb8.append((jb4Var5 == null || (e15Var3 = jb4Var5.f402247h) == null) ? null : e15Var3.f397837d);
+        sb8.append(",related_product_id: ");
+        jb4 jb4Var6 = ws1Var.f413673f;
+        sb8.append((jb4Var6 == null || (e15Var2 = jb4Var6.f402247h) == null) ? null : e15Var2.f397838e);
+        sb8.append(",jump_info: ");
+        jb4 jb4Var7 = ws1Var.f413673f;
+        sb8.append((jb4Var7 == null || (e15Var = jb4Var7.f402247h) == null || (gVar = e15Var.f397839f) == null) ? null : Integer.valueOf(gVar.f181696a.length));
+        com.tencent.mm.sdk.platformtools.m2.j(tag, sb8.toString(), null);
+        StringBuilder sb9 = new StringBuilder();
+        sb9.append(prefix);
+        sb9.append(" id:");
+        sb9.append(ws1Var.f413671d);
+        sb9.append(", attend_info:choiceSize:");
+        wa4 wa4Var = ws1Var.f413675h;
+        sb9.append((wa4Var == null || (linkedList2 = wa4Var.f413240f) == null) ? null : Integer.valueOf(linkedList2.size()));
+        sb9.append(",voting_id: ");
+        wa4 wa4Var2 = ws1Var.f413675h;
+        sb9.append(wa4Var2 != null ? wa4Var2.f413239e : null);
+        sb9.append(",voting_wording: ");
+        wa4 wa4Var3 = ws1Var.f413675h;
+        sb9.append(wa4Var3 != null ? wa4Var3.f413241g : null);
+        sb9.append(",voting_tips:");
+        wa4 wa4Var4 = ws1Var.f413675h;
+        sb9.append(wa4Var4 != null ? wa4Var4.f413242h : null);
+        sb9.append(",comment_wording: ");
+        wa4 wa4Var5 = ws1Var.f413675h;
+        sb9.append(wa4Var5 != null ? wa4Var5.f413238d : null);
+        com.tencent.mm.sdk.platformtools.m2.j(tag, sb9.toString(), null);
+        wa4 wa4Var6 = ws1Var.f413675h;
+        if (wa4Var6 != null && (linkedList = wa4Var6.f413240f) != null) {
+            for (o00 o00Var : linkedList) {
+                com.tencent.mm.sdk.platformtools.m2.j(tag, prefix + " choiceList, choice_id:" + o00Var.getInteger(0) + ", self_voted:" + o00Var.getInteger(2) + ", select_count:" + o00Var.getInteger(3) + ", choice_str_id:" + o00Var.getString(4) + ", wording:" + o00Var.getString(1), null);
+            }
+        }
+        StringBuilder sb10 = new StringBuilder();
+        sb10.append(prefix);
+        sb10.append(" id:");
+        sb10.append(ws1Var.f413671d);
+        sb10.append(", result_info:support_voting_result: ");
+        ob4 ob4Var = ws1Var.f413676i;
+        sb10.append(ob4Var != null ? Integer.valueOf(ob4Var.f406421f) : null);
+        sb10.append("voting_correct: ");
+        ob4 ob4Var2 = ws1Var.f413676i;
+        sb10.append(ob4Var2 != null ? Integer.valueOf(ob4Var2.f406422g) : null);
+        com.tencent.mm.sdk.platformtools.m2.j(tag, sb10.toString(), null);
+    }
+}

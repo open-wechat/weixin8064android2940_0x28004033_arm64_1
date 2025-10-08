@@ -1,0 +1,5 @@
+package wk2;
+
+/* loaded from: classes3.dex */
+public interface q0 {
+}

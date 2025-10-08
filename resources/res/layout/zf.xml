@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp">
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@raw/collect_main_qrcode_point"/>
+    <TextView
+        android:textSize="15dp"
+        android:textColor="@color/FG_0"
+        android:id="@+id/c3g"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="0dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="8dp"/>
+</LinearLayout>

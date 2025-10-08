@@ -1,0 +1,6 @@
+package p53;
+
+/* loaded from: classes7.dex */
+public interface y0 {
+    void a();
+}

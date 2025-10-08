@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:minHeight="@dimen/ho"
+    android:layout_weight="1">
+    <com.tencent.mm.ui.widget.MMRoundCornerImageView
+        android:id="@+id/h9o"
+        android:layout_width="@dimen/b0"
+        android:layout_height="@dimen/b0"
+        app:radius="2.4dp"/>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/oct"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/cn"
+        android:layout_weight="1">
+        <TextView
+            android:id="@android:id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="hello"
+            android:singleLine="true"
+            style="@style/ix"/>
+        <TextView
+            android:id="@+id/k7m"
+            android:visibility="gone"
+            android:layout_marginLeft="8dp"
+            style="@style/ry"/>
+        <TextView
+            android:textSize="10dp"
+            android:textColor="@color/ab0"
+            android:gravity="center"
+            android:id="@+id/o58"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:text="@string/wv"/>
+    </LinearLayout>
+</LinearLayout>

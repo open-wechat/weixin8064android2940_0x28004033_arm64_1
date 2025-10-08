@@ -1,0 +1,109 @@
+package com.tencent.tav.player;
+
+import android.content.Context;
+import android.media.AudioManager;
+
+/* loaded from: classes13.dex */
+public class AudioFocusHelper {
+    private AudioManager.OnAudioFocusChangeListener mAudioFocusListener;
+    private AudioManager mAudioManager;
+    private Context mContext;
+    private boolean mIsAudioFocus;
+    private Player mPlayer;
+
+    /* renamed from: com.tencent.tav.player.AudioFocusHelper$1 */
+    public class AnonymousClass1 implements AudioManager.OnAudioFocusChangeListener {
+        public AnonymousClass1() {
+        }
+
+        @Override // android.media.AudioManager.OnAudioFocusChangeListener
+        public void onAudioFocusChange(int i16) {
+            if (AudioFocusHelper.this.mPlayer == null) {
+                return;
+            }
+            try {
+                if (i16 == -2) {
+                    AudioFocusHelper.this.onAudioFocusLoss(true);
+                } else if (i16 == -1) {
+                    AudioFocusHelper.this.onAudioFocusLoss(false);
+                } else if (i16 != 1) {
+                } else {
+                    AudioFocusHelper.this.mIsAudioFocus = true;
+                }
+            } catch (Exception unused) {
+            }
+        }
+    }
+
+    public AudioFocusHelper(Context context, Player player) {
+        this.mContext = context;
+        this.mPlayer = player;
+    }
+
+    private void ensureAudioManager() {
+        if (this.mAudioManager == null) {
+            this.mAudioManager = (AudioManager) this.mContext.getSystemService("audio");
+        }
+    }
+
+    private AudioManager.OnAudioFocusChangeListener getAudioFocusChangeListener() {
+        if (this.mAudioFocusListener == null) {
+            this.mAudioFocusListener = new AudioManager.OnAudioFocusChangeListener() { // from class: com.tencent.tav.player.AudioFocusHelper.1
+                public AnonymousClass1() {
+                }
+
+                @Override // android.media.AudioManager.OnAudioFocusChangeListener
+                public void onAudioFocusChange(int i16) {
+                    if (AudioFocusHelper.this.mPlayer == null) {
+                        return;
+                    }
+                    try {
+                        if (i16 == -2) {
+                            AudioFocusHelper.this.onAudioFocusLoss(true);
+                        } else if (i16 == -1) {
+                            AudioFocusHelper.this.onAudioFocusLoss(false);
+                        } else if (i16 != 1) {
+                        } else {
+                            AudioFocusHelper.this.mIsAudioFocus = true;
+                        }
+                    } catch (Exception unused) {
+                    }
+                }
+            };
+        }
+        return this.mAudioFocusListener;
+    }
+
+    public void onAudioFocusLoss(boolean z16) {
+        if (!z16) {
+            this.mAudioManager.abandonAudioFocus(this.mAudioFocusListener);
+            this.mIsAudioFocus = false;
+        }
+        Player player = this.mPlayer;
+        if (player == null || !player.isPlaying()) {
+            return;
+        }
+        this.mPlayer.pause();
+    }
+
+    public void release() {
+        AudioManager audioManager = this.mAudioManager;
+        if (audioManager != null) {
+            audioManager.abandonAudioFocus(this.mAudioFocusListener);
+            this.mAudioManager = null;
+            this.mAudioFocusListener = null;
+            this.mIsAudioFocus = false;
+        }
+        if (this.mPlayer != null) {
+            this.mPlayer = null;
+        }
+    }
+
+    public void requestFocus() {
+        ensureAudioManager();
+        if (this.mIsAudioFocus) {
+            return;
+        }
+        this.mIsAudioFocus = this.mAudioManager.requestAudioFocus(getAudioFocusChangeListener(), 3, 1) == 1;
+    }
+}

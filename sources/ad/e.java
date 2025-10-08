@@ -1,0 +1,6 @@
+package ad;
+
+/* loaded from: classes6.dex */
+public interface e {
+    void a(d dVar);
+}

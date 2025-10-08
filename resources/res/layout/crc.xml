@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.plugin.sns.cover.preview.SnsCoverFadeImageView
+        android:id="@+id/n7t"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <com.tencent.mm.plugin.sns.cover.preview.SnsCoverNoFadeImageView
+        android:id="@+id/oyc"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <View
+        android:id="@+id/n7q"
+        android:layout_width="match_parent"
+        android:layout_height="256dp"/>
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/n7p"
+        android:layout_width="match_parent"
+        android:layout_height="128dp"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

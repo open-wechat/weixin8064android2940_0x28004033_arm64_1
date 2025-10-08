@@ -1,0 +1,73 @@
+package wq4;
+
+/* loaded from: classes9.dex */
+public class iq1 extends com.tencent.mm.protobuf.f {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f401807d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public int f401808e;
+
+    /* renamed from: f, reason: collision with root package name */
+    public int f401809f;
+
+    /* renamed from: g, reason: collision with root package name */
+    public int f401810g;
+
+    @Override // com.tencent.mm.protobuf.f
+    public boolean compareContent(com.tencent.mm.protobuf.f fVar) {
+        if (fVar == null || !(fVar instanceof iq1)) {
+            return false;
+        }
+        iq1 iq1Var = (iq1) fVar;
+        return oy0.f.a(Integer.valueOf(this.f401807d), Integer.valueOf(iq1Var.f401807d)) && oy0.f.a(Integer.valueOf(this.f401808e), Integer.valueOf(iq1Var.f401808e)) && oy0.f.a(Integer.valueOf(this.f401809f), Integer.valueOf(iq1Var.f401809f)) && oy0.f.a(Integer.valueOf(this.f401810g), Integer.valueOf(iq1Var.f401810g));
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public final int op(int i16, Object... objArr) {
+        if (i16 == 0) {
+            ll5.a aVar = (ll5.a) objArr[0];
+            aVar.e(1, this.f401807d);
+            aVar.e(2, this.f401808e);
+            aVar.e(3, this.f401809f);
+            aVar.e(4, this.f401810g);
+            return 0;
+        }
+        if (i16 == 1) {
+            return gl5.a.e(1, this.f401807d) + 0 + gl5.a.e(2, this.f401808e) + gl5.a.e(3, this.f401809f) + gl5.a.e(4, this.f401810g);
+        }
+        if (i16 == 2) {
+            hl5.a aVar2 = new hl5.a((byte[]) objArr[0], com.tencent.mm.protobuf.f.unknownTagHandler);
+            for (int nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2); nextFieldNumber > 0; nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2)) {
+                if (!super.populateBuilderWithField(aVar2, this, nextFieldNumber)) {
+                    aVar2.b();
+                }
+            }
+            return 0;
+        }
+        if (i16 != 3) {
+            return -1;
+        }
+        hl5.a aVar3 = (hl5.a) objArr[0];
+        iq1 iq1Var = (iq1) objArr[1];
+        int iIntValue = ((Integer) objArr[2]).intValue();
+        if (iIntValue == 1) {
+            iq1Var.f401807d = aVar3.g(iIntValue);
+            return 0;
+        }
+        if (iIntValue == 2) {
+            iq1Var.f401808e = aVar3.g(iIntValue);
+            return 0;
+        }
+        if (iIntValue == 3) {
+            iq1Var.f401809f = aVar3.g(iIntValue);
+            return 0;
+        }
+        if (iIntValue != 4) {
+            return -1;
+        }
+        iq1Var.f401810g = aVar3.g(iIntValue);
+        return 0;
+    }
+}

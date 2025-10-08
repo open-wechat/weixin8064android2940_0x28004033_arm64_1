@@ -1,0 +1,46 @@
+package m04;
+
+import com.tencent.mm.plugin.sns.ui.FlipView;
+import com.tencent.mm.plugin.sns.ui.monitor.SnsMethodCalculate;
+import kotlin.Result;
+import kotlin.coroutines.Continuation;
+
+/* loaded from: classes4.dex */
+public final class d0 extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ FlipView f301699d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ com.tencent.mm.plugin.sns.ui.c3 f301700e;
+
+    /* renamed from: f, reason: collision with root package name */
+    public final /* synthetic */ com.tencent.mm.plugin.sns.ui.b3 f301701f;
+
+    /* renamed from: g, reason: collision with root package name */
+    public final /* synthetic */ Continuation f301702g;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public d0(FlipView flipView, com.tencent.mm.plugin.sns.ui.c3 c3Var, com.tencent.mm.plugin.sns.ui.b3 b3Var, Continuation continuation) {
+        super(1);
+        this.f301699d = flipView;
+        this.f301700e = c3Var;
+        this.f301701f = b3Var;
+        this.f301702g = continuation;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object obj) {
+        SnsMethodCalculate.markStartTimeMs("invoke", "com.tencent.mm.plugin.sns.ui.sheet.FlipViewOpenMaterials$tryEnableOpenMaterialsForCurrentMaterial$1$controller$4$isGranted$2$1");
+        boolean zBooleanValue = ((Boolean) obj).booleanValue();
+        SnsMethodCalculate.markStartTimeMs("invoke", "com.tencent.mm.plugin.sns.ui.sheet.FlipViewOpenMaterials$tryEnableOpenMaterialsForCurrentMaterial$1$controller$4$isGranted$2$1");
+        FlipView flipView = this.f301699d;
+        flipView.v(this.f301700e);
+        flipView.u(this.f301701f);
+        this.f301702g.resumeWith(Result.m311constructorimpl(Boolean.valueOf(zBooleanValue)));
+        SnsMethodCalculate.markEndTimeMs("invoke", "com.tencent.mm.plugin.sns.ui.sheet.FlipViewOpenMaterials$tryEnableOpenMaterialsForCurrentMaterial$1$controller$4$isGranted$2$1");
+        oh5.f0 f0Var = oh5.f0.f319900a;
+        SnsMethodCalculate.markEndTimeMs("invoke", "com.tencent.mm.plugin.sns.ui.sheet.FlipViewOpenMaterials$tryEnableOpenMaterialsForCurrentMaterial$1$controller$4$isGranted$2$1");
+        return f0Var;
+    }
+}

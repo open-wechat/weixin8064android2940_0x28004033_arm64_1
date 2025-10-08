@@ -1,0 +1,30 @@
+package vi2;
+
+/* loaded from: classes.dex */
+public final class b extends kotlin.jvm.internal.q implements di5.p {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ c f382197d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public b(c cVar) {
+        super(2);
+        this.f382197d = cVar;
+    }
+
+    @Override // di5.p
+    public Object invoke(Object obj, Object obj2) {
+        boolean zBooleanValue = ((Boolean) obj).booleanValue();
+        String str = (String) obj2;
+        StringBuilder sb6 = new StringBuilder("success:");
+        sb6.append(zBooleanValue);
+        sb6.append(" , filePath:");
+        sb6.append(str);
+        sb6.append(", fileExist:");
+        c cVar = this.f382197d;
+        sb6.append(up4.a.b(cVar.f382203d));
+        com.tencent.mm.sdk.platformtools.m2.j("FinderMusicCheckUIC", sb6.toString(), null);
+        ah0.v.V(new a(cVar, str, zBooleanValue));
+        return oh5.f0.f319900a;
+    }
+}

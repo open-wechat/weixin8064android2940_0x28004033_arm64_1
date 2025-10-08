@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="164dp"
+    android:layout_height="64dp"
+    android:layout_marginRight="@dimen/dv">
+    <com.tencent.mm.ui.widget.MMRoundCornerImageView
+        android:id="@+id/fn3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@null"
+        android:scaleType="centerCrop"
+        app:radius="10dp"/>
+    <com.tencent.neattextview.textview.view.NeatTextView
+        android:textSize="14dp"
+        android:textColor="@color/an"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/fn4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/cn"
+        android:maxLines="1"/>
+</FrameLayout>

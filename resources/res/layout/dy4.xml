@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/sd_"
+        android:background="@drawable/bta"
+        android:paddingLeft="@dimen/ajw"
+        android:paddingTop="@dimen/ajw"
+        android:paddingRight="@dimen/ajw"
+        android:paddingBottom="@dimen/ajr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/aii"
+        android:layout_marginRight="@dimen/aii">
+        <com.tencent.mm.plugin.appbrand.widget.recent.AppBrandRecentTaskView
+            android:id="@+id/sd8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <com.tencent.mm.plugin.appbrand.widget.recent.AppBrandCommonUsedTaskView
+            android:id="@+id/sd1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+    <com.tencent.mm.plugin.appbrand.widget.recent.AppBrandCloseTaskView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/scz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ajw"
+        android:layout_marginBottom="@dimen/aih"/>
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ck" parent="@style/cl">
+        <item name="ax">18.66dp</item>
+        <item name="e6">24dp</item>
+        <item name="fj">3.33dp</item>
+    </style>
+    <style name="wx" parent="@style/wv">
+        <item name="android:layout_gravity">0x50</item>
+        <item name="android:layout_marginBottom">5dp</item>
+    </style>
+    <style name="x0" parent="">
+        <item name="android:textSize">@dimen/ia</item>
+        <item name="android:textColor">@color/a17</item>
+        <item name="android:layout_gravity">0x30</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginTop">7dp</item>
+        <item name="android:layout_marginRight">5dp</item>
+    </style>
+    <style name="x1" parent="@style/wv">
+        <item name="android:layout_gravity">0x50</item>
+        <item name="android:paddingRight">5dp</item>
+        <item name="android:visibility">1</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+</resources>

@@ -1,0 +1,14 @@
+package wq4;
+
+import com.tencent.mm.protocal.protobuf.FinderJumpInfo;
+import com.tencent.thumbplayer.tplayer.plugins.report.TPReportKeys;
+
+/* loaded from: classes7.dex */
+public class jo1 extends com.tencent.mm.protobuf.e {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public jo1() {
+        Boolean bool = Boolean.FALSE;
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "reward_product_id", 1, false, null), com.tencent.mm.protobuf.j.c(2, "business_type", 2, false, 0), com.tencent.mm.protobuf.j.c(3, "thumbnail_file_url", 1, false, null), com.tencent.mm.protobuf.j.c(4, "preview_pag_url", 1, false, null), com.tencent.mm.protobuf.j.c(5, "animation_pag_url", 1, false, null), com.tencent.mm.protobuf.j.c(6, "thumbnail_file_md5", 1, false, null), com.tencent.mm.protobuf.j.c(7, "preview_pag_md5", 1, false, null), com.tencent.mm.protobuf.j.c(8, "animation_pag_md5", 1, false, null), com.tencent.mm.protobuf.j.c(9, TPReportKeys.PlayerStep.PLAYER_TRACK_NAME, 1, false, null), com.tencent.mm.protobuf.j.c(10, oa.b.PRICE, 5, false, Float.valueOf(0.0f)), com.tencent.mm.protobuf.j.c(11, "gift_type", 2, false, 0), com.tencent.mm.protobuf.j.c(12, "unlock_intimacy_level", 2, false, 0), com.tencent.mm.protobuf.j.c(13, "flag", 2, false, 0), com.tencent.mm.protobuf.j.c(14, "landscape_animation_pag_url", 1, false, null), com.tencent.mm.protobuf.j.c(15, "landscape_animation_pag_md5", 1, false, null), com.tencent.mm.protobuf.j.c(16, "custom_info", 6, false, null), com.tencent.mm.protobuf.j.c(17, "unlock_global_reward_level", 2, false, 0), com.tencent.mm.protobuf.j.c(18, "tag_color", 1, false, null), com.tencent.mm.protobuf.j.c(19, "tag_text", 1, false, null), com.tencent.mm.protobuf.j.c(20, "unlock_member_level", 2, false, 0), com.tencent.mm.protobuf.j.c(21, "interactive_gift_url", 1, false, null), com.tencent.mm.protobuf.j.c(22, "interactive_gift_md5", 1, false, null), com.tencent.mm.protobuf.j.c(23, "duration_time", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.b(24, "batch_give_config_list", 8, false, oo1.class, null), com.tencent.mm.protobuf.j.c(25, "description", 1, false, null), com.tencent.mm.protobuf.j.b(26, "jump_info", 8, false, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.c(27, "need_unlock", 7, false, bool), com.tencent.mm.protobuf.j.c(28, "disable_combo", 7, false, bool), com.tencent.mm.protobuf.j.b(29, "multi_animation_list", 8, true, rf4.class, null), com.tencent.mm.protobuf.j.b(30, "switch_skin_info", 8, false, r56.class, null), com.tencent.mm.protobuf.j.b(31, "custom_gift_info", 8, false, b70.class, null), com.tencent.mm.protobuf.j.c(32, "free_gift_seq", 2, false, 0), com.tencent.mm.protobuf.j.b(33, "foreground_info", 8, false, jv2.class, null), com.tencent.mm.protobuf.j.c(34, "use_rfx_pag", 7, false, bool)});
+        this.__printBytes = true;
+    }
+}

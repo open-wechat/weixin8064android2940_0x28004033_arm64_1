@@ -1,0 +1,5 @@
+package com.tencent.mm.plugin.webview.ui.tools.fts;
+
+/* loaded from: classes6.dex */
+public class MMSosWebViewUI extends SosWebViewUI {
+}

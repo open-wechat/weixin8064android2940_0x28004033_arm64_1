@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/aju"
+        android:textStyle="normal"
+        android:textColor="@color/ahf"
+        android:id="@+id/obc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/aii"
+        android:text="@string/mel"/>
+    <com.tencent.mm.plugin.appbrand.widget.recent.AppBrandRecentTaskRecyclerView
+        android:id="@+id/sd7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <com.tencent.mm.plugin.appbrand.widget.recent.AppBrandTaskRecyclerView
+        android:id="@+id/sd6"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

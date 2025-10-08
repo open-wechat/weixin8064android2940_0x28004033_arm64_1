@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="end|bottom"
+    android:orientation="horizontal"
+    android:id="@+id/s70"
+    android:background="@drawable/d2c"
+    android:paddingBottom="@dimen/ais"
+    android:layout_width="@dimen/ajw"
+    android:layout_height="@dimen/ajw"
+    android:paddingEnd="@dimen/ais">
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_width="@dimen/cn"
+        android:layout_height="@dimen/cn"
+        android:src="@raw/icons_filled_live_photo"
+        app:iconColor="@color/an"/>
+</LinearLayout>

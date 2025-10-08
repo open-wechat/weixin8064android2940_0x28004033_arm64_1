@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="@dimen/h2"
+        android:textColor="@color/Red_80"
+        android:id="@+id/cr7"
+        android:background="@color/BW_0_Alpha_0_5"
+        android:padding="@dimen/bl"
+        android:layout_width="200dp"
+        android:layout_height="255dp"
+        android:layout_margin="@dimen/cn"
+        android:layout_alignParentTop="true"
+        android:lineSpacingExtra="@dimen/bl"
+        android:layout_alignParentEnd="true"/>
+</RelativeLayout>

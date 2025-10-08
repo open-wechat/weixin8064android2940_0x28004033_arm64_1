@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="62dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="6dp">
+    <com.tencent.mm.ui.widget.MMRoundCornerImageView
+        android:id="@+id/l74"
+        android:layout_width="62dp"
+        android:layout_height="62dp"
+        android:scaleType="centerCrop"
+        app:radius="@dimen/bn"/>
+    <TextView
+        android:textSize="@dimen/c9"
+        android:textColor="#e5000000"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@+id/l7a"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/bl"
+        android:maxLines="1"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/l51"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="12dp"
+            android:textColor="#e5000000"
+            android:id="@+id/tum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:textSize="10dp"
+            android:textColor="@color/UN_BW_0_Alpha_0_3"
+            android:ellipsize="end"
+            android:id="@+id/tg8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:layout_marginStart="2dp"/>
+    </LinearLayout>
+</LinearLayout>

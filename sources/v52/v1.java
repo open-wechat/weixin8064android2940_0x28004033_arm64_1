@@ -1,0 +1,22 @@
+package v52;
+
+import com.tencent.mm.plugin.finder.feed.model.internal.IResponse;
+
+/* loaded from: classes3.dex */
+public final class v1 extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d */
+    public final /* synthetic */ y1 f378685d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public v1(y1 y1Var) {
+        super(1);
+        this.f378685d = y1Var;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object obj) {
+        y1.a(this.f378685d, (IResponse) obj, false);
+        return oh5.f0.f319900a;
+    }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <inset
+            android:insetLeft="@dimen/dv"
+            android:insetRight="@dimen/dv"
+            android:insetTop="@dimen/c8"
+            android:insetBottom="@dimen/c8">
+            <shape android:shape="rectangle">
+                <corners android:radius="50dp"/>
+                <solid android:color="@color/k"/>
+            </shape>
+        </inset>
+    </item>
+</selector>

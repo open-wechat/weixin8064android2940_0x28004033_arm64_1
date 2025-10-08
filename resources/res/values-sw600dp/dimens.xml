@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="k6">24dp</dimen>
+    <dimen name="k7">80dp</dimen>
+    <dimen name="k8">64dp</dimen>
+    <dimen name="k9">8dp</dimen>
+    <dimen name="k_">8dp</dimen>
+    <dimen name="kl">580dp</dimen>
+    <dimen name="tn">320dp</dimen>
+    <dimen name="tr">@dimen/tq</dimen>
+    <dimen name="tt">160dp</dimen>
+</resources>

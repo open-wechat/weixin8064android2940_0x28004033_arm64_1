@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/n6">
+    <ScrollView
+        android:scrollbars="none"
+        style="@style/kj">
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:paddingLeft="13dp"
+            android:paddingRight="13dp"
+            style="@style/ij">
+            <ImageView
+                android:paddingBottom="33dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/bja"/>
+            <TextView
+                android:gravity="center"
+                android:paddingBottom="20dp"
+                android:text="@string/h65"
+                android:lineSpacingExtra="4dp"
+                style="@style/ik"/>
+            <Button
+                android:textSize="20dp"
+                android:id="@+id/k5n"
+                android:text="@string/h66"
+                style="@style/kq"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

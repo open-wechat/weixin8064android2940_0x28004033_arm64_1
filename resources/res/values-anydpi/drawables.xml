@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="bff">r/ac/bff.xml</drawable>
+    <drawable name="bfg">r/ac/bfg.xml</drawable>
+    <drawable name="agz">r/ac/agz.xml</drawable>
+    <drawable name="bdv">r/ac/bdv.xml</drawable>
+    <drawable name="bdw">r/ac/bdw.xml</drawable>
+    <drawable name="bdx">r/ac/bdx.xml</drawable>
+    <drawable name="bdy">r/ac/bdy.xml</drawable>
+    <drawable name="bdz">r/ac/bdz.xml</drawable>
+</resources>

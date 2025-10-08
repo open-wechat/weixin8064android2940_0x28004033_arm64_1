@@ -1,0 +1,13 @@
+package z94;
+
+import com.tencent.mm.ui.widget.dialog.t1;
+
+/* loaded from: classes10.dex */
+public class g implements t1 {
+    public g(h hVar) {
+    }
+
+    @Override // com.tencent.mm.ui.widget.dialog.t1
+    public void a(boolean z16, String str) {
+    }
+}

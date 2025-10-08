@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/jtr"
+    android:background="@drawable/bjq"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Button
+        android:gravity="center"
+        android:id="@+id/hrn"
+        android:paddingLeft="@dimen/j3"
+        android:paddingRight="@dimen/j3"
+        android:layout_width="120dp"
+        android:layout_marginBottom="40dp"
+        android:text="@string/l_e"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        style="@style/kq"/>
+    <TextView
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:textColor="@color/ab0"
+        android:gravity="center"
+        android:id="@+id/juc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:text="@string/jcf"
+        android:layout_above="@+id/hrn"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

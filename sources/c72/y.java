@@ -1,0 +1,26 @@
+package c72;
+
+import wq4.qe0;
+
+/* loaded from: classes13.dex */
+public final class y extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ h0 f20192d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public y(h0 h0Var) {
+        super(1);
+        this.f20192d = h0Var;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object obj) {
+        qe0 restoreData = (qe0) obj;
+        kotlin.jvm.internal.o.g(restoreData, "restoreData");
+        h0 h0Var = this.f20192d;
+        h0Var.f20063a.a4("sticker cancel");
+        h0Var.a();
+        return oh5.f0.f319900a;
+    }
+}

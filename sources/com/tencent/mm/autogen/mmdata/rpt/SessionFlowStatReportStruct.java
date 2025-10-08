@@ -1,0 +1,38 @@
+package com.tencent.mm.autogen.mmdata.rpt;
+
+import ql3.a;
+
+/* loaded from: classes.dex */
+public final class SessionFlowStatReportStruct extends a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final String f57364d = "";
+
+    /* renamed from: e, reason: collision with root package name */
+    public final String f57365e = "";
+
+    @Override // ql3.a
+    public int g() {
+        return 16680;
+    }
+
+    @Override // ql3.a
+    public String m() {
+        StringBuffer stringBuffer = new StringBuffer("0,");
+        stringBuffer.append(this.f57364d);
+        stringBuffer.append(",0,0,0,0,0,0,");
+        stringBuffer.append(this.f57365e);
+        String string = stringBuffer.toString();
+        a(string);
+        return string;
+    }
+
+    @Override // ql3.a
+    public String n() {
+        StringBuffer stringBuffer = new StringBuffer("PID:0\r\nPName:");
+        stringBuffer.append(this.f57364d);
+        stringBuffer.append("\r\nSeq:0\r\nTbe:0\r\nIn:0\r\nStatCount:0\r\nSubSeq:0\r\nSubSeqSum:0\r\nStat:");
+        stringBuffer.append(this.f57365e);
+        return stringBuffer.toString();
+    }
+}

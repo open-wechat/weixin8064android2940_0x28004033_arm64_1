@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:paddingTop="17dp"
+    android:paddingBottom="17dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="17dp"
+        android:textColor="@color/a0b"
+        android:ellipsize="end"
+        android:id="@+id/cu2"
+        android:paddingRight="2dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:lines="1"
+        android:layout_toLeftOf="@+id/gcl"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"/>
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:id="@+id/gcl"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:layout_width="48dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="@dimen/j3"
+        android:layout_marginRight="8dp"
+        android:layout_toLeftOf="@+id/nsz"
+        android:layout_centerInParent="true"/>
+    <com.tencent.mm.ui.widget.MMSwitchBtn
+        android:id="@+id/nsz"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="40dp"
+        android:layout_height="@dimen/je"
+        android:button="@null"
+        android:layout_alignParentRight="true"
+        android:layout_centerInParent="true"/>
+</RelativeLayout>

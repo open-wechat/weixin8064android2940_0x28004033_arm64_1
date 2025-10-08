@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="10dp"
+    style="@style/n6">
+    <EditText
+        android:gravity="top"
+        android:id="@+id/cgi"
+        android:background="@null"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:hint="@string/hs8"
+        android:singleLine="false"
+        style="@style/ir"/>
+    <TextView
+        android:id="@+id/ct4"
+        android:layout_marginTop="20dp"
+        android:text="@string/ij9"
+        style="@style/ku"/>
+</LinearLayout>

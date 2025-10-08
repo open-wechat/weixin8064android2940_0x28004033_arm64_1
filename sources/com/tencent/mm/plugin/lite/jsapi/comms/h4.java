@@ -1,0 +1,20 @@
+package com.tencent.mm.plugin.lite.jsapi.comms;
+
+import com.tencent.mm.sdk.platformtools.c7;
+import com.tencent.mm.sdk.platformtools.e7;
+
+/* loaded from: classes6.dex */
+public class h4 extends c7 {
+
+    /* renamed from: a */
+    public final /* synthetic */ e7[] f135067a;
+
+    public h4(j4 j4Var, e7[] e7VarArr) {
+        this.f135067a = e7VarArr;
+    }
+
+    @Override // com.tencent.mm.sdk.platformtools.c7
+    public void b(e7 e7Var) {
+        this.f135067a[0] = e7Var;
+    }
+}

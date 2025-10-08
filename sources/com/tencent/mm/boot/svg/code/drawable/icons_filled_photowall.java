@@ -1,0 +1,146 @@
+package com.tencent.mm.boot.svg.code.drawable;
+
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.os.Looper;
+import com.tencent.mm.svg.WeChatSVGRenderC2Java;
+import ev4.c;
+
+/* loaded from: classes12.dex */
+public class icons_filled_photowall extends c {
+    private final int width = 24;
+    private final int height = 24;
+
+    @Override // ev4.c
+    public int doCommand(int i16, Object... objArr) {
+        if (i16 == 0 || i16 == 1) {
+            return 24;
+        }
+        if (i16 != 2) {
+            return 0;
+        }
+        Canvas canvas = (Canvas) objArr[0];
+        Looper looper = (Looper) objArr[1];
+        c.instanceMatrix(looper);
+        c.instanceMatrixArray(looper);
+        Paint paintInstancePaint = c.instancePaint(looper);
+        paintInstancePaint.setFlags(385);
+        paintInstancePaint.setStyle(Paint.Style.FILL);
+        Paint paintInstancePaint2 = c.instancePaint(looper);
+        paintInstancePaint2.setFlags(385);
+        paintInstancePaint2.setStyle(Paint.Style.STROKE);
+        paintInstancePaint.setColor(-16777216);
+        paintInstancePaint2.setStrokeWidth(1.0f);
+        paintInstancePaint2.setStrokeCap(Paint.Cap.BUTT);
+        paintInstancePaint2.setStrokeJoin(Paint.Join.MITER);
+        paintInstancePaint2.setStrokeMiter(4.0f);
+        paintInstancePaint2.setPathEffect(null);
+        canvas.save();
+        Paint paintInstancePaint3 = c.instancePaint(paintInstancePaint, looper);
+        paintInstancePaint3.setColor(-436207616);
+        paintInstancePaint3.setColor(-436207616);
+        Path pathInstancePath = c.instancePath(looper);
+        pathInstancePath.moveTo(3.7f, 9.8f);
+        pathInstancePath.lineTo(3.7f, 7.2f);
+        pathInstancePath.lineTo(6.3f, 7.2f);
+        pathInstancePath.lineTo(6.3f, 9.8f);
+        pathInstancePath.lineTo(3.7f, 9.8f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(2.5f, 6.75f);
+        pathInstancePath.cubicTo(2.5f, 6.33579f, 2.83579f, 6.0f, 3.25f, 6.0f);
+        pathInstancePath.lineTo(6.75f, 6.0f);
+        pathInstancePath.cubicTo(7.16421f, 6.0f, 7.5f, 6.33579f, 7.5f, 6.75f);
+        pathInstancePath.lineTo(7.5f, 10.25f);
+        pathInstancePath.cubicTo(7.5f, 10.6642f, 7.16421f, 11.0f, 6.75f, 11.0f);
+        pathInstancePath.lineTo(3.25f, 11.0f);
+        pathInstancePath.cubicTo(2.83579f, 11.0f, 2.5f, 10.6642f, 2.5f, 10.25f);
+        pathInstancePath.lineTo(2.5f, 6.75f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(10.7f, 9.8f);
+        pathInstancePath.lineTo(10.7f, 7.2f);
+        pathInstancePath.lineTo(13.3f, 7.2f);
+        pathInstancePath.lineTo(13.3f, 9.8f);
+        pathInstancePath.lineTo(10.7f, 9.8f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(9.5f, 6.75f);
+        pathInstancePath.cubicTo(9.5f, 6.33579f, 9.83579f, 6.0f, 10.25f, 6.0f);
+        pathInstancePath.lineTo(13.75f, 6.0f);
+        pathInstancePath.cubicTo(14.1642f, 6.0f, 14.5f, 6.33579f, 14.5f, 6.75f);
+        pathInstancePath.lineTo(14.5f, 10.25f);
+        pathInstancePath.cubicTo(14.5f, 10.6642f, 14.1642f, 11.0f, 13.75f, 11.0f);
+        pathInstancePath.lineTo(10.25f, 11.0f);
+        pathInstancePath.cubicTo(9.83579f, 11.0f, 9.5f, 10.6642f, 9.5f, 10.25f);
+        pathInstancePath.lineTo(9.5f, 6.75f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(17.7f, 7.2f);
+        pathInstancePath.lineTo(17.7f, 9.8f);
+        pathInstancePath.lineTo(20.3f, 9.8f);
+        pathInstancePath.lineTo(20.3f, 7.2f);
+        pathInstancePath.lineTo(17.7f, 7.2f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(17.25f, 6.0f);
+        pathInstancePath.cubicTo(16.8358f, 6.0f, 16.5f, 6.33579f, 16.5f, 6.75f);
+        pathInstancePath.lineTo(16.5f, 10.25f);
+        pathInstancePath.cubicTo(16.5f, 10.6642f, 16.8358f, 11.0f, 17.25f, 11.0f);
+        pathInstancePath.lineTo(20.75f, 11.0f);
+        pathInstancePath.cubicTo(21.1642f, 11.0f, 21.5f, 10.6642f, 21.5f, 10.25f);
+        pathInstancePath.lineTo(21.5f, 6.75f);
+        pathInstancePath.cubicTo(21.5f, 6.33579f, 21.1642f, 6.0f, 20.75f, 6.0f);
+        pathInstancePath.lineTo(17.25f, 6.0f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(3.7f, 16.8f);
+        pathInstancePath.lineTo(3.7f, 14.2f);
+        pathInstancePath.lineTo(6.3f, 14.2f);
+        pathInstancePath.lineTo(6.3f, 16.8f);
+        pathInstancePath.lineTo(3.7f, 16.8f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(2.5f, 13.75f);
+        pathInstancePath.cubicTo(2.5f, 13.3358f, 2.83579f, 13.0f, 3.25f, 13.0f);
+        pathInstancePath.lineTo(6.75f, 13.0f);
+        pathInstancePath.cubicTo(7.16421f, 13.0f, 7.5f, 13.3358f, 7.5f, 13.75f);
+        pathInstancePath.lineTo(7.5f, 17.25f);
+        pathInstancePath.cubicTo(7.5f, 17.6642f, 7.16421f, 18.0f, 6.75f, 18.0f);
+        pathInstancePath.lineTo(3.25f, 18.0f);
+        pathInstancePath.cubicTo(2.83579f, 18.0f, 2.5f, 17.6642f, 2.5f, 17.25f);
+        pathInstancePath.lineTo(2.5f, 13.75f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(10.7f, 14.2f);
+        pathInstancePath.lineTo(10.7f, 16.8f);
+        pathInstancePath.lineTo(13.3f, 16.8f);
+        pathInstancePath.lineTo(13.3f, 14.2f);
+        pathInstancePath.lineTo(10.7f, 14.2f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(10.25f, 13.0f);
+        pathInstancePath.cubicTo(9.83579f, 13.0f, 9.5f, 13.3358f, 9.5f, 13.75f);
+        pathInstancePath.lineTo(9.5f, 17.25f);
+        pathInstancePath.cubicTo(9.5f, 17.6642f, 9.83579f, 18.0f, 10.25f, 18.0f);
+        pathInstancePath.lineTo(13.75f, 18.0f);
+        pathInstancePath.cubicTo(14.1642f, 18.0f, 14.5f, 17.6642f, 14.5f, 17.25f);
+        pathInstancePath.lineTo(14.5f, 13.75f);
+        pathInstancePath.cubicTo(14.5f, 13.3358f, 14.1642f, 13.0f, 13.75f, 13.0f);
+        pathInstancePath.lineTo(10.25f, 13.0f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(17.7f, 16.8f);
+        pathInstancePath.lineTo(17.7f, 14.2f);
+        pathInstancePath.lineTo(20.3f, 14.2f);
+        pathInstancePath.lineTo(20.3f, 16.8f);
+        pathInstancePath.lineTo(17.7f, 16.8f);
+        pathInstancePath.close();
+        pathInstancePath.moveTo(16.5f, 13.75f);
+        pathInstancePath.cubicTo(16.5f, 13.3358f, 16.8358f, 13.0f, 17.25f, 13.0f);
+        pathInstancePath.lineTo(20.75f, 13.0f);
+        pathInstancePath.cubicTo(21.1642f, 13.0f, 21.5f, 13.3358f, 21.5f, 13.75f);
+        pathInstancePath.lineTo(21.5f, 17.25f);
+        pathInstancePath.cubicTo(21.5f, 17.6642f, 21.1642f, 18.0f, 20.75f, 18.0f);
+        pathInstancePath.lineTo(17.25f, 18.0f);
+        pathInstancePath.cubicTo(16.8358f, 18.0f, 16.5f, 17.6642f, 16.5f, 17.25f);
+        pathInstancePath.lineTo(16.5f, 13.75f);
+        pathInstancePath.close();
+        WeChatSVGRenderC2Java.setFillType(pathInstancePath, 2);
+        canvas.drawPath(pathInstancePath, paintInstancePaint3);
+        canvas.restore();
+        c.done(looper);
+        return 0;
+    }
+}

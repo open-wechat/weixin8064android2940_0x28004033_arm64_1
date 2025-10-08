@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="emoji_grid_item_bottom">r/r/emoji_grid_item_bottom.9.png</drawable>
+    <drawable name="emoji_grid_item_left">r/r/emoji_grid_item_left.9.png</drawable>
+    <drawable name="emoji_grid_item_middle">r/r/emoji_grid_item_middle.9.png</drawable>
+    <drawable name="agz">r/r/agz.png</drawable>
+    <drawable name="bdv">r/r/bdv.webp</drawable>
+    <drawable name="bdw">r/r/bdw.webp</drawable>
+    <drawable name="bdx">r/r/bdx.webp</drawable>
+    <drawable name="bdy">r/r/bdy.webp</drawable>
+    <drawable name="bdz">r/r/bdz.png</drawable>
+</resources>

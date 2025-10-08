@@ -1,0 +1,28 @@
+package lx2;
+
+import java.util.Iterator;
+
+/* loaded from: classes5.dex */
+public class f implements Iterator {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f301262d = 0;
+
+    public f(g gVar, e eVar) {
+    }
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.f301262d < 1;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        int i16 = this.f301262d;
+        this.f301262d = i16 + 1;
+        if (i16 == 0) {
+            return r.INSTANCE;
+        }
+        throw new IndexOutOfBoundsException("No more elements, total count: 1");
+    }
+}

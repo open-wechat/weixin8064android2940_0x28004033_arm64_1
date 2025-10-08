@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/svv"
+    android:paddingTop="@dimen/c9"
+    android:paddingBottom="@dimen/c9"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/c9">
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:id="@+id/tih"
+        android:layout_width="@dimen/cz"
+        android:layout_height="@dimen/cz"
+        android:src="@raw/arrow_double_regular"
+        app:iconColor="@color/u4"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintHorizontal_chainStyle="2"
+        app:layout_constraintLeft_toLeftOf="0"
+        app:layout_constraintRight_toLeftOf="@+id/tii"
+        app:layout_constraintTop_toTopOf="0"/>
+    <com.tencent.mm.plugin.finder.view.FinderCountDownTextView
+        android:textSize="@dimen/j4"
+        android:textColor="@color/u4"
+        android:id="@+id/tii"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/bj"
+        android:text="@string/m1m"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintHorizontal_chainStyle="2"
+        app:layout_constraintLeft_toRightOf="@+id/tih"
+        app:layout_constraintRight_toRightOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

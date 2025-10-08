@@ -1,0 +1,109 @@
+package com.tencent.tmassistantsdk.protocol.jce;
+
+import com.qq.taf.jce.JceDisplayer;
+import com.qq.taf.jce.JceInputStream;
+import com.qq.taf.jce.JceOutputStream;
+import com.qq.taf.jce.JceStruct;
+import com.qq.taf.jce.JceUtil;
+import com.tencent.mm.sdk.platformtools.m2;
+
+/* loaded from: classes11.dex */
+public final class Response extends JceStruct implements Cloneable {
+    static final /* synthetic */ boolean $assertionsDisabled = false;
+    private static final String TAG = "Response";
+    static byte[] cache_body;
+    static RspHead cache_head;
+    public byte[] body;
+    public RspHead head;
+
+    public Response() {
+        this.head = null;
+        this.body = null;
+    }
+
+    public String className() {
+        return "jce.Response";
+    }
+
+    public Object clone() {
+        try {
+            return super.clone();
+        } catch (CloneNotSupportedException unused) {
+            return null;
+        }
+    }
+
+    @Override // com.qq.taf.jce.JceStruct
+    public void display(StringBuilder sb6, int i16) {
+        JceDisplayer jceDisplayer = new JceDisplayer(sb6, i16);
+        jceDisplayer.display((JceStruct) this.head, "head");
+        jceDisplayer.display(this.body, "body");
+    }
+
+    @Override // com.qq.taf.jce.JceStruct
+    public void displaySimple(StringBuilder sb6, int i16) {
+        JceDisplayer jceDisplayer = new JceDisplayer(sb6, i16);
+        jceDisplayer.displaySimple((JceStruct) this.head, true);
+        jceDisplayer.displaySimple(this.body, false);
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == null) {
+            return false;
+        }
+        Response response = (Response) obj;
+        return JceUtil.equals(this.head, response.head) && JceUtil.equals(this.body, response.body);
+    }
+
+    public String fullClassName() {
+        return TAG;
+    }
+
+    public byte[] getBody() {
+        return this.body;
+    }
+
+    public RspHead getHead() {
+        return this.head;
+    }
+
+    public int hashCode() throws Exception {
+        try {
+            throw new Exception("Need define key first!");
+        } catch (Exception e16) {
+            m2.n(TAG, e16, "", new Object[0]);
+            return 0;
+        }
+    }
+
+    @Override // com.qq.taf.jce.JceStruct
+    public void readFrom(JceInputStream jceInputStream) {
+        if (cache_head == null) {
+            cache_head = new RspHead();
+        }
+        this.head = (RspHead) jceInputStream.read((JceStruct) cache_head, 0, true);
+        if (cache_body == null) {
+            cache_body = new byte[]{0};
+        }
+        this.body = jceInputStream.read(cache_body, 1, true);
+    }
+
+    public void setBody(byte[] bArr) {
+        this.body = bArr;
+    }
+
+    public void setHead(RspHead rspHead) {
+        this.head = rspHead;
+    }
+
+    @Override // com.qq.taf.jce.JceStruct
+    public void writeTo(JceOutputStream jceOutputStream) {
+        jceOutputStream.write((JceStruct) this.head, 0);
+        jceOutputStream.write(this.body, 1);
+    }
+
+    public Response(RspHead rspHead, byte[] bArr) {
+        this.head = rspHead;
+        this.body = bArr;
+    }
+}

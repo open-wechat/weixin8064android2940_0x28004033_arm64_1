@@ -1,0 +1,110 @@
+package bs3;
+
+import cs3.a1;
+import cs3.a2;
+import cs3.b1;
+import cs3.b2;
+import cs3.b3;
+import cs3.c0;
+import cs3.c1;
+import cs3.d1;
+import cs3.d3;
+import cs3.e;
+import cs3.e0;
+import cs3.e1;
+import cs3.e3;
+import cs3.f;
+import cs3.f2;
+import cs3.g;
+import cs3.g0;
+import cs3.g1;
+import cs3.i0;
+import cs3.i2;
+import cs3.i3;
+import cs3.j0;
+import cs3.k;
+import cs3.k1;
+import cs3.l1;
+import cs3.m1;
+import cs3.n0;
+import cs3.p0;
+import cs3.p1;
+import cs3.p2;
+import cs3.q;
+import cs3.r0;
+import cs3.r1;
+import cs3.s0;
+import cs3.t;
+import cs3.t0;
+import cs3.v1;
+import cs3.v2;
+import cs3.w0;
+import cs3.w2;
+import cs3.x;
+import cs3.x0;
+import cs3.y;
+import cs3.y0;
+import cs3.z;
+import cs3.z1;
+import cs3.z2;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+/* loaded from: classes4.dex */
+public final class c {
+
+    /* renamed from: a */
+    public static final Map f17737a;
+
+    static {
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        linkedHashMap.put("adLaunchApplicationByAppId", new f());
+        linkedHashMap.put("adAddDownloadTask", new e());
+        linkedHashMap.put("adDowngrade", new g());
+        linkedHashMap.put("adGetCoupon", new k());
+        linkedHashMap.put("adFollowBrandUser", new q());
+        linkedHashMap.put("adFollowFinderUser", new t());
+        linkedHashMap.put("adGetAdChannelAppInfo", new x());
+        linkedHashMap.put("adGetDynamicCanvas", new y());
+        linkedHashMap.put("adGetDynamicCanvasExtra", new z());
+        linkedHashMap.put("adGetLocation", new c0());
+        linkedHashMap.put("adInstallDownloadTask", new g0());
+        linkedHashMap.put("adJumpWeApp", new i0());
+        linkedHashMap.put("adLaunchApp", new j0());
+        linkedHashMap.put("adMakeSmartPhone", new n0());
+        linkedHashMap.put("adOpenAuthManagementUI", new p0());
+        linkedHashMap.put("adOpenBrandChatUI", new s0());
+        linkedHashMap.put("adOpenCouponHomeUI", new t0());
+        linkedHashMap.put("adOpenCustomerServiceChat", new w0());
+        linkedHashMap.put("adOpenBusinessChat", new r0());
+        linkedHashMap.put("adOpenEmojiStore", new x0());
+        linkedHashMap.put("adOpenFinderDetailUI", new y0());
+        linkedHashMap.put("adOpenFinderLiveUI", new a1());
+        linkedHashMap.put("adOpenFinderProfileUI", new b1());
+        linkedHashMap.put("adOpenLocationPage", new c1());
+        linkedHashMap.put("adOpenBrandProfileUI", new d1());
+        linkedHashMap.put("adOpenScanner", new e1());
+        linkedHashMap.put("adOpenWebView", new g1());
+        linkedHashMap.put("adOperateDownloadTask", new k1());
+        linkedHashMap.put("adQueryBrandContactState", new l1());
+        linkedHashMap.put("adQueryDownloadTask", new m1());
+        linkedHashMap.put("adQueryFinderLivingNoticeState", new p1());
+        linkedHashMap.put("adQueryFinderLiveState", new r1());
+        linkedHashMap.put("adQueryFinderUserInfo", new v1());
+        linkedHashMap.put("adQueryHbCoverState", new z1());
+        linkedHashMap.put("adRecordPageState", new a2());
+        linkedHashMap.put("adReportAdChannel", new b2());
+        linkedHashMap.put("adRequestAppointment", new f2());
+        linkedHashMap.put("adRequestPhoneNumber", new i2());
+        linkedHashMap.put("adScanQRCode", new p2());
+        linkedHashMap.put("adShareToFriend", new v2());
+        linkedHashMap.put("adShareToTimeline", new w2());
+        linkedHashMap.put("adShowPhoneNumberMenu", new z2());
+        linkedHashMap.put("adStartApkWatcher", new b3());
+        linkedHashMap.put("adStartAppMarket", new d3());
+        linkedHashMap.put("adStopApkWatcher", new e3());
+        linkedHashMap.put("adSubscribeFinderLivingNotice", new i3());
+        linkedHashMap.put("adHalfScreenExpandToTop", new e0());
+        f17737a = linkedHashMap;
+    }
+}

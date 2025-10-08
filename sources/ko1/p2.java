@@ -1,0 +1,5 @@
+package ko1;
+
+/* loaded from: classes7.dex */
+public interface p2 {
+}

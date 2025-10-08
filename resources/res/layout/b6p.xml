@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.view.recyclerview.WxRecyclerView
+        android:id="@+id/e4q"
+        android:background="@color/a"
+        android:paddingLeft="@dimen/c9"
+        android:paddingTop="@dimen/dv"
+        android:paddingRight="@dimen/c9"
+        android:paddingBottom="@dimen/dv"
+        android:descendantFocusability="blocksDescendants"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</FrameLayout>

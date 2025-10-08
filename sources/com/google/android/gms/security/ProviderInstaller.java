@@ -1,0 +1,69 @@
+package com.google.android.gms.security;
+
+import android.content.Context;
+import android.content.Intent;
+import android.content.res.Resources;
+import android.util.Log;
+import com.google.android.gms.common.GoogleApiAvailabilityLight;
+import com.google.android.gms.common.GooglePlayServicesNotAvailableException;
+import com.google.android.gms.common.GooglePlayServicesRepairableException;
+import com.google.android.gms.common.GooglePlayServicesUtilLight;
+import com.google.android.gms.common.internal.Preconditions;
+import java.lang.reflect.Method;
+
+/* loaded from: classes11.dex */
+public class ProviderInstaller {
+    public static final String PROVIDER_NAME = "GmsCore_OpenSSL";
+    private static final GoogleApiAvailabilityLight zzacw = GoogleApiAvailabilityLight.getInstance();
+    private static final Object sLock = new Object();
+    private static Method zzacx = null;
+
+    public interface ProviderInstallListener {
+        void onProviderInstallFailed(int i16, Intent intent);
+
+        void onProviderInstalled();
+    }
+
+    public static void installIfNeeded(Context context) throws GooglePlayServicesRepairableException, GooglePlayServicesNotAvailableException {
+        Preconditions.checkNotNull(context, "Context must not be null");
+        zzacw.verifyGooglePlayServicesIsAvailable(context, 11925000);
+        try {
+            Context remoteContext = GooglePlayServicesUtilLight.getRemoteContext(context);
+            if (remoteContext == null) {
+                Log.isLoggable("ProviderInstaller", 6);
+                throw new GooglePlayServicesNotAvailableException(8);
+            }
+            synchronized (sLock) {
+                try {
+                    try {
+                        if (zzacx == null) {
+                            zzacx = remoteContext.getClassLoader().loadClass("com.google.android.gms.common.security.ProviderInstallerImpl").getMethod("insertProvider", Context.class);
+                        }
+                        zzacx.invoke(null, remoteContext);
+                    } catch (Exception e16) {
+                        Throwable cause = e16.getCause();
+                        if (Log.isLoggable("ProviderInstaller", 6)) {
+                            String strValueOf = String.valueOf(cause == null ? e16.getMessage() : cause.getMessage());
+                            if (strValueOf.length() != 0) {
+                                "Failed to install provider: ".concat(strValueOf);
+                            }
+                        }
+                        throw new GooglePlayServicesNotAvailableException(8);
+                    }
+                } catch (Throwable th6) {
+                    throw th6;
+                }
+            }
+        } catch (Resources.NotFoundException unused) {
+            Log.isLoggable("ProviderInstaller", 6);
+            throw new GooglePlayServicesNotAvailableException(8);
+        }
+    }
+
+    public static void installIfNeededAsync(Context context, ProviderInstallListener providerInstallListener) {
+        Preconditions.checkNotNull(context, "Context must not be null");
+        Preconditions.checkNotNull(providerInstallListener, "Listener must not be null");
+        Preconditions.checkMainThread("Must be called on the UI thread");
+        new zza(context, providerInstallListener).execute(new Void[0]);
+    }
+}

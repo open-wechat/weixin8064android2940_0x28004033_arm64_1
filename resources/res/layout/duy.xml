@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.view.recyclerview.WxRecyclerView
+        android:id="@+id/rgy"
+        android:background="@color/c"
+        android:fadingEdge="vertical"
+        android:fadingEdgeLength="@dimen/df"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:requiresFadingEdge="vertical"/>
+</FrameLayout>

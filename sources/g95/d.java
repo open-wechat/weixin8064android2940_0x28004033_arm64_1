@@ -1,0 +1,41 @@
+package g95;
+
+import di5.p;
+import kotlin.ResultKt;
+import kotlin.coroutines.Continuation;
+import kotlinx.coroutines.x0;
+import oh5.f0;
+
+/* loaded from: classes8.dex */
+public final class d extends vh5.l implements p {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ n f236906d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public d(n nVar, Continuation continuation) {
+        super(2, continuation);
+        this.f236906d = nVar;
+    }
+
+    @Override // vh5.a
+    public final Continuation create(Object obj, Continuation continuation) {
+        return new d(this.f236906d, continuation);
+    }
+
+    @Override // di5.p
+    public Object invoke(Object obj, Object obj2) {
+        d dVar = (d) create((x0) obj, (Continuation) obj2);
+        f0 f0Var = f0.f319900a;
+        dVar.invokeSuspend(f0Var);
+        return f0Var;
+    }
+
+    @Override // vh5.a
+    public final Object invokeSuspend(Object obj) {
+        uh5.a aVar = uh5.a.f373049d;
+        ResultKt.throwOnFailure(obj);
+        ((h95.e) this.f236906d.f236926i.getValue()).D();
+        return f0.f319900a;
+    }
+}

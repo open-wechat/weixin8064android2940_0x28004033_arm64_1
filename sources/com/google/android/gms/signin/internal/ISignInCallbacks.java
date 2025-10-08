@@ -1,0 +1,103 @@
+package com.google.android.gms.signin.internal;
+
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
+import com.google.android.gms.common.ConnectionResult;
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.internal.stable.zza;
+import com.google.android.gms.internal.stable.zzb;
+import com.google.android.gms.internal.stable.zzc;
+
+/* loaded from: classes11.dex */
+public interface ISignInCallbacks extends IInterface {
+
+    public static abstract class Stub extends zzb implements ISignInCallbacks {
+
+        public static class Proxy extends zza implements ISignInCallbacks {
+            public Proxy(IBinder iBinder) {
+                super(iBinder, "com.google.android.gms.signin.internal.ISignInCallbacks");
+            }
+
+            @Override // com.google.android.gms.signin.internal.ISignInCallbacks
+            public void onAuthAccountComplete(ConnectionResult connectionResult, AuthAccountResult authAccountResult) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                zzc.zza(parcelObtainAndWriteInterfaceToken, connectionResult);
+                zzc.zza(parcelObtainAndWriteInterfaceToken, authAccountResult);
+                transactAndReadExceptionReturnVoid(3, parcelObtainAndWriteInterfaceToken);
+            }
+
+            @Override // com.google.android.gms.signin.internal.ISignInCallbacks
+            public void onGetCurrentAccountComplete(Status status, GoogleSignInAccount googleSignInAccount) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                zzc.zza(parcelObtainAndWriteInterfaceToken, status);
+                zzc.zza(parcelObtainAndWriteInterfaceToken, googleSignInAccount);
+                transactAndReadExceptionReturnVoid(7, parcelObtainAndWriteInterfaceToken);
+            }
+
+            @Override // com.google.android.gms.signin.internal.ISignInCallbacks
+            public void onRecordConsentComplete(Status status) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                zzc.zza(parcelObtainAndWriteInterfaceToken, status);
+                transactAndReadExceptionReturnVoid(6, parcelObtainAndWriteInterfaceToken);
+            }
+
+            @Override // com.google.android.gms.signin.internal.ISignInCallbacks
+            public void onSaveAccountToSessionStoreComplete(Status status) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                zzc.zza(parcelObtainAndWriteInterfaceToken, status);
+                transactAndReadExceptionReturnVoid(4, parcelObtainAndWriteInterfaceToken);
+            }
+
+            @Override // com.google.android.gms.signin.internal.ISignInCallbacks
+            public void onSignInComplete(SignInResponse signInResponse) {
+                Parcel parcelObtainAndWriteInterfaceToken = obtainAndWriteInterfaceToken();
+                zzc.zza(parcelObtainAndWriteInterfaceToken, signInResponse);
+                transactAndReadExceptionReturnVoid(8, parcelObtainAndWriteInterfaceToken);
+            }
+        }
+
+        public Stub() {
+            super("com.google.android.gms.signin.internal.ISignInCallbacks");
+        }
+
+        public static ISignInCallbacks asInterface(IBinder iBinder) {
+            if (iBinder == null) {
+                return null;
+            }
+            IInterface iInterfaceQueryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.signin.internal.ISignInCallbacks");
+            return iInterfaceQueryLocalInterface instanceof ISignInCallbacks ? (ISignInCallbacks) iInterfaceQueryLocalInterface : new Proxy(iBinder);
+        }
+
+        @Override // com.google.android.gms.internal.stable.zzb
+        public boolean dispatchTransaction(int i16, Parcel parcel, Parcel parcel2, int i17) {
+            if (i16 == 3) {
+                onAuthAccountComplete((ConnectionResult) zzc.zza(parcel, ConnectionResult.CREATOR), (AuthAccountResult) zzc.zza(parcel, AuthAccountResult.CREATOR));
+            } else if (i16 == 4) {
+                onSaveAccountToSessionStoreComplete((Status) zzc.zza(parcel, Status.CREATOR));
+            } else if (i16 == 6) {
+                onRecordConsentComplete((Status) zzc.zza(parcel, Status.CREATOR));
+            } else if (i16 == 7) {
+                onGetCurrentAccountComplete((Status) zzc.zza(parcel, Status.CREATOR), (GoogleSignInAccount) zzc.zza(parcel, GoogleSignInAccount.CREATOR));
+            } else {
+                if (i16 != 8) {
+                    return false;
+                }
+                onSignInComplete((SignInResponse) zzc.zza(parcel, SignInResponse.CREATOR));
+            }
+            parcel2.writeNoException();
+            return true;
+        }
+    }
+
+    void onAuthAccountComplete(ConnectionResult connectionResult, AuthAccountResult authAccountResult);
+
+    void onGetCurrentAccountComplete(Status status, GoogleSignInAccount googleSignInAccount);
+
+    void onRecordConsentComplete(Status status);
+
+    void onSaveAccountToSessionStoreComplete(Status status);
+
+    void onSignInComplete(SignInResponse signInResponse);
+}

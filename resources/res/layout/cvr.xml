@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:orientation="vertical"
+        android:background="@color/air"
+        android:layout_width="match_parent"
+        android:layout_height="35dp">
+        <TextView
+            android:textSize="14sp"
+            android:textColor="@color/aiy"
+            android:layout_gravity="center"
+            android:id="@+id/oqh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="60dp"
+            android:text="2021-11-30"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+</LinearLayout>

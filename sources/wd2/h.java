@@ -1,0 +1,18 @@
+package wd2;
+
+/* loaded from: classes3.dex */
+public final class h implements Runnable {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ d15.v f390889d;
+
+    public h(d15.v vVar) {
+        this.f390889d = vVar;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        d15.f fVar = d15.v.f207547g;
+        this.f390889d.b(false);
+    }
+}

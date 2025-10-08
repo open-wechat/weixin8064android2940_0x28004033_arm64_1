@@ -1,0 +1,5 @@
+package ax0;
+
+/* loaded from: classes7.dex */
+public interface k {
+}

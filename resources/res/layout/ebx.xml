@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.sns.ui.AdFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/twf"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ViewStub
+        android:id="@+id/tw2"
+        android:visibility="gone"
+        android:layout="@layout/ebu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <ViewStub
+        android:id="@+id/twi"
+        android:visibility="gone"
+        android:layout="@layout/eby"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</com.tencent.mm.plugin.sns.ui.AdFrameLayout>

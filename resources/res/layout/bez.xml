@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.ui.widget.MMNeat7extView
+        android:textSize="15dp"
+        android:textColor="@color/BW_100_Alpha_0_8"
+        android:gravity="center_vertical"
+        android:id="@+id/gj3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/cn"
+        android:layout_marginTop="@dimen/dv"
+        android:layout_marginRight="@dimen/cn"
+        android:layout_marginBottom="@dimen/dv"
+        android:text=""
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="3dp"/>
+</FrameLayout>

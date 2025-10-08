@@ -1,0 +1,5 @@
+package com.tencent.mm.ui;
+
+/* loaded from: classes6.dex */
+public interface t7 {
+}

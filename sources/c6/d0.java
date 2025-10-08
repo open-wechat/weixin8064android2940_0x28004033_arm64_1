@@ -1,0 +1,13 @@
+package c6;
+
+/* loaded from: classes11.dex */
+public class d0 extends e5.w {
+    public d0(g0 g0Var, e5.q qVar) {
+        super(qVar);
+    }
+
+    @Override // e5.w
+    public String b() {
+        return "UPDATE workspec SET run_attempt_count=0 WHERE id=?";
+    }
+}

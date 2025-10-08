@@ -1,0 +1,8 @@
+package com.eclipsesource.mmv8;
+
+/* loaded from: classes8.dex */
+public interface ReferenceHandler {
+    void v8HandleCreated(V8Value v8Value);
+
+    void v8HandleDisposed(V8Value v8Value);
+}

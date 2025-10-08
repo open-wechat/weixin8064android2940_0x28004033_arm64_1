@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/c"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout
+        android:orientation="vertical"
+        android:background="@color/c"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:elevation="0dp">
+        <TextView
+            android:textSize="14dp"
+            android:textColor="@color/FG_1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/awy"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="168dp"
+            android:text="@string/anc"
+            android:maxLines="2"
+            app:layout_scrollFlags="0x1"/>
+        <ProgressBar
+            android:layout_gravity="center"
+            android:id="@+id/aoq"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
+            android:layout_marginVertical="4dp"
+            style="@style/x4"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.tencent.mm.view.recyclerview.WxRecyclerView
+        android:id="@+id/aor"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginHorizontal="24dp"
+        app:layout_behavior="@string/zz"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

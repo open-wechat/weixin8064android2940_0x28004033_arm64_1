@@ -1,0 +1,5 @@
+package b61;
+
+/* loaded from: classes12.dex */
+public interface a {
+}

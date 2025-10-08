@@ -1,0 +1,23 @@
+package bk2;
+
+/* loaded from: classes.dex */
+public final class p extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ q f16762d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public p(q qVar) {
+        super(1);
+        this.f16762d = qVar;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object obj) {
+        ((Boolean) obj).booleanValue();
+        q qVar = this.f16762d;
+        ((zd2.v0) qVar.P0(zd2.v0.class)).E1 = false;
+        qVar.R0().finish();
+        return oh5.f0.f319900a;
+    }
+}

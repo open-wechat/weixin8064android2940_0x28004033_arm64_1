@@ -1,0 +1,19 @@
+package y62;
+
+/* loaded from: classes3.dex */
+public final class ve extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ ze f431981d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ve(ze zeVar) {
+        super(0);
+        this.f431981d = zeVar;
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        return new ue(this.f431981d);
+    }
+}

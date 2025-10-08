@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res-auto">
+    <CheckBoxPreference
+        android:key="openim_kefu_setting_need_report"
+        android:layout="@layout/byv"
+        android:persistent="false"
+        android:title="@string/g0l"/>
+    <PreferenceSmallCategory android:key="openim_kefu_setting_small_category"/>
+    <Preference
+        android:key="openim_kefu_setting_recommend"
+        android:layout="@layout/byv"
+        android:title="@string/bh3"/>
+</PreferenceScreen>

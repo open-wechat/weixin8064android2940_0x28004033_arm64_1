@@ -1,0 +1,21 @@
+package fe;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.tencent.luggage.sdk.processes.main.LuggageUpdateTask;
+import com.tencent.luggage.sdk.processes.main.RuntimeInfo;
+import kotlin.jvm.internal.o;
+
+/* loaded from: classes8.dex */
+public final class l implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public Object createFromParcel(Parcel parcel) {
+        o.g(parcel, "parcel");
+        return new LuggageUpdateTask(RuntimeInfo.CREATOR.createFromParcel(parcel));
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public Object[] newArray(int i16) {
+        return new LuggageUpdateTask[i16];
+    }
+}

@@ -1,0 +1,105 @@
+package gf5;
+
+/* loaded from: classes9.dex */
+public class y70 extends com.tencent.mm.protobuf.f {
+
+    /* renamed from: d */
+    public String f246330d;
+
+    /* renamed from: e */
+    public String f246331e;
+
+    /* renamed from: f */
+    public String f246332f;
+
+    /* renamed from: g */
+    public final boolean[] f246333g = new boolean[4];
+
+    static {
+        new y70();
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    /* renamed from: b */
+    public y70 parseFrom(byte[] bArr) {
+        return (y70) super.parseFrom(bArr);
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public boolean compareContent(com.tencent.mm.protobuf.f fVar) {
+        if (fVar == null || !(fVar instanceof y70)) {
+            return false;
+        }
+        y70 y70Var = (y70) fVar;
+        return oy0.f.a(this.f246330d, y70Var.f246330d) && oy0.f.a(this.f246331e, y70Var.f246331e) && oy0.f.a(this.f246332f, y70Var.f246332f);
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public com.tencent.mm.protobuf.f newInstance() {
+        return new y70();
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public final int op(int i16, Object... objArr) {
+        boolean[] zArr = this.f246333g;
+        int iJ = 0;
+        if (i16 == 0) {
+            ll5.a aVar = (ll5.a) objArr[0];
+            String str = this.f246330d;
+            if (str != null && zArr[1]) {
+                aVar.j(1, str);
+            }
+            String str2 = this.f246331e;
+            if (str2 != null && zArr[2]) {
+                aVar.j(2, str2);
+            }
+            String str3 = this.f246332f;
+            if (str3 != null && zArr[3]) {
+                aVar.j(3, str3);
+            }
+            return 0;
+        }
+        if (i16 == 1) {
+            String str4 = this.f246330d;
+            if (str4 != null && zArr[1]) {
+                iJ = 0 + gl5.a.j(1, str4);
+            }
+            String str5 = this.f246331e;
+            if (str5 != null && zArr[2]) {
+                iJ += gl5.a.j(2, str5);
+            }
+            String str6 = this.f246332f;
+            return (str6 == null || !zArr[3]) ? iJ : iJ + gl5.a.j(3, str6);
+        }
+        if (i16 == 2) {
+            hl5.a aVar2 = new hl5.a((byte[]) objArr[0], com.tencent.mm.protobuf.f.unknownTagHandler);
+            for (int nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2); nextFieldNumber > 0; nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2)) {
+                if (!super.populateBuilderWithField(aVar2, this, nextFieldNumber)) {
+                    aVar2.b();
+                }
+            }
+            return 0;
+        }
+        if (i16 != 3) {
+            return -1;
+        }
+        hl5.a aVar3 = (hl5.a) objArr[0];
+        int iIntValue = ((Integer) objArr[2]).intValue();
+        if (iIntValue == 1) {
+            this.f246330d = aVar3.k(iIntValue);
+            zArr[1] = true;
+            return 0;
+        }
+        if (iIntValue == 2) {
+            this.f246331e = aVar3.k(iIntValue);
+            zArr[2] = true;
+            return 0;
+        }
+        if (iIntValue != 3) {
+            return -1;
+        }
+        this.f246332f = aVar3.k(iIntValue);
+        zArr[3] = true;
+        return 0;
+    }
+}

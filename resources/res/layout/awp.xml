@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/kli"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:layout_marginLeft="@dimen/c9"
+        android:layout_marginRight="@dimen/c9"
+        android:layout_marginHorizontal="@dimen/c9"
+        app:layout_constraintLeft_toLeftOf="0"
+        app:layout_constraintRight_toRightOf="0"
+        app:layout_constraintTop_toTopOf="0">
+        <TextView
+            android:textSize="14dp"
+            android:textStyle="bold"
+            android:textColor="@color/FG_0"
+            android:layout_gravity="center"
+            android:id="@+id/kll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="{title}"/>
+        <View
+            android:layout_gravity="bottom|center_horizontal"
+            android:id="@+id/klk"
+            android:background="@color/FG_0"
+            android:layout_width="10dp"
+            android:layout_height="2dp"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

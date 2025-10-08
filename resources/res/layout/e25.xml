@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_centerHorizontal="false">
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/h8d"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="40dp"
+        app:iconColor="@color/Brand_100"
+        app:srcCompat="@raw/checkmark_circle_filled"/>
+    <TextView
+        android:textSize="17sp"
+        android:textColor="@color/abw"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/see"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/nsf"
+        android:fontFamily="sans-serif-medium"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="@color/abw"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/sed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="@string/nsc"/>
+</LinearLayout>

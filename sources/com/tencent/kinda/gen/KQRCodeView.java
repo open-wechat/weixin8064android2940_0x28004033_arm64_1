@@ -1,0 +1,6 @@
+package com.tencent.kinda.gen;
+
+/* loaded from: classes10.dex */
+public interface KQRCodeView extends KView {
+    void setCode(String str);
+}

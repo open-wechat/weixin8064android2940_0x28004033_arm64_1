@@ -1,0 +1,28 @@
+package s65;
+
+import android.view.View;
+import android.widget.CheckBox;
+import com.tencent.mm.view.CheckBoxLicenseView;
+import java.util.ArrayList;
+
+/* loaded from: classes.dex */
+public class v implements View.OnClickListener {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ CheckBox f352651d;
+
+    public v(CheckBoxLicenseView checkBoxLicenseView, CheckBox checkBox) {
+        this.f352651d = checkBox;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(view);
+        Object[] array = arrayList.toArray();
+        arrayList.clear();
+        ie0.a.b("com/tencent/mm/view/CheckBoxLicenseView$1", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V", this, array);
+        this.f352651d.performClick();
+        ie0.a.h(this, "com/tencent/mm/view/CheckBoxLicenseView$1", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V");
+    }
+}

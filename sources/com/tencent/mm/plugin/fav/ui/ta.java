@@ -1,0 +1,24 @@
+package com.tencent.mm.plugin.fav.ui;
+
+import java.util.ArrayList;
+
+/* loaded from: classes13.dex */
+public class ta implements Runnable {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ ArrayList f95791d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ FavoriteIndexUI f95792e;
+
+    public ta(FavoriteIndexUI favoriteIndexUI, ArrayList arrayList) {
+        this.f95792e = favoriteIndexUI;
+        this.f95791d = arrayList;
+    }
+
+    @Override // java.lang.Runnable
+    public void run() throws Throwable {
+        this.f95792e.f94729f = true;
+        w3.b(this.f95791d);
+    }
+}

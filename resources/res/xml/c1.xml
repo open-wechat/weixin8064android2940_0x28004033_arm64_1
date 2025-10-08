@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android1="http://schemas.android.com/apk/res/android" xmlns:android="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.plugin.setting.ui.setting.SettingsAboutMMHeaderPreference
+        android:key="settings_about_mm_header"
+        android:layout="@layout/cl0"/>
+    <IconPreference
+        android:key="funtion_about_wechat"
+        android:title="@string/j1l"/>
+    <com.tencent.mm.plugin.newtips.NormalIconNewTipPreference
+        android:key="settings_update"
+        android:path="versionIntro"
+        android:title="@string/j0k"/>
+    <Preference
+        android:key="settings_report"
+        android:layout="@layout/byv"
+        android:title="@string/ixo"/>
+    <IconSummaryPreference
+        android:key="funtion_update"
+        android:title="@string/fhi"/>
+    <IconPreference
+        android:key="funtion_check_update"
+        android:path="checkUpdate"
+        android:title="@string/fhf"/>
+    <IconPreference
+        android:key="funtion_crowdtest_update"
+        android:title="@string/fhg"/>
+    <IconPreference
+        android:key="funtion_about_flavor_blue"
+        android:title="@string/fhe"/>
+    <IconPreference
+        android:key="funtion_invite_flavor_blue"
+        android:title="@string/fhh"/>
+    <PreferenceCategory/>
+    <com.tencent.mm.plugin.setting.ui.widget.PrivacyUpdatePreference
+        android:key="privacy_update"
+        android:layout="@layout/cl2"
+        android:path="privacyUpdate"/>
+</PreferenceScreen>

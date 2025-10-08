@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/qzl"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/db">
+    <TextView
+        android:textSize="17dp"
+        android:textStyle="bold"
+        android:textColor="@color/t"
+        android:ellipsize="end"
+        android:id="@+id/qzk"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_marginEnd="@dimen/cn"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintEnd_toStartOf="@+id/qzh"
+        app:layout_constraintStart_toStartOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/qzh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintTop_toTopOf="0">
+        <ImageView
+            android:id="@+id/qzj"
+            android:layout_width="@dimen/cn"
+            android:layout_height="@dimen/cn"/>
+        <TextView
+            android:textSize="14dp"
+            android:textColor="@color/UN_BW_0_Alpha_0_3"
+            android:id="@+id/qzi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/m3s"
+            android:layout_marginStart="@dimen/bl"/>
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:layout_width="@dimen/c8"
+            android:layout_height="@dimen/cs"
+            android:src="@raw/icons_outlined_arrow"
+            app:iconColor="@color/UN_BW_0_Alpha_0_3"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

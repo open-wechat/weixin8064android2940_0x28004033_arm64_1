@@ -1,0 +1,143 @@
+package com.tencent.mm.boot.svg.code.drawable;
+
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.os.Looper;
+import com.tencent.mm.svg.WeChatSVGRenderC2Java;
+import ev4.c;
+
+/* loaded from: classes12.dex */
+public class app_brand_cancel_translate extends c {
+    private final int width = 32;
+    private final int height = 32;
+
+    @Override // ev4.c
+    public int doCommand(int i16, Object... objArr) {
+        if (i16 == 0 || i16 == 1) {
+            return 32;
+        }
+        if (i16 != 2) {
+            return 0;
+        }
+        Canvas canvas = (Canvas) objArr[0];
+        Looper looper = (Looper) objArr[1];
+        c.instanceMatrix(looper);
+        c.instanceMatrixArray(looper);
+        Paint paintInstancePaint = c.instancePaint(looper);
+        paintInstancePaint.setFlags(385);
+        paintInstancePaint.setStyle(Paint.Style.FILL);
+        Paint paintInstancePaint2 = c.instancePaint(looper);
+        paintInstancePaint2.setFlags(385);
+        paintInstancePaint2.setStyle(Paint.Style.STROKE);
+        paintInstancePaint.setColor(-16777216);
+        paintInstancePaint2.setStrokeWidth(1.0f);
+        paintInstancePaint2.setStrokeCap(Paint.Cap.BUTT);
+        paintInstancePaint2.setStrokeJoin(Paint.Join.MITER);
+        paintInstancePaint2.setStrokeMiter(4.0f);
+        paintInstancePaint2.setPathEffect(null);
+        canvas.save();
+        Paint paintInstancePaint3 = c.instancePaint(paintInstancePaint, looper);
+        paintInstancePaint3.setColor(-436207616);
+        Path pathInstancePath = c.instancePath(looper);
+        pathInstancePath.moveTo(18.667f, 19.7882f);
+        pathInstancePath.lineTo(18.667f, 27.9968f);
+        pathInstancePath.cubicTo(18.667f, 28.7257f, 18.0686f, 29.3334f, 17.3304f, 29.3334f);
+        pathInstancePath.lineTo(4.00362f, 29.3334f);
+        pathInstancePath.cubicTo(3.27467f, 29.3334f, 2.66699f, 28.735f, 2.66699f, 27.9968f);
+        pathInstancePath.lineTo(2.66699f, 14.67f);
+        pathInstancePath.cubicTo(2.66699f, 13.9411f, 3.26542f, 13.3334f, 4.00362f, 13.3334f);
+        pathInstancePath.lineTo(12.2122f, 13.3334f);
+        pathInstancePath.lineTo(13.8122f, 14.9334f);
+        pathInstancePath.lineTo(4.26699f, 14.9334f);
+        pathInstancePath.lineTo(4.26699f, 27.7334f);
+        pathInstancePath.lineTo(17.067f, 27.7334f);
+        pathInstancePath.lineTo(17.067f, 18.1882f);
+        pathInstancePath.lineTo(18.667f, 19.7882f);
+        pathInstancePath.close();
+        WeChatSVGRenderC2Java.setFillType(pathInstancePath, 1);
+        canvas.drawPath(pathInstancePath, paintInstancePaint3);
+        canvas.restore();
+        canvas.save();
+        Paint paintInstancePaint4 = c.instancePaint(paintInstancePaint, looper);
+        paintInstancePaint4.setColor(-436207616);
+        Path pathInstancePath2 = c.instancePath(looper);
+        pathInstancePath2.moveTo(29.1023f, 28.1023f);
+        pathInstancePath2.lineTo(30.163f, 27.0417f);
+        pathInstancePath2.lineTo(21.7881f, 18.6667f);
+        pathInstancePath2.lineTo(27.997f, 18.6667f);
+        pathInstancePath2.cubicTo(28.7352f, 18.6667f, 29.3337f, 18.0591f, 29.3337f, 17.3301f);
+        pathInstancePath2.lineTo(29.3337f, 4.00338f);
+        pathInstancePath2.cubicTo(29.3337f, 3.26518f, 28.726f, 2.66675f, 27.997f, 2.66675f);
+        pathInstancePath2.lineTo(14.6703f, 2.66675f);
+        pathInstancePath2.cubicTo(13.9321f, 2.66675f, 13.3337f, 3.27443f, 13.3337f, 4.00338f);
+        pathInstancePath2.lineTo(13.3337f, 10.2123f);
+        pathInstancePath2.lineTo(6.12142f, 3.00008f);
+        pathInstancePath2.lineTo(5.06082f, 4.06068f);
+        pathInstancePath2.lineTo(29.1023f, 28.1023f);
+        pathInstancePath2.close();
+        pathInstancePath2.moveTo(14.9337f, 11.8123f);
+        pathInstancePath2.lineTo(16.4548f, 13.3334f);
+        pathInstancePath2.lineTo(17.3304f, 13.3334f);
+        pathInstancePath2.cubicTo(17.6537f, 13.3334f, 17.9532f, 13.4512f, 18.1863f, 13.6466f);
+        pathInstancePath2.lineTo(20.6097f, 6.66675f);
+        pathInstancePath2.lineTo(22.4587f, 6.66675f);
+        pathInstancePath2.lineTo(25.0732f, 14.1824f);
+        pathInstancePath2.lineTo(23.4014f, 14.1824f);
+        pathInstancePath2.lineTo(22.8285f, 12.3595f);
+        pathInstancePath2.lineTo(20.1878f, 12.3595f);
+        pathInstancePath2.lineTo(19.6149f, 14.1824f);
+        pathInstancePath2.lineTo(18.5741f, 14.1824f);
+        pathInstancePath2.cubicTo(18.634f, 14.3335f, 18.667f, 14.498f, 18.667f, 14.67f);
+        pathInstancePath2.lineTo(18.667f, 15.5457f);
+        pathInstancePath2.lineTo(20.1881f, 17.0667f);
+        pathInstancePath2.lineTo(27.7337f, 17.0667f);
+        pathInstancePath2.lineTo(27.7337f, 4.26675f);
+        pathInstancePath2.lineTo(14.9337f, 4.26675f);
+        pathInstancePath2.lineTo(14.9337f, 11.8123f);
+        pathInstancePath2.close();
+        pathInstancePath2.moveTo(21.4899f, 8.10425f);
+        pathInstancePath2.lineTo(20.5264f, 11.1824f);
+        pathInstancePath2.lineTo(22.4899f, 11.1824f);
+        pathInstancePath2.lineTo(21.5264f, 8.10425f);
+        pathInstancePath2.lineTo(21.4899f, 8.10425f);
+        pathInstancePath2.close();
+        WeChatSVGRenderC2Java.setFillType(pathInstancePath2, 2);
+        canvas.drawPath(pathInstancePath2, paintInstancePaint4);
+        canvas.restore();
+        canvas.save();
+        Paint paintInstancePaint5 = c.instancePaint(paintInstancePaint, looper);
+        paintInstancePaint5.setColor(-436207616);
+        Path pathInstancePath3 = c.instancePath(looper);
+        pathInstancePath3.moveTo(13.5099f, 19.5959f);
+        pathInstancePath3.lineTo(14.9673f, 19.5959f);
+        pathInstancePath3.lineTo(14.9673f, 18.2254f);
+        pathInstancePath3.lineTo(10.9135f, 18.2254f);
+        pathInstancePath3.lineTo(11.6953f, 17.9841f);
+        pathInstancePath3.cubicTo(11.5988f, 17.5787f, 11.3286f, 16.9706f, 11.0873f, 16.517f);
+        pathInstancePath3.lineTo(9.58158f, 16.961f);
+        pathInstancePath3.cubicTo(9.76496f, 17.347f, 9.9387f, 17.8393f, 10.0352f, 18.2254f);
+        pathInstancePath3.lineTo(6.05865f, 18.2254f);
+        pathInstancePath3.lineTo(6.05865f, 19.5959f);
+        pathInstancePath3.lineTo(7.58365f, 19.5959f);
+        pathInstancePath3.cubicTo(8.08554f, 20.8989f, 8.70326f, 22.0089f, 9.50436f, 22.9355f);
+        pathInstancePath3.cubicTo(8.52953f, 23.6497f, 7.32305f, 24.1516f, 5.84631f, 24.4798f);
+        pathInstancePath3.cubicTo(6.11657f, 24.8079f, 6.54125f, 25.4642f, 6.69568f, 25.8021f);
+        pathInstancePath3.cubicTo(8.22067f, 25.3774f, 9.49471f, 24.7693f, 10.5468f, 23.9393f);
+        pathInstancePath3.cubicTo(11.5409f, 24.7404f, 12.7474f, 25.3388f, 14.2338f, 25.7248f);
+        pathInstancePath3.cubicTo(14.4461f, 25.3388f, 14.8611f, 24.7211f, 15.1796f, 24.4122f);
+        pathInstancePath3.cubicTo(13.7801f, 24.1033f, 12.6123f, 23.5918f, 11.6471f, 22.8969f);
+        pathInstancePath3.cubicTo(12.4385f, 21.9992f, 13.0562f, 20.9086f, 13.5099f, 19.5959f);
+        pathInstancePath3.close();
+        pathInstancePath3.moveTo(9.0411f, 19.5959f);
+        pathInstancePath3.lineTo(11.927f, 19.5959f);
+        pathInstancePath3.cubicTo(11.5988f, 20.5225f, 11.1452f, 21.3043f, 10.5757f, 21.9606f);
+        pathInstancePath3.cubicTo(9.92907f, 21.2753f, 9.41752f, 20.4839f, 9.0411f, 19.5959f);
+        pathInstancePath3.close();
+        WeChatSVGRenderC2Java.setFillType(pathInstancePath3, 2);
+        canvas.drawPath(pathInstancePath3, paintInstancePaint5);
+        canvas.restore();
+        c.done(looper);
+        return 0;
+    }
+}

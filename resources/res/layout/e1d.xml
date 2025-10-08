@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/bl"
+    android:layout_marginRight="@dimen/bl"
+    android:layout_marginBottom="@dimen/dv"
+    android:layout_marginHorizontal="@dimen/bl">
+    <com.tencent.mm.ui.widget.MMRoundCornerImageView
+        android:id="@+id/ha5"
+        android:layout_width="@dimen/am5"
+        android:layout_height="@dimen/am5"
+        android:scaleType="centerCrop"
+        app:radius="@dimen/dv"/>
+</LinearLayout>

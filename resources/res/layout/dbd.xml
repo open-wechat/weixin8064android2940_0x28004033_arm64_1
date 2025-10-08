@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.ui.base.MaskLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bk4"
+    android:focusable="false"
+    android:clipChildren="false"
+    style="@style/eg">
+    <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView
+        android:id="@+id/bk1"
+        android:focusable="false"
+        style="@style/ef"/>
+</com.tencent.mm.ui.base.MaskLayout>

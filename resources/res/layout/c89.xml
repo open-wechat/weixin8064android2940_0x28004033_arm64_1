@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/azo"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+    <com.tencent.mm.plugin.wenote.model.nativenote.manager.WXRTEditText
+        android:textSize="48sp"
+        android:gravity="bottom|center_horizontal"
+        android:layout_gravity="bottom"
+        android:id="@+id/azn"
+        android:background="@null"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/dv"
+        android:maxLines="1"
+        android:imeOptions="flagNoEnterAction|actionDone"
+        android:textCursorDrawable="@drawable/at8"/>
+</LinearLayout>

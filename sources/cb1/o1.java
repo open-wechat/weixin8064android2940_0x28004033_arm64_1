@@ -1,0 +1,17 @@
+package cb1;
+
+/* loaded from: classes5.dex */
+public final class o1 extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public static final o1 f21637d = new o1();
+
+    public o1() {
+        super(0);
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        return new f2(0, null, 2, null);
+    }
+}

@@ -1,0 +1,78 @@
+package vk4;
+
+/* loaded from: classes6.dex */
+public final class h {
+
+    /* renamed from: a, reason: collision with root package name */
+    public static final h f384002a = new h();
+
+    /* JADX WARN: Removed duplicated region for block: B:19:0x0039  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public final com.tencent.mm.ui.widget.dialog.r3 a(java.lang.String r8, android.content.Context r9, com.tencent.mm.ui.widget.dialog.r3 r10) {
+        /*
+            r7 = this;
+            java.lang.String r0 = "wording"
+            kotlin.jvm.internal.o.g(r8, r0)
+            java.lang.String r0 = "context"
+            kotlin.jvm.internal.o.g(r9, r0)
+            boolean r0 = r9 instanceof com.tencent.mm.ui.MMActivity
+            if (r0 == 0) goto L11
+            r0 = r9
+            goto L26
+        L11:
+            r0 = r9
+        L12:
+            boolean r1 = r0 instanceof com.tencent.mm.ui.MMActivity
+            if (r1 != 0) goto L26
+            boolean r1 = r0 instanceof android.content.ContextWrapper
+            if (r1 == 0) goto L26
+            android.content.ContextWrapper r0 = (android.content.ContextWrapper) r0
+            android.content.Context r0 = r0.getBaseContext()
+            java.lang.String r1 = "getBaseContext(...)"
+            kotlin.jvm.internal.o.f(r0, r1)
+            goto L12
+        L26:
+            boolean r1 = r0 instanceof com.tencent.mm.ui.MMActivity
+            r2 = 0
+            if (r1 == 0) goto L2e
+            com.tencent.mm.ui.MMActivity r0 = (com.tencent.mm.ui.MMActivity) r0
+            goto L2f
+        L2e:
+            r0 = r2
+        L2f:
+            if (r0 == 0) goto L39
+            boolean r0 = r0.isFinishing()
+            r1 = 1
+            if (r0 != r1) goto L39
+            goto L3a
+        L39:
+            r1 = 0
+        L3a:
+            if (r1 == 0) goto L3d
+            return r2
+        L3d:
+            if (r10 == 0) goto L52
+            boolean r0 = r10.isShowing()
+            if (r0 == 0) goto L48
+            r10.dismiss()
+        L48:
+            boolean r0 = r10.isShowing()
+            if (r0 != 0) goto L52
+            r10.show()
+            return r10
+        L52:
+            r2 = 0
+            r4 = 1
+            r5 = 1
+            vk4.g r6 = vk4.g.f383998d
+            r1 = r9
+            r3 = r8
+            com.tencent.mm.ui.widget.dialog.r3 r8 = tw4.e1.P(r1, r2, r3, r4, r5, r6)
+            return r8
+        */
+        throw new UnsupportedOperationException("Method not decompiled: vk4.h.a(java.lang.String, android.content.Context, com.tencent.mm.ui.widget.dialog.r3):com.tencent.mm.ui.widget.dialog.r3");
+    }
+}

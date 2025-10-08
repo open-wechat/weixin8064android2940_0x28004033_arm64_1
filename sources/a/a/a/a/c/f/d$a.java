@@ -1,0 +1,13 @@
+package a.a.a.a.c.f;
+
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+
+/* loaded from: classes.dex */
+public class d$a extends BroadcastReceiver {
+    @Override // android.content.BroadcastReceiver
+    public void onReceive(Context context, Intent intent) {
+        throw null;
+    }
+}

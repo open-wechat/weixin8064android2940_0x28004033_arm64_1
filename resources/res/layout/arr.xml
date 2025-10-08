@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.finder.view.FinderMaxSizeLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/bud"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="15dp"
+        android:textColor="#ffffff"
+        android:gravity="center_vertical"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dn"
+        android:text="@string/djk"
+        android:layout_marginStart="@dimen/cn"/>
+    <ImageView
+        android:background="#0cffffff"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"/>
+    <com.tencent.mm.view.recyclerview.WxRecyclerView
+        android:orientation="vertical"
+        android:id="@+id/ihw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</com.tencent.mm.plugin.finder.view.FinderMaxSizeLinearLayout>

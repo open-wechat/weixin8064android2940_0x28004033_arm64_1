@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.view.HardTouchableLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nuq"
+    android:background="@color/w"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/dv"
+    android:paddingEnd="@dimen/i1"
+    app:layout_constraintLeft_toLeftOf="0"
+    app:layout_constraintTop_toBottomOf="@+id/d1y">
+    <com.google.android.material.tabs.TabLayout
+        android:layout_gravity="start"
+        android:id="@+id/nup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/df"
+        app:tabBackground="@color/a9e"
+        app:tabGravity="1"
+        app:tabIndicator="@drawable/aa0"
+        app:tabIndicatorColor="#ccffffff"
+        app:tabIndicatorFullWidth="false"
+        app:tabIndicatorHeight="2dp"
+        app:tabMode="0"
+        app:tabPaddingEnd="0dp"
+        app:tabPaddingStart="0dp"
+        app:tabRippleColor="@color/a9e"
+        app:tabSelectedTextColor="#ccffffff"
+        app:tabTextColor="#80ffffff"/>
+</com.tencent.mm.view.HardTouchableLayout>

@@ -1,0 +1,8 @@
+package androidx.fragment.app;
+
+/* loaded from: classes12.dex */
+public enum k3 {
+    NONE,
+    ADDING,
+    REMOVING
+}

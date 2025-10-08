@@ -1,0 +1,25 @@
+package i24;
+
+import android.view.View;
+import com.tencent.mm.plugin.story.ui.view.StoryCommentView;
+
+/* loaded from: classes4.dex */
+public final class z0 extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ StoryCommentView f266485d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public z0(StoryCommentView storyCommentView) {
+        super(1);
+        this.f266485d = storyCommentView;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object obj) {
+        View it = (View) obj;
+        kotlin.jvm.internal.o.g(it, "it");
+        StoryCommentView.b(this.f266485d, false);
+        return oh5.f0.f319900a;
+    }
+}

@@ -1,0 +1,5 @@
+package zq;
+
+/* loaded from: classes5.dex */
+public interface h {
+}

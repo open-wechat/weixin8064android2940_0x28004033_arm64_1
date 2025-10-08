@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.ui.widget.RoundedCornerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/b84"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cornerRadius="8dp">
+    <ImageView
+        android:id="@+id/n5i"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+    <com.tencent.mm.ui.widget.RoundedCornerFrameLayout
+        android:id="@+id/n5m"
+        android:layout_width="274dp"
+        android:layout_height="206dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="6dp"
+        app:cornerRadius="8dp">
+        <ImageView
+            android:id="@+id/n5l"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"/>
+        <FrameLayout
+            android:id="@+id/n5n"
+            android:visibility="invisible"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <include
+            android:layout_gravity="bottom"
+            android:id="@+id/n1u"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            layout="@layout/cqa"/>
+    </com.tencent.mm.ui.widget.RoundedCornerFrameLayout>
+    <ImageView
+        android:id="@+id/n5k"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+</com.tencent.mm.ui.widget.RoundedCornerFrameLayout>

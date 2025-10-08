@@ -1,0 +1,8 @@
+package xb5;
+
+/* loaded from: classes4.dex */
+public interface w {
+
+    /* renamed from: a, reason: collision with root package name */
+    public static final /* synthetic */ int f422315a = 0;
+}

@@ -1,0 +1,28 @@
+package vj;
+
+import java.util.Iterator;
+
+/* loaded from: classes5.dex */
+public class n3 implements Iterator {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f383219d = 0;
+
+    public n3(o3 o3Var, m3 m3Var) {
+    }
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.f383219d < 1;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        int i16 = this.f383219d;
+        this.f383219d = i16 + 1;
+        if (i16 == 0) {
+            return x84.g.INSTANCE;
+        }
+        throw new IndexOutOfBoundsException("No more elements, total count: 1");
+    }
+}

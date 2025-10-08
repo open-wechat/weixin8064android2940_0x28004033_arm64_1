@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingLeft="@dimen/cn"
+    android:paddingRight="@dimen/cn"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/b3"
+        android:textColor="@color/jj"
+        android:gravity="bottom|left"
+        android:id="@android:id/title"
+        android:paddingTop="@dimen/dv"
+        android:paddingBottom="@dimen/cn"
+        android:minHeight="@dimen/bb"
+        style="@style/ik"/>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.ui.widget.button.WeButton
+        android:textSize="@dimen/gz"
+        android:textColor="@color/age"
+        android:ellipsize="end"
+        android:id="@+id/hh9"
+        android:background="@color/agd"
+        android:paddingLeft="@dimen/yd"
+        android:paddingTop="@dimen/aih"
+        android:paddingRight="@dimen/yd"
+        android:paddingBottom="@dimen/aih"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Item"
+        android:maxLines="2"
+        android:paddingHorizontal="@dimen/yd"
+        android:paddingVertical="@dimen/aih"
+        style="@style/yh"/>
+</FrameLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/a0o"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tencent.mm.plugin.finder.live.view.FinderLiveShoppingListSubPageHeader
+        android:id="@+id/gxy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="0"/>
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/f3"
+        android:id="@+id/cgi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:lineSpacingExtra="4dp"
+        app:layout_constraintTop_toBottomOf="@+id/gxy"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

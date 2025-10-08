@@ -1,0 +1,32 @@
+package yf3;
+
+import android.view.View;
+import com.tencent.mm.plugin.profile.ui.SayHiWithSnsPermissionUI3;
+import ie0.a;
+import java.util.ArrayList;
+
+/* loaded from: classes13.dex */
+public class kf implements View.OnClickListener {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ SayHiWithSnsPermissionUI3 f435706d;
+
+    public kf(SayHiWithSnsPermissionUI3 sayHiWithSnsPermissionUI3) {
+        this.f435706d = sayHiWithSnsPermissionUI3;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(view);
+        Object[] array = arrayList.toArray();
+        arrayList.clear();
+        a.b("com/tencent/mm/plugin/profile/ui/SayHiWithSnsPermissionUI3$13", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V", this, array);
+        Boolean bool = Boolean.FALSE;
+        SayHiWithSnsPermissionUI3 sayHiWithSnsPermissionUI3 = this.f435706d;
+        sayHiWithSnsPermissionUI3.V = bool;
+        sayHiWithSnsPermissionUI3.b7(bool.booleanValue());
+        sayHiWithSnsPermissionUI3.c7();
+        a.h(this, "com/tencent/mm/plugin/profile/ui/SayHiWithSnsPermissionUI3$13", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V");
+    }
+}

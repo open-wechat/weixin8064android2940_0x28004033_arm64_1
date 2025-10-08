@@ -1,0 +1,39 @@
+package ah1;
+
+import android.content.Intent;
+import com.tencent.mm.sdk.platformtools.m2;
+import com.tencent.mm.ui.rc;
+import java.util.ArrayList;
+import kotlin.Result;
+
+/* loaded from: classes.dex */
+public final class e0 implements rc {
+
+    /* renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ di5.l f3347a;
+
+    public e0(di5.l lVar) {
+        this.f3347a = lVar;
+    }
+
+    @Override // com.tencent.mm.ui.rc
+    public final void a(int i16, Intent intent) {
+        di5.l lVar = this.f3347a;
+        if (i16 != -1 || intent == null) {
+            StringBuilder sb6 = new StringBuilder("selectConversationlabels resultCode=");
+            sb6.append(i16);
+            sb6.append(", dataIsNull=");
+            sb6.append(intent == null);
+            m2.s("MicroMsg.RoamBackup.FlutterBackupPlugin", sb6.toString(), null);
+            lVar.invoke(Result.m310boximpl(Result.m311constructorimpl(null)));
+            return;
+        }
+        ArrayList<String> stringArrayListExtra = intent.getStringArrayListExtra("label_id");
+        if (stringArrayListExtra != null) {
+            lVar.invoke(Result.m310boximpl(Result.m311constructorimpl(stringArrayListExtra)));
+        } else {
+            m2.s("MicroMsg.RoamBackup.FlutterBackupPlugin", "selectConversationlabels label is null", null);
+            lVar.invoke(Result.m310boximpl(Result.m311constructorimpl(null)));
+        }
+    }
+}

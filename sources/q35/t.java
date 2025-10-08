@@ -1,0 +1,30 @@
+package q35;
+
+import android.view.View;
+import com.tencent.mm.ui.search.FTSSearchView;
+import java.util.ArrayList;
+
+/* loaded from: classes2.dex */
+public class t implements View.OnClickListener {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ FTSSearchView f332902d;
+
+    public t(FTSSearchView fTSSearchView) {
+        this.f332902d = fTSSearchView;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(view);
+        Object[] array = arrayList.toArray();
+        arrayList.clear();
+        ie0.a.b("com/tencent/mm/ui/search/FTSSearchView$5", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V", this, array);
+        v vVar = this.f332902d.f196627p;
+        if (vVar != null) {
+            vVar.onClickBackBtn(view);
+        }
+        ie0.a.h(this, "com/tencent/mm/ui/search/FTSSearchView$5", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V");
+    }
+}

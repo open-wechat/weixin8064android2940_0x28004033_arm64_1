@@ -1,0 +1,14 @@
+package sz0;
+
+import android.content.DialogInterface;
+import com.tencent.mm.plugin.account.friend.ui.FindMContactAddUI;
+
+/* loaded from: classes10.dex */
+public class e implements DialogInterface.OnCancelListener {
+    public e(FindMContactAddUI findMContactAddUI) {
+    }
+
+    @Override // android.content.DialogInterface.OnCancelListener
+    public void onCancel(DialogInterface dialogInterface) {
+    }
+}

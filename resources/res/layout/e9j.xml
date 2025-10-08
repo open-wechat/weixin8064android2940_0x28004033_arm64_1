@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/tcn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <ViewStub
+        android:id="@+id/s_2"
+        android:layout="@layout/e9i"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_alignParentBottom="true"/>
+    <TextView
+        android:textSize="@dimen/h2"
+        android:textColor="@color/ab0"
+        android:gravity="center"
+        android:id="@+id/tcm"
+        android:background="@color/t_"
+        android:paddingLeft="@dimen/hf"
+        android:paddingTop="@dimen/j_"
+        android:paddingRight="@dimen/j3"
+        android:paddingBottom="@dimen/j_"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/hk"/>
+    <include
+        android:id="@+id/tcl"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        layout="@layout/e9g"/>
+</RelativeLayout>

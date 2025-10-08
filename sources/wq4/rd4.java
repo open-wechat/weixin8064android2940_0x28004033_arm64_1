@@ -1,0 +1,78 @@
+package wq4;
+
+import java.util.LinkedList;
+
+/* loaded from: classes4.dex */
+public class rd4 extends com.tencent.mm.protobuf.f {
+
+    /* renamed from: d, reason: collision with root package name */
+    public String f408975d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public dw4 f408976e;
+
+    @Override // com.tencent.mm.protobuf.f
+    public boolean compareContent(com.tencent.mm.protobuf.f fVar) {
+        if (fVar == null || !(fVar instanceof rd4)) {
+            return false;
+        }
+        rd4 rd4Var = (rd4) fVar;
+        return oy0.f.a(this.f408975d, rd4Var.f408975d) && oy0.f.a(this.f408976e, rd4Var.f408976e);
+    }
+
+    @Override // com.tencent.mm.protobuf.f
+    public final int op(int i16, Object... objArr) {
+        if (i16 == 0) {
+            ll5.a aVar = (ll5.a) objArr[0];
+            String str = this.f408975d;
+            if (str != null) {
+                aVar.j(1, str);
+            }
+            dw4 dw4Var = this.f408976e;
+            if (dw4Var != null) {
+                aVar.i(2, dw4Var.computeSize());
+                this.f408976e.writeFields(aVar);
+            }
+            return 0;
+        }
+        if (i16 == 1) {
+            String str2 = this.f408975d;
+            int iJ = str2 != null ? 0 + gl5.a.j(1, str2) : 0;
+            dw4 dw4Var2 = this.f408976e;
+            return dw4Var2 != null ? iJ + gl5.a.i(2, dw4Var2.computeSize()) : iJ;
+        }
+        if (i16 == 2) {
+            hl5.a aVar2 = new hl5.a((byte[]) objArr[0], com.tencent.mm.protobuf.f.unknownTagHandler);
+            for (int nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2); nextFieldNumber > 0; nextFieldNumber = com.tencent.mm.protobuf.f.getNextFieldNumber(aVar2)) {
+                if (!super.populateBuilderWithField(aVar2, this, nextFieldNumber)) {
+                    aVar2.b();
+                }
+            }
+            return 0;
+        }
+        if (i16 != 3) {
+            return -1;
+        }
+        hl5.a aVar3 = (hl5.a) objArr[0];
+        rd4 rd4Var = (rd4) objArr[1];
+        int iIntValue = ((Integer) objArr[2]).intValue();
+        if (iIntValue == 1) {
+            rd4Var.f408975d = aVar3.k(iIntValue);
+            return 0;
+        }
+        if (iIntValue != 2) {
+            return -1;
+        }
+        LinkedList linkedListJ = aVar3.j(iIntValue);
+        int size = linkedListJ.size();
+        for (int i17 = 0; i17 < size; i17++) {
+            byte[] bArr = (byte[]) linkedListJ.get(i17);
+            dw4 dw4Var3 = new dw4();
+            if (bArr != null && bArr.length > 0) {
+                dw4Var3.parseFrom(bArr);
+            }
+            rd4Var.f408976e = dw4Var3;
+        }
+        return 0;
+    }
+}

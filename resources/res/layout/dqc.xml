@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_vertical"
+    android:orientation="vertical"
+    android:background="@null"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:id="@+id/t72"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="@dimen/aij"
+        android:layout_height="@dimen/aij"
+        app:iconColor="@color/adg"/>
+</LinearLayout>

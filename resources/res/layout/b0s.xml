@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:layout_gravity="center_vertical"
+        android:id="@+id/ews"
+        android:background="@drawable/a6z"
+        android:layout_width="@dimen/db"
+        android:layout_height="@dimen/db">
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:layout_gravity="center"
+            android:id="@+id/ev8"
+            android:layout_width="@dimen/cz"
+            android:layout_height="@dimen/cz"
+            android:src="@raw/finder_live_comment_danmaku_switch"
+            app:iconColor="@color/BW_100_Alpha_0_8"/>
+    </FrameLayout>
+</FrameLayout>

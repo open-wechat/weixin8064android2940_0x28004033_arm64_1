@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@null"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/n6">
+    <View
+        android:id="@+id/tt9"
+        android:background="@color/f3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.3"/>
+    <FrameLayout
+        android:id="@+id/m_d"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:layout_gravity="top"
+            android:id="@+id/ma_"
+            android:background="@drawable/ceh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <ImageView
+            android:layout_gravity="bottom|center_horizontal"
+            android:id="@+id/ma7"
+            android:background="@drawable/axs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/d7"
+            android:contentDescription="@string/iat"/>
+    </FrameLayout>
+</FrameLayout>

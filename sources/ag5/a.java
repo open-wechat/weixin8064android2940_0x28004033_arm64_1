@@ -1,0 +1,5 @@
+package ag5;
+
+/* loaded from: classes6.dex */
+public abstract class a {
+}

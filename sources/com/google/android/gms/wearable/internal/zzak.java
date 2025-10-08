@@ -1,0 +1,30 @@
+package com.google.android.gms.wearable.internal;
+
+import com.google.android.gms.common.api.Api;
+import com.google.android.gms.common.api.GoogleApiClient;
+import com.google.android.gms.common.api.Result;
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.wearable.ChannelApi;
+
+/* loaded from: classes11.dex */
+final class zzak extends zzn<ChannelApi.OpenChannelResult> {
+    private final /* synthetic */ String zzcb;
+    private final /* synthetic */ String zzcc;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zzak(zzaj zzajVar, GoogleApiClient googleApiClient, String str, String str2) {
+        super(googleApiClient);
+        this.zzcb = str;
+        this.zzcc = str2;
+    }
+
+    @Override // com.google.android.gms.common.api.internal.BasePendingResult
+    public final /* synthetic */ Result createFailedResult(Status status) {
+        return new zzam(status, null);
+    }
+
+    @Override // com.google.android.gms.common.api.internal.BaseImplementation.ApiMethodImpl
+    public final /* synthetic */ void doExecute(Api.AnyClient anyClient) {
+        ((zzep) ((zzhg) anyClient).getService()).zza(new zzha(this), this.zzcb, this.zzcc);
+    }
+}

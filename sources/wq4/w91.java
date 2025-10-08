@@ -1,0 +1,11 @@
+package wq4;
+
+import com.tencent.mm.protocal.protobuf.FinderJumpInfo;
+
+/* loaded from: classes2.dex */
+public class w91 extends com.tencent.mm.protobuf.e {
+    public w91() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(2, "show_wording", 1, false, null), com.tencent.mm.protobuf.j.c(3, "jump_wording", 1, false, null), com.tencent.mm.protobuf.j.b(4, "thank_jump_info", 8, false, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.b(5, "head_img_info", 8, true, v91.class, null)});
+        this.__printBytes = true;
+    }
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/chy"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/cn"
+    android:paddingEnd="@dimen/cn">
+    <com.tencent.mm.ui.widget.MMNeat7extView
+        android:textSize="15dp"
+        android:textColor="@color/u6"
+        android:ellipsize="end"
+        android:id="@+id/o45"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:importantForAccessibility="no"/>
+</FrameLayout>

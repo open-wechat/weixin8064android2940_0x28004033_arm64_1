@@ -1,0 +1,5 @@
+package hx;
+
+/* loaded from: classes9.dex */
+public interface j1 {
+}

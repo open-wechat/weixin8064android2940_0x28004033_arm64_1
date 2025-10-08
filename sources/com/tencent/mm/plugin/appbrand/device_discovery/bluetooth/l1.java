@@ -1,0 +1,24 @@
+package com.tencent.mm.plugin.appbrand.device_discovery.bluetooth;
+
+/* loaded from: classes8.dex */
+public abstract class l1 implements e1 {
+    @Override // com.tencent.mm.plugin.appbrand.device_discovery.bluetooth.e1
+    public String a() {
+        return null;
+    }
+
+    @Override // com.tencent.mm.plugin.appbrand.device_discovery.bluetooth.e1
+    public String b() {
+        return null;
+    }
+
+    @Override // com.tencent.mm.plugin.appbrand.device_discovery.bluetooth.e1
+    public Integer c() {
+        return null;
+    }
+
+    @Override // com.tencent.mm.plugin.appbrand.device_discovery.bluetooth.e1
+    public o1 d() {
+        return null;
+    }
+}

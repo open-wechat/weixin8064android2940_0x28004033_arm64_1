@@ -1,0 +1,5 @@
+package ki5;
+
+/* loaded from: classes11.dex */
+public interface w extends b {
+}

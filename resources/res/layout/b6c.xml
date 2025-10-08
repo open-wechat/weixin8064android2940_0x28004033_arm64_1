@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.plugin.finder.view.FinderFixedRatioLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="1"
+        app:relatedToWidth="true"
+        app:widthWeight="1">
+        <ImageView
+            android:id="@+id/jyi"
+            android:background="@color/BW_0_Alpha_0_1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/c3z"
+            android:scaleType="centerCrop"/>
+    </com.tencent.mm.plugin.finder.view.FinderFixedRatioLayout>
+    <TextView
+        android:textSize="@dimen/b3"
+        android:textColor="@color/FG_0"
+        android:ellipsize="end"
+        android:id="@+id/jzj"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dv"
+        android:maxLines="1"/>
+    <TextView
+        android:textSize="@dimen/b3"
+        android:textColor="@color/FG_1"
+        android:ellipsize="end"
+        android:id="@+id/jxz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/bi"
+        android:layout_marginBottom="@dimen/dv"
+        android:maxLines="1"/>
+</LinearLayout>

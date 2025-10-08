@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:gravity="bottom"
+        android:layout_gravity="bottom"
+        android:id="@+id/sc5"
+        android:background="@drawable/ah9"
+        android:paddingBottom="@dimen/bl"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d2"
+        android:paddingStart="@dimen/bn">
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:layout_gravity="bottom"
+            android:id="@+id/sc4"
+            android:layout_width="@dimen/cq"
+            android:layout_height="@dimen/cq"
+            android:src="@raw/icons_filled_live_photo"
+            app:iconColor="@color/an"/>
+    </FrameLayout>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/sc3"
+        android:background="@drawable/d1b"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/bl"
+        android:layout_marginStart="@dimen/bn">
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:id="@+id/sc0"
+            android:layout_width="@dimen/cq"
+            android:layout_height="@dimen/cq"
+            android:src="@raw/icons_filled_live_photo"
+            app:iconColor="@color/t"/>
+    </LinearLayout>
+</merge>

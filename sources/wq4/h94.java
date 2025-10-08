@@ -1,0 +1,11 @@
+package wq4;
+
+/* loaded from: classes2.dex */
+public class h94 extends com.tencent.mm.protobuf.e {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public h94() {
+        Float fValueOf = Float.valueOf(0.0f);
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "longitude", 5, false, fValueOf), com.tencent.mm.protobuf.j.c(2, "latitude", 5, false, fValueOf), com.tencent.mm.protobuf.j.c(3, "city", 1, false, null), com.tencent.mm.protobuf.j.c(4, "poiName", 1, false, null), com.tencent.mm.protobuf.j.c(5, "poiAddress", 1, false, null), com.tencent.mm.protobuf.j.c(6, "poiClassifyId", 1, false, null), com.tencent.mm.protobuf.j.c(7, "poiClassifyType", 2, false, 0), com.tencent.mm.protobuf.j.c(8, "province", 1, false, null), com.tencent.mm.protobuf.j.c(9, "region", 1, false, null), com.tencent.mm.protobuf.j.c(10, "country", 1, false, null)});
+        this.__printBytes = true;
+    }
+}

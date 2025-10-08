@@ -1,0 +1,12 @@
+package wq4;
+
+import com.tencent.mm.protocal.protobuf.FinderContact;
+import com.tencent.mm.protocal.protobuf.FinderJumpInfo;
+
+/* loaded from: classes2.dex */
+public class sw0 extends com.tencent.mm.protobuf.e {
+    public sw0() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "eventTopicId", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.b(2, "contact", 8, false, FinderContact.class, null), com.tencent.mm.protobuf.j.c(3, "eventName", 1, false, null), com.tencent.mm.protobuf.j.c(4, "description", 1, false, null), com.tencent.mm.protobuf.j.c(5, "participantCount", 2, false, 0), com.tencent.mm.protobuf.j.c(6, "coverImgUrl", 1, false, null), com.tencent.mm.protobuf.j.c(7, "from_object_id", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(8, "feedCount", 2, false, 0), com.tencent.mm.protobuf.j.c(9, "maxTopCount", 2, false, 0), com.tencent.mm.protobuf.j.c(10, "wxappId", 1, false, null), com.tencent.mm.protobuf.j.c(11, "wxappUrl", 1, false, null), com.tencent.mm.protobuf.j.c(12, "wxappName", 1, false, null), com.tencent.mm.protobuf.j.c(13, "closeFlag", 2, false, 0), com.tencent.mm.protobuf.j.c(14, "endTime", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(15, "available_flag", 2, false, 0), com.tencent.mm.protobuf.j.b(16, "jumpInfo", 8, false, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.b(17, "hashTagInfo", 8, false, ur2.class, null), com.tencent.mm.protobuf.j.c(18, "displayMask", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.b(19, "wordingInfo", 8, false, xw0.class, null), com.tencent.mm.protobuf.j.b(20, "descJumpInfo", 8, false, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.b(21, "descriptionContactInfo", 8, false, rw0.class, null), com.tencent.mm.protobuf.j.c(22, "available_template", 2, false, 0), com.tencent.mm.protobuf.j.b(23, "postJumpList", 8, true, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.c(24, "postWording", 1, false, null), com.tencent.mm.protobuf.j.b(25, "tmpl_version_info", 8, false, w76.class, null), com.tencent.mm.protobuf.j.b(26, "music_info", 8, false, tw0.class, null), com.tencent.mm.protobuf.j.b(27, "video_tmpl_info", 8, false, hm6.class, null), com.tencent.mm.protobuf.j.c(28, "whitelist_block_flag", 2, false, 0), com.tencent.mm.protobuf.j.c(29, "whitelist_block_reason", 1, false, null), com.tencent.mm.protobuf.j.b(30, "quest_info", 8, false, uw0.class, null), com.tencent.mm.protobuf.j.b(31, "live_info", 8, false, wx3.class, null)});
+        this.__printBytes = true;
+    }
+}

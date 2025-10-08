@@ -1,0 +1,5 @@
+package d94;
+
+/* loaded from: classes14.dex */
+public interface m {
+}

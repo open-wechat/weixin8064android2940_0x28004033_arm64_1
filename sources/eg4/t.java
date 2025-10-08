@@ -1,0 +1,26 @@
+package eg4;
+
+import android.content.DialogInterface;
+import com.tencent.mm.autogen.events.GetA8KeyRedirectEvent;
+import com.tencent.mm.plugin.wallet_index.model.WalletGetA8KeyRedirectListener;
+
+/* loaded from: classes9.dex */
+public class t implements DialogInterface.OnClickListener {
+
+    /* renamed from: d */
+    public final /* synthetic */ WalletGetA8KeyRedirectListener f221224d;
+
+    public t(WalletGetA8KeyRedirectListener walletGetA8KeyRedirectListener) {
+        this.f221224d = walletGetA8KeyRedirectListener;
+    }
+
+    @Override // android.content.DialogInterface.OnClickListener
+    public void onClick(DialogInterface dialogInterface, int i16) {
+        GetA8KeyRedirectEvent getA8KeyRedirectEvent = this.f221224d.f171022f;
+        Runnable runnable = getA8KeyRedirectEvent.f181874d;
+        if (runnable != null) {
+            getA8KeyRedirectEvent.f51722h.f212600a = 1;
+            runnable.run();
+        }
+    }
+}

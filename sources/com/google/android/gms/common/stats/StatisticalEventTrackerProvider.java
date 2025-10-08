@@ -1,0 +1,33 @@
+package com.google.android.gms.common.stats;
+
+import android.os.Bundle;
+
+/* loaded from: classes11.dex */
+public class StatisticalEventTrackerProvider {
+    private static StatisticalEventTracker zzyp;
+
+    public interface StatisticalEventTracker {
+        int getLogLevel(int i16);
+
+        Bundle getOptions();
+
+        boolean isEnabled();
+
+        void registerEvent(ConnectionEvent connectionEvent);
+
+        void registerEvent(StatsEvent statsEvent);
+
+        void registerEvent(WakeLockEvent wakeLockEvent);
+    }
+
+    private StatisticalEventTrackerProvider() {
+    }
+
+    public static StatisticalEventTracker getImpl() {
+        return zzyp;
+    }
+
+    public static void setImpl(StatisticalEventTracker statisticalEventTracker) {
+        zzyp = statisticalEventTracker;
+    }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="emoji_grid_item_bottom">r/as/emoji_grid_item_bottom.9.png</drawable>
+    <drawable name="emoji_grid_item_left">r/as/emoji_grid_item_left.9.png</drawable>
+    <drawable name="emoji_grid_item_middle">r/as/emoji_grid_item_middle.9.png</drawable>
+    <drawable name="bl6">r/as/bl6.png</drawable>
+</resources>

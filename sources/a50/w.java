@@ -1,0 +1,14 @@
+package a50;
+
+import java.util.Iterator;
+
+/* loaded from: classes.dex */
+public class w implements Iterable {
+    public w(u uVar) {
+    }
+
+    @Override // java.lang.Iterable
+    public Iterator iterator() {
+        return new v(this, null);
+    }
+}

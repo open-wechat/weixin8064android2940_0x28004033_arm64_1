@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android1="http://schemas.android.com/apk/res/android" xmlns:android="http://schemas.android.com/apk/res-auto">
+    <PreferenceTitleCategory android:title="@string/b76"/>
+    <NormalIconPreference
+        android:icon="@raw/invite_friends_by_message"
+        android:key="invite_friends_by_message"
+        android:title="@string/g1w"/>
+    <NormalIconPreference
+        android:icon="@raw/invite_friends_by_mail"
+        android:key="invite_friends_by_mail"
+        android:title="@string/g1u"/>
+    <NormalIconPreference
+        android:icon="@raw/invite_friends_by_whatsapp"
+        android:key="invite_friends_by_whatsapp"
+        android:title="@string/g1y"/>
+    <NormalIconPreference
+        android:icon="@raw/invite_friends_by_facebook"
+        android:key="invite_friends_by_facebook"
+        android:title="@string/g1t"/>
+    <NormalIconPreference
+        android:icon="@raw/invite_friends_by_twitter"
+        android:key="invite_friends_by_twitter"
+        android:title="@string/g1x"/>
+    <PreferenceCategory/>
+</PreferenceScreen>

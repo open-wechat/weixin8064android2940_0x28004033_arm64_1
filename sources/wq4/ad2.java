@@ -1,0 +1,11 @@
+package wq4;
+
+import com.tencent.mm.protocal.protobuf.FinderJumpInfo;
+
+/* loaded from: classes2.dex */
+public class ad2 extends com.tencent.mm.protobuf.e {
+    public ad2() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "object_id", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.b(2, "live_info", 8, false, jp1.class, null), com.tencent.mm.protobuf.j.c(3, "adItemInfo", 1, true, null), com.tencent.mm.protobuf.j.c(4, "adLeadInfo", 1, true, null), com.tencent.mm.protobuf.j.b(5, "jump_info", 8, true, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.b(6, "hotspot_jumpinfo", 8, true, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.b(7, "pre_joinlive_info", 8, false, qw1.class, null), com.tencent.mm.protobuf.j.b(8, "object_digest", 8, false, kd2.class, null), com.tencent.mm.protobuf.j.b(9, "purchase_live_preview_info", 8, false, nj2.class, null), com.tencent.mm.protobuf.j.b(10, "comm_jumpinfo", 8, true, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.b(11, "desc_carousel_info", 8, false, ca0.class, null), com.tencent.mm.protobuf.j.b(12, "feed_jump_info", 8, true, FinderJumpInfo.class, null), com.tencent.mm.protobuf.j.b(13, "nps_survey_conf", 8, false, xc2.class, null), com.tencent.mm.protobuf.j.b(14, "live_card_highlight_tag", 8, false, ug1.class, null), com.tencent.mm.protobuf.j.b(15, "live_card_product_showcase", 8, false, xg1.class, null), com.tencent.mm.protobuf.j.b(16, "live_auto_swipe_info", 8, false, of1.class, null), com.tencent.mm.protobuf.j.b(17, "wording_info", 8, false, hf2.class, null), com.tencent.mm.protobuf.j.b(18, "pre_movie_ad_info", 8, false, ep0.class, null), com.tencent.mm.protobuf.j.b(19, "ad_living_product_info", 8, false, bp0.class, null), com.tencent.mm.protobuf.j.b(20, "live_playtogether_info", 8, false, a32.class, null), com.tencent.mm.protobuf.j.b(21, "help_promotion_info", 8, false, be2.class, null), com.tencent.mm.protobuf.j.b(22, "alert_info", 8, false, gd2.class, null), com.tencent.mm.protobuf.j.b(23, "backup_feeds_on_impression", 8, false, f32.class, null), com.tencent.mm.protobuf.j.b(24, "acct_update_info", 8, false, na.class, null), com.tencent.mm.protobuf.j.b(25, "listen_info", 8, false, je2.class, null), com.tencent.mm.protobuf.j.b(27, "live_room_info", 8, false, yz3.class, null)});
+        this.__printBytes = true;
+    }
+}

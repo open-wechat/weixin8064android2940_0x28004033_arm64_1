@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:background="@color/aaw"
+    android:padding="@dimen/hf"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <Button
+        android:id="@+id/gmu"
+        android:layout_width="128dp"
+        android:text="@string/fmt"
+        style="@style/l1"/>
+</LinearLayout>

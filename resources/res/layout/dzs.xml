@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/ek">
+    <include layout="@layout/tx"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/otv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/el">
+        <TextView
+            android:id="@+id/brc"
+            android:visibility="visible"
+            style="@style/eq"/>
+        <com.tencent.mm.ui.chatting.viewitems.mvvmview.ChattingImgMvvmView
+            android:layout_gravity="left"
+            android:id="@+id/sjn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"/>
+        <com.tencent.mm.chatting.mvvmview.widget.ChattingMsgSourceView
+            android:id="@+id/skn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/bl"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,17 @@
+package md2;
+
+/* loaded from: classes3.dex */
+public final class r2 extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public static final r2 f304176d = new r2();
+
+    public r2() {
+        super(0);
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        return k4.f304092a.i(l0.f304104e);
+    }
+}

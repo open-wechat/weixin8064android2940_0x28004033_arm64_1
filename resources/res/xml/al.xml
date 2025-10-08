@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.ui.base.preference.HeadImgNewPreference
+        android:key="settings_avatar"
+        android:layout="@layout/byv"
+        android:title="@string/cm3"/>
+    <Preference
+        android:key="settings_nickname"
+        android:layout="@layout/byv"
+        android:title="@string/eqv"/>
+    <Preference
+        android:key="settings_finder_id"
+        android:layout="@layout/byv"
+        android:title="@string/ewf"/>
+    <PreferenceSmallCategory/>
+    <Preference
+        android:key="settings_sex"
+        android:layout="@layout/byv"
+        android:title="@string/iy4"/>
+    <Preference
+        android:key="settings_district"
+        android:layout="@layout/byv"
+        android:title="@string/cti"/>
+    <PreferenceSmallCategory/>
+    <Preference
+        android:key="settings_signature"
+        android:layout="@layout/byv"
+        android:title="@string/f5h"/>
+    <PreferenceSmallCategory/>
+    <Preference
+        android:key="settings_profile_cover"
+        android:layout="@layout/byv"
+        android:title="@string/f3e"/>
+</PreferenceScreen>

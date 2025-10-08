@@ -1,0 +1,61 @@
+package com.tencent.mm.plugin.appbrand;
+
+import com.tencent.mm.autogen.events.XWebViewInitCompleteEvent;
+import java.util.Objects;
+
+/* loaded from: classes5.dex */
+public enum j1 implements zq.q {
+    INSTANCE;
+
+
+    /* renamed from: d */
+    public volatile Object f74033d = null;
+
+    j1() {
+    }
+
+    @Override // zq.q
+    public Object get() {
+        Object d1Var = this.f74033d;
+        if (d1Var == null) {
+            synchronized (this) {
+                d1Var = this.f74033d;
+                if (d1Var == null) {
+                    d1Var = new d1();
+                    this.f74033d = d1Var;
+                }
+            }
+        }
+        return (d1) d1Var;
+    }
+
+    @Override // zq.q
+    public Object getQualifierAttribute(String str) {
+        str.getClass();
+        switch (str) {
+            case "onProcess":
+                return i1.f73895a;
+            case "creator":
+                return Void.class;
+            case "accountAware":
+                return Boolean.FALSE;
+            default:
+                return null;
+        }
+    }
+
+    @Override // zq.q
+    public boolean hasKey(Object obj) {
+        return Objects.equals(obj, XWebViewInitCompleteEvent.class);
+    }
+
+    @Override // zq.q
+    public boolean hasNoKeys() {
+        return false;
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return "provider ".concat(d1.class.getName());
+    }
+}

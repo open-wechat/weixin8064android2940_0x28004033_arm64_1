@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/dap"
+    android:background="@color/a9e"
+    android:paddingTop="0dp"
+    android:paddingBottom="@dimen/i_"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/cn"
+    android:paddingEnd="@dimen/cn">
+    <TextView
+        android:textSize="17dp"
+        android:textColor="@color/BW_0_Alpha_0_9"
+        android:gravity="start|center_vertical"
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/deq"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        style="@style/j3"/>
+</LinearLayout>

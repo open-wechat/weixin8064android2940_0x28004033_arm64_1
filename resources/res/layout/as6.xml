@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="17dp"
+        android:textColor="@color/q4"
+        android:id="@+id/chz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="x"/>
+    <TextView
+        android:textSize="17dp"
+        android:textColor="@color/aaz"
+        android:id="@+id/cgi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:src="@drawable/a8i"/>
+</LinearLayout>

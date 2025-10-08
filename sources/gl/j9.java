@@ -1,0 +1,268 @@
+package gl;
+
+import android.content.ContentValues;
+import android.database.Cursor;
+import java.lang.reflect.Field;
+import java.util.LinkedList;
+
+/* loaded from: classes4.dex */
+public class j9 extends ht4.f0 {
+
+    /* renamed from: i, reason: collision with root package name */
+    public static final lt4.i0 f250389i;
+
+    /* renamed from: m, reason: collision with root package name */
+    public static final String[] f250390m;
+
+    /* renamed from: n, reason: collision with root package name */
+    public static final int f250391n;
+
+    /* renamed from: o, reason: collision with root package name */
+    public static final int f250392o;
+
+    /* renamed from: p, reason: collision with root package name */
+    public static final int f250393p;
+
+    /* renamed from: q, reason: collision with root package name */
+    public static final int f250394q;
+
+    /* renamed from: r, reason: collision with root package name */
+    public static final int f250395r;
+
+    /* renamed from: s, reason: collision with root package name */
+    public static final int f250396s;
+
+    /* renamed from: t, reason: collision with root package name */
+    public static final ht4.e0 f250397t;
+
+    /* renamed from: u, reason: collision with root package name */
+    public static final kt4.e f250398u;
+    public String field_appId;
+    public int field_appVersion;
+    public String field_decryptKey;
+    public String field_pkgMd5;
+    public int field_reportId;
+
+    /* renamed from: d, reason: collision with root package name */
+    public boolean f250399d = true;
+
+    /* renamed from: e, reason: collision with root package name */
+    public boolean f250400e = true;
+
+    /* renamed from: f, reason: collision with root package name */
+    public boolean f250401f = true;
+
+    /* renamed from: g, reason: collision with root package name */
+    public boolean f250402g = true;
+
+    /* renamed from: h, reason: collision with root package name */
+    public boolean f250403h = true;
+
+    static {
+        lt4.i0 i0Var = new lt4.i0("PushWxaPkgDecryptKeyTable");
+        f250389i = i0Var;
+        String tableName = i0Var.f300486a;
+        kotlin.jvm.internal.o.g(tableName, "tableName");
+        kotlin.jvm.internal.o.g(tableName, "tableName");
+        kotlin.jvm.internal.o.g(tableName, "tableName");
+        kotlin.jvm.internal.o.g(tableName, "tableName");
+        kotlin.jvm.internal.o.g(tableName, "tableName");
+        kotlin.jvm.internal.o.g(tableName, "tableName");
+        f250390m = new String[0];
+        f250391n = 93028124;
+        f250392o = 1484112759;
+        f250393p = 2066040210;
+        f250394q = -986540014;
+        f250395r = -427040401;
+        f250396s = 108705909;
+        f250397t = initAutoDBInfo(j9.class);
+        f250398u = new kt4.e();
+    }
+
+    public static ht4.e0 initAutoDBInfo(Class cls) {
+        ht4.e0 e0Var = new ht4.e0();
+        e0Var.f264825a = new Field[5];
+        String[] strArr = new String[6];
+        e0Var.f264827c = strArr;
+        strArr[0] = "appId";
+        e0Var.f264828d.put("appId", "TEXT");
+        e0Var.f264827c[1] = "appVersion";
+        e0Var.f264828d.put("appVersion", "INTEGER");
+        e0Var.f264827c[2] = "decryptKey";
+        e0Var.f264828d.put("decryptKey", "TEXT");
+        e0Var.f264827c[3] = "pkgMd5";
+        e0Var.f264828d.put("pkgMd5", "TEXT");
+        e0Var.f264827c[4] = "reportId";
+        e0Var.f264828d.put("reportId", "INTEGER");
+        e0Var.f264827c[5] = "rowid";
+        e0Var.f264829e = " appId TEXT,  appVersion INTEGER,  decryptKey TEXT,  pkgMd5 TEXT,  reportId INTEGER";
+        if (e0Var.f264826b == null) {
+            e0Var.f264826b = "rowid";
+        }
+        return e0Var;
+    }
+
+    @Override // ht4.f0
+    public void convertFrom(Cursor cursor) {
+        String[] columnNames = cursor.getColumnNames();
+        if (columnNames == null) {
+            return;
+        }
+        int length = columnNames.length;
+        for (int i16 = 0; i16 < length; i16++) {
+            int iHashCode = columnNames[i16].hashCode();
+            if (f250391n == iHashCode) {
+                try {
+                    this.field_appId = cursor.getString(i16);
+                } catch (Throwable th6) {
+                    com.tencent.mm.sdk.platformtools.m2.n("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", th6, "convertFrom %s", columnNames[i16]);
+                    String str = com.tencent.mm.sdk.platformtools.z.f182616a;
+                }
+            } else if (f250392o == iHashCode) {
+                try {
+                    this.field_appVersion = cursor.getInt(i16);
+                } catch (Throwable th7) {
+                    com.tencent.mm.sdk.platformtools.m2.n("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", th7, "convertFrom %s", columnNames[i16]);
+                    String str2 = com.tencent.mm.sdk.platformtools.z.f182616a;
+                }
+            } else if (f250393p == iHashCode) {
+                try {
+                    this.field_decryptKey = cursor.getString(i16);
+                } catch (Throwable th8) {
+                    com.tencent.mm.sdk.platformtools.m2.n("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", th8, "convertFrom %s", columnNames[i16]);
+                    String str3 = com.tencent.mm.sdk.platformtools.z.f182616a;
+                }
+            } else if (f250394q == iHashCode) {
+                try {
+                    this.field_pkgMd5 = cursor.getString(i16);
+                } catch (Throwable th9) {
+                    com.tencent.mm.sdk.platformtools.m2.n("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", th9, "convertFrom %s", columnNames[i16]);
+                    String str4 = com.tencent.mm.sdk.platformtools.z.f182616a;
+                }
+            } else if (f250395r == iHashCode) {
+                try {
+                    this.field_reportId = cursor.getInt(i16);
+                } catch (Throwable th10) {
+                    com.tencent.mm.sdk.platformtools.m2.n("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", th10, "convertFrom %s", columnNames[i16]);
+                    String str5 = com.tencent.mm.sdk.platformtools.z.f182616a;
+                }
+            } else if (f250396s == iHashCode) {
+                this.systemRowid = cursor.getLong(i16);
+            }
+        }
+    }
+
+    @Override // ht4.f0
+    public ContentValues convertTo() {
+        ContentValues contentValues = new ContentValues();
+        if (this.f250399d) {
+            contentValues.put("appId", this.field_appId);
+        }
+        if (this.f250400e) {
+            contentValues.put("appVersion", Integer.valueOf(this.field_appVersion));
+        }
+        if (this.f250401f) {
+            contentValues.put("decryptKey", this.field_decryptKey);
+        }
+        if (this.f250402g) {
+            contentValues.put("pkgMd5", this.field_pkgMd5);
+        }
+        if (this.f250403h) {
+            contentValues.put("reportId", Integer.valueOf(this.field_reportId));
+        }
+        long j16 = this.systemRowid;
+        if (j16 > 0) {
+            contentValues.put("rowid", Long.valueOf(j16));
+        }
+        return contentValues;
+    }
+
+    @Override // ht4.f0
+    public void createMyTable(ht4.i0 i0Var) {
+        if (i0Var == null) {
+            com.tencent.mm.sdk.platformtools.m2.e("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", "createTable db is null", null);
+            return;
+        }
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        LinkedList<String> linkedList = new LinkedList();
+        StringBuilder sb6 = new StringBuilder("CREATE TABLE IF NOT EXISTS PushWxaPkgDecryptKeyTable ( ");
+        ht4.e0 e0Var = f250397t;
+        sb6.append(e0Var.f264829e);
+        sb6.append(");");
+        linkedList.add(sb6.toString());
+        for (String str : f250390m) {
+            linkedList.add(str);
+        }
+        for (String str2 : linkedList) {
+            com.tencent.mm.sdk.platformtools.m2.j("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", "createTableSql %s", str2);
+            i0Var.i("PushWxaPkgDecryptKeyTable", str2);
+        }
+        for (String str3 : ht4.l0.getUpdateSQLs(e0Var, "PushWxaPkgDecryptKeyTable", i0Var)) {
+            com.tencent.mm.sdk.platformtools.m2.j("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", "updateTableSql %s", str3);
+            i0Var.i("PushWxaPkgDecryptKeyTable", str3);
+        }
+        com.tencent.mm.sdk.platformtools.m2.j("MicroMsg.SDK.BasePushWxaPkgDecryptKeyTable", "createTable cost:%s", Long.valueOf(System.currentTimeMillis() - jCurrentTimeMillis));
+    }
+
+    @Override // ht4.f0
+    public ht4.e0 getDBInfo() {
+        return f250397t;
+    }
+
+    @Override // ht4.f0
+    public kt4.e getObserverOwner() {
+        return f250398u;
+    }
+
+    @Override // ht4.f0
+    public Object getPrimaryKeyValue() {
+        return Long.valueOf(this.systemRowid);
+    }
+
+    @Override // ht4.f0
+    public lt4.i0 getTable() {
+        return f250389i;
+    }
+
+    @Override // ht4.f0
+    public String getTableName() {
+        return f250389i.f300486a;
+    }
+
+    @Override // ht4.f0
+    public void convertFrom(ContentValues contentValues, boolean z16) {
+        if (contentValues.containsKey("appId")) {
+            this.field_appId = contentValues.getAsString("appId");
+            if (z16) {
+                this.f250399d = true;
+            }
+        }
+        if (contentValues.containsKey("appVersion")) {
+            this.field_appVersion = contentValues.getAsInteger("appVersion").intValue();
+            if (z16) {
+                this.f250400e = true;
+            }
+        }
+        if (contentValues.containsKey("decryptKey")) {
+            this.field_decryptKey = contentValues.getAsString("decryptKey");
+            if (z16) {
+                this.f250401f = true;
+            }
+        }
+        if (contentValues.containsKey("pkgMd5")) {
+            this.field_pkgMd5 = contentValues.getAsString("pkgMd5");
+            if (z16) {
+                this.f250402g = true;
+            }
+        }
+        if (contentValues.containsKey("reportId")) {
+            this.field_reportId = contentValues.getAsInteger("reportId").intValue();
+            if (z16) {
+                this.f250403h = true;
+            }
+        }
+        if (contentValues.containsKey("rowid")) {
+            this.systemRowid = contentValues.getAsLong("rowid").longValue();
+        }
+    }
+}

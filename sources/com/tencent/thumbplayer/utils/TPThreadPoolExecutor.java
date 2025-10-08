@@ -1,0 +1,51 @@
+package com.tencent.thumbplayer.utils;
+
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.LinkedBlockingQueue;
+import java.util.concurrent.RejectedExecutionHandler;
+import java.util.concurrent.ThreadFactory;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* loaded from: classes11.dex */
+public class TPThreadPoolExecutor {
+    private static final int QUEUE_CAPACITY = 20;
+    private static final String TAG = "TPPlayer[TPThreadPoolExecutor]";
+    private static final long THREAD_KEEP_ALIVE_TIME = 60;
+    private static final String THREAD_POOL_NAME = "TP-Thread";
+
+    public static class CustomRejectedExecutionHandler implements RejectedExecutionHandler {
+        private CustomRejectedExecutionHandler() {
+        }
+
+        @Override // java.util.concurrent.RejectedExecutionHandler
+        public void rejectedExecution(Runnable runnable, ThreadPoolExecutor threadPoolExecutor) throws InterruptedException {
+            try {
+                threadPoolExecutor.getQueue().put(runnable);
+                TPLogUtil.i(TPThreadPoolExecutor.TAG, "rejectedExecution put task to queue");
+            } catch (InterruptedException e16) {
+                TPLogUtil.e(TPThreadPoolExecutor.TAG, "rejectedExecution has exception:" + e16.toString());
+            }
+        }
+    }
+
+    public static class CustomThreadFactory implements ThreadFactory {
+        private AtomicInteger threadAtomicCount;
+
+        private CustomThreadFactory() {
+            this.threadAtomicCount = new AtomicInteger(0);
+        }
+
+        @Override // java.util.concurrent.ThreadFactory
+        public Thread newThread(Runnable runnable) {
+            Thread thread = new Thread(runnable);
+            thread.setName(TPThreadPoolExecutor.THREAD_POOL_NAME + this.threadAtomicCount.incrementAndGet());
+            return thread;
+        }
+    }
+
+    public static ExecutorService newCustomThreadExecutor(int i16, int i17) {
+        return new ThreadPoolExecutor(i16, i17, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(20), new CustomThreadFactory(), new CustomRejectedExecutionHandler());
+    }
+}

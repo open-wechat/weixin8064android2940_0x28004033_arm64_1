@@ -1,0 +1,29 @@
+package tt;
+
+import com.tencent.mm.plugin.backup.roambackup.u0;
+import java.util.Iterator;
+
+/* loaded from: classes5.dex */
+public class j implements Iterator {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f366907d = 0;
+
+    public j(k kVar, i iVar) {
+    }
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.f366907d < 1;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        int i16 = this.f366907d;
+        this.f366907d = i16 + 1;
+        if (i16 == 0) {
+            return u0.INSTANCE;
+        }
+        throw new IndexOutOfBoundsException("No more elements, total count: 1");
+    }
+}

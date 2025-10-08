@@ -1,0 +1,22 @@
+package cl3;
+
+import com.tencent.mm.plugin.repairer.ui.RepairerUploadTestUI;
+
+/* loaded from: classes.dex */
+public final class m5 implements Runnable {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ RepairerUploadTestUI f24893d;
+
+    public m5(RepairerUploadTestUI repairerUploadTestUI) {
+        this.f24893d = repairerUploadTestUI;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        int i16 = com.tencent.mm.ui.widget.dialog.c4.f198366n;
+        com.tencent.mm.ui.widget.dialog.b4 b4Var = new com.tencent.mm.ui.widget.dialog.b4(this.f24893d);
+        b4Var.f198353c = "\u4e0a\u4f20\u5931\u8d25";
+        b4Var.c();
+    }
+}

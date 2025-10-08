@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/jg4"
+    android:background="@drawable/q2"
+    android:paddingTop="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp">
+        <TextView
+            android:textSize="12sp"
+            android:textColor="@color/a0c"
+            android:id="@+id/jg6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="So: libxxx.so"
+            android:layout_weight="1"/>
+        <TextView
+            android:textSize="12sp"
+            android:textColor="@color/a0c"
+            android:id="@+id/jg7"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Size: 1234 b"
+            android:layout_weight="1"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <View
+        android:background="@color/k0"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

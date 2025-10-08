@@ -1,0 +1,28 @@
+package com.tencent.mm.vfs;
+
+import java.util.Iterator;
+
+/* loaded from: classes5.dex */
+public class s1 implements Iterator {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f199857d = 0;
+
+    public s1(t1 t1Var, r1 r1Var) {
+    }
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.f199857d < 1;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        int i16 = this.f199857d;
+        this.f199857d = i16 + 1;
+        if (i16 == 0) {
+            return j7.INSTANCE;
+        }
+        throw new IndexOutOfBoundsException("No more elements, total count: 1");
+    }
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:padding="@dimen/dv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/ac1"/>
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:id="@+id/nqx"
+        android:focusable="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@raw/icons_filled_done2"
+        android:contentDescription="@string/huc"/>
+</merge>

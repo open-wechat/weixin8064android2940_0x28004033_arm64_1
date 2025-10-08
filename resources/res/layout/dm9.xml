@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:id="@+id/fem"
+    android:layout_width="@dimen/aw"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/fg9"
+        android:layout_width="20dp"
+        android:layout_height="20dp"/>
+</LinearLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.ui.widget.RoundedCornerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/m82"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:background="@drawable/aje"
+        android:paddingLeft="@dimen/cz"
+        android:paddingRight="@dimen/cz"
+        android:paddingBottom="@dimen/dn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/eql"
+            android:layout_width="@dimen/db"
+            android:layout_height="@dimen/db"
+            android:layout_marginTop="@dimen/dh"
+            android:layout_marginBottom="@dimen/d1"/>
+        <com.tencent.mm.view.MaxHeightScrollView
+            android:scrollbars="none"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dj"
+            android:maxHeight="@dimen/da">
+            <TextView
+                android:textSize="@dimen/gz"
+                android:textColor="@color/fa"
+                android:gravity="center"
+                android:id="@+id/eqm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""/>
+        </com.tencent.mm.view.MaxHeightScrollView>
+        <TextView
+            android:id="@+id/eqk"
+            android:layout_height="@dimen/df"
+            android:width="@dimen/cf"
+            style="@style/kz"/>
+    </LinearLayout>
+</com.tencent.mm.ui.widget.RoundedCornerFrameLayout>

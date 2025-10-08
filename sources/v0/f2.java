@@ -1,0 +1,28 @@
+package v0;
+
+/* loaded from: classes12.dex */
+public final class f2 extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ k2 f377440d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ float f377441e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public f2(k2 k2Var, float f16) {
+        super(1);
+        this.f377440d = k2Var;
+        this.f377441e = f16;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object obj) {
+        long jLongValue = ((Number) obj).longValue();
+        k2 k2Var = this.f377440d;
+        if (!k2Var.e()) {
+            k2Var.f(jLongValue / 1, this.f377441e);
+        }
+        return oh5.f0.f319900a;
+    }
+}

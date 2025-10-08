@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.ui.base.preference.PluginTextPreference android:key="settings_about_vusertitle"/>
+    <com.tencent.mm.plugin.setting.ui.setting.SelfVuserPreference android:key="settings_about_vuserinfo"/>
+    <Preference
+        android:key="settings_about_vuser_about"
+        android:layout="@layout/byv"
+        android:title="@string/bjc"/>
+    <Preference
+        android:key="settings_independent_password"
+        android:layout="@layout/byv"
+        android:title="@string/irf"/>
+    <com.tencent.mm.ui.base.preference.IconPreference
+        android:key="settings_voiceprint_title"
+        android:layout="@layout/byv"
+        android:title="@string/j0s"/>
+    <com.tencent.mm.ui.base.preference.IconPreference
+        android:key="settings_fingerprint_title"
+        android:layout="@layout/byv"
+        android:title="@string/ir_"/>
+    <com.tencent.mm.ui.base.preference.IconPreference
+        android:key="settings_facedect_title"
+        android:layout="@layout/byv"
+        android:title="@string/c6y"/>
+    <PreferenceSmallCategory/>
+    <Preference
+        android:key="settings_trust_friend"
+        android:layout="@layout/byv"
+        android:title="@string/j04"/>
+    <Preference
+        android:key="settings_manage_login_device"
+        android:layout="@layout/byv"
+        android:title="@string/isk"/>
+    <com.tencent.mm.plugin.newtips.NormalIconNewTipPreference
+        android:key="settings_more_safe"
+        android:path="more_sec_setting"
+        android:title="@string/iti"/>
+    <PreferenceSmallCategory/>
+    <Preference
+        android:key="settings_security_center"
+        android:title="@string/ixx"/>
+    <com.tencent.mm.ui.base.preference.TextPreference
+        android:key="settings_security_center_tip"
+        android:title="@string/ixy"/>
+</PreferenceScreen>

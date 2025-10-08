@@ -1,0 +1,22 @@
+package com.tencent.mm.ui.chatting.presenter;
+
+import com.tencent.mm.ui.chatting.gallery.MediaHistoryGalleryUI;
+
+/* loaded from: classes3.dex */
+public class o1 implements Runnable {
+
+    /* renamed from: d */
+    public final /* synthetic */ u1 f189968d;
+
+    public o1(u1 u1Var) {
+        this.f189968d = u1Var;
+    }
+
+    @Override // java.lang.Runnable
+    public void run() {
+        ox4.d dVar = this.f189968d.f190015d;
+        if (dVar != null) {
+            ((MediaHistoryGalleryUI) dVar).M6();
+        }
+    }
+}

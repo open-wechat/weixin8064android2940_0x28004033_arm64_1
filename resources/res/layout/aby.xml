@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minHeight="120dp">
+    <View
+        android:layout_gravity="center"
+        android:id="@+id/dtk"
+        android:background="@color/a4m"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:layout_marginTop="50dp"/>
+    <LinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/dtl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp">
+        <TextView
+            android:textSize="11dp"
+            android:textColor="@color/tk"
+            android:id="@+id/dti"
+            android:paddingLeft="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/c9f"/>
+        <com.tencent.mm.ui.widget.imageview.WeImageButton
+            android:id="@+id/dtj"
+            android:background="@null"
+            android:focusable="false"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/f"
+            android:layout_marginRight="@dimen/hx"
+            android:src="@raw/fav_capacity_foot_arrow"
+            app:btnIconColor="@color/eb"/>
+    </LinearLayout>
+</LinearLayout>

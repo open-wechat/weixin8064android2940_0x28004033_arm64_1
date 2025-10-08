@@ -1,0 +1,19 @@
+package com.tencent.mm.plugin.finder.megavideo.topstory.flow;
+
+/* loaded from: classes2.dex */
+public final class a0 extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ MegaVideoFlowLoader f113976d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public a0(MegaVideoFlowLoader megaVideoFlowLoader) {
+        super(0);
+        this.f113976d = megaVideoFlowLoader;
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        return new g0(this.f113976d);
+    }
+}

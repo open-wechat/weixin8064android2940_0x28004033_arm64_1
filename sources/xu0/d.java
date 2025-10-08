@@ -1,0 +1,6 @@
+package xu0;
+
+/* loaded from: classes9.dex */
+public interface d {
+    void a(boolean z16, Object... objArr);
+}

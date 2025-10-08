@@ -1,0 +1,23 @@
+package cm2;
+
+/* loaded from: classes2.dex */
+public final class k0 extends kotlin.jvm.internal.q implements di5.l {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ c75.s0 f25181d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public k0(c75.s0 s0Var) {
+        super(1);
+        this.f25181d = s0Var;
+    }
+
+    @Override // di5.l
+    public Object invoke(Object obj) {
+        boolean zBooleanValue = ((Boolean) obj).booleanValue();
+        Object obj2 = this.f25181d.f20435i;
+        kotlin.jvm.internal.o.e(obj2, "null cannot be cast to non-null type com.tencent.mm.plugin.finder.uniComments.storge.UniFeedComment");
+        ((fm2.i) obj2).f231792g = zBooleanValue;
+        return oh5.f0.f319900a;
+    }
+}

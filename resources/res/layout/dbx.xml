@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/hb">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp">
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/pvq"
+            android:background="@color/a9e"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            app:tabGravity="1"
+            app:tabIndicatorColor="@color/an"
+            app:tabIndicatorHeight="2dp"
+            app:tabMaxWidth="@dimen/d_"
+            app:tabMinWidth="34dp"
+            app:tabMode="1"
+            app:tabPaddingEnd="@dimen/dv"
+            app:tabPaddingStart="@dimen/dv"
+            app:tabRippleColor="@color/a9e"
+            app:tabSelectedTextColor="@color/an"
+            app:tabTextColor="@color/BW_100_Alpha_0_3"/>
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:layout_gravity="start|center_vertical"
+            android:id="@+id/pvo"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="10dp"
+            android:src="@raw/icons_filled_close"
+            android:contentDescription="@string/b9a"
+            app:iconColor="@color/an"/>
+    </FrameLayout>
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/pvp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

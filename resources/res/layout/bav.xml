@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/q2"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/i9"
+    style="@style/ja">
+    <TextView
+        android:id="@+id/hjn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/j2"
+        android:maxLines="2"
+        android:layout_centerVertical="true"
+        style="@style/j3"/>
+</RelativeLayout>

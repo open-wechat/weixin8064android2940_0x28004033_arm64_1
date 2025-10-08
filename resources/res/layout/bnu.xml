@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="top|center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/ayx"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.plugin.webview.ui.tools.browser.view.BrowserIconImageView
+        android:id="@+id/ayw"
+        android:layout_width="@dimen/dj"
+        android:layout_height="@dimen/dj"
+        android:src="@drawable/icon"
+        android:importantForAccessibility="no"/>
+    <TextView
+        android:textSize="@dimen/ja"
+        android:textColor="@color/BW_0_Alpha_0_5"
+        android:ellipsize="end"
+        android:gravity="top|center_horizontal"
+        android:id="@+id/az1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/bl"
+        android:layout_marginTop="@dimen/bl"
+        android:layout_marginRight="@dimen/bl"
+        android:maxLines="2"
+        android:lines="2"
+        android:includeFontPadding="false"
+        android:importantForAccessibility="no"/>
+</LinearLayout>

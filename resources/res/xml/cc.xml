@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res-auto">
+    <PreferenceTitleCategory android:key="settings_netstat_info"/>
+    <Preference
+        android:key="settings_netstat_mobile"
+        android:layout="@layout/byv"
+        android:title="@string/itv"/>
+    <com.tencent.mm.plugin.setting.ui.setting.NetStatPreference
+        android:key="settings_netstat_mobile_detail"
+        android:layout="@layout/byv"
+        android:srcType="0"/>
+    <PreferenceCategory/>
+    <Preference
+        android:key="settings_netstat_wifi"
+        android:layout="@layout/byv"
+        android:title="@string/itz"/>
+    <com.tencent.mm.plugin.setting.ui.setting.NetStatPreference
+        android:key="settings_netstat_wifi_detail"
+        android:layout="@layout/byv"
+        android:srcType="1"/>
+    <Preference
+        android:key="settings_netstat_tip"
+        android:layout="@layout/c0d"
+        android:title="@string/izz"/>
+</PreferenceScreen>

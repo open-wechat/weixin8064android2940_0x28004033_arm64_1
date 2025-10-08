@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/eee"
+    android:background="@drawable/y9"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/d7">
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@+id/eef"
+        android:layout_width="@dimen/cs"
+        android:layout_height="@dimen/cs"
+        android:layout_marginStart="@dimen/xh"/>
+    <TextView
+        android:textSize="@dimen/j4"
+        android:textColor="@color/aay"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/eeg"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="原作者：今天也是开心的一天"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/bl"
+        android:layout_marginEnd="@dimen/c9"/>
+</LinearLayout>

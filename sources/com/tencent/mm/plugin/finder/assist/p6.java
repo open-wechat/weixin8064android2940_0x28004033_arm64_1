@@ -1,0 +1,76 @@
+package com.tencent.mm.plugin.finder.assist;
+
+import android.content.Intent;
+import com.tencent.mm.autogen.mmdata.rpt.FinderBroadcastEidClickStruct;
+import com.tencent.mm.plugin.messenger.foundation.PluginMessengerFoundation;
+import com.tencent.mm.ui.qc;
+import java.util.ArrayList;
+import org.json.JSONException;
+import org.json.JSONObject;
+import wq4.al2;
+import wq4.er2;
+
+/* loaded from: classes9.dex */
+public final class p6 implements qc {
+
+    /* renamed from: d */
+    public final /* synthetic */ er2 f96982d;
+
+    /* renamed from: e */
+    public final /* synthetic */ al2 f96983e;
+
+    public p6(er2 er2Var, al2 al2Var) {
+        this.f96982d = er2Var;
+        this.f96983e = al2Var;
+    }
+
+    @Override // com.tencent.mm.ui.qc
+    public final void mmOnActivityResult(int i16, int i17, Intent intent) throws JSONException {
+        String string;
+        String string2;
+        String string3;
+        er2 er2Var = this.f96982d;
+        if (i17 != -1) {
+            com.tencent.mm.sdk.platformtools.m2.j("Finder.FinderShareManager", "shareFinderLiveThemeToConversation: share finder live theme theme_id=" + er2Var.f398438g + " cancel", null);
+            return;
+        }
+        ArrayList<String> stringArrayListExtra = intent != null ? intent.getStringArrayListExtra("SendMsgUsernames") : null;
+        if (stringArrayListExtra == null) {
+            stringArrayListExtra = new ArrayList<>(0);
+        }
+        com.tencent.mm.sdk.platformtools.m2.j("Finder.FinderShareManager", "shareFinderLiveThemeToConversation: share finder live theme theme_id=" + er2Var.f398438g + " to " + stringArrayListExtra, null);
+        ((PluginMessengerFoundation) bv4.n0.c(PluginMessengerFoundation.class)).da().h(stringArrayListExtra);
+        FinderBroadcastEidClickStruct finderBroadcastEidClickStruct = new FinderBroadcastEidClickStruct();
+        finderBroadcastEidClickStruct.f53678d = System.currentTimeMillis();
+        finderBroadcastEidClickStruct.u("");
+        finderBroadcastEidClickStruct.p("");
+        finderBroadcastEidClickStruct.B("");
+        finderBroadcastEidClickStruct.y("");
+        al2 al2Var = this.f96983e;
+        if (al2Var == null || (string = al2Var.getString(0)) == null) {
+            string = "";
+        }
+        finderBroadcastEidClickStruct.w(string);
+        finderBroadcastEidClickStruct.r(al2Var != null ? al2Var.getString(1) : null);
+        if (al2Var == null || (string2 = Integer.valueOf(al2Var.getInteger(5)).toString()) == null) {
+            string2 = "";
+        }
+        finderBroadcastEidClickStruct.q(string2);
+        if (al2Var == null || (string3 = al2Var.getString(2)) == null) {
+            string3 = "";
+        }
+        finderBroadcastEidClickStruct.A(string3);
+        finderBroadcastEidClickStruct.x("");
+        finderBroadcastEidClickStruct.v("");
+        finderBroadcastEidClickStruct.s("square_topic_page_share_success");
+        JSONObject jSONObject = new JSONObject();
+        jSONObject.put("share_type", 1);
+        jSONObject.put("share_username", com.tencent.mm.sdk.platformtools.x8.c1(stringArrayListExtra, "#"));
+        String string4 = jSONObject.toString();
+        kotlin.jvm.internal.o.f(string4, "toString(...)");
+        finderBroadcastEidClickStruct.t(wk5.i0.r(string4, ",", ";", false));
+        finderBroadcastEidClickStruct.z(((com.tencent.mm.feature.finder.live.v4) ((s00.x0) bv4.n0.c(s00.x0.class))).Md());
+        finderBroadcastEidClickStruct.k();
+        ((fk2.f3) ((pp2.j9) bv4.n0.c(pp2.j9.class))).Dg(finderBroadcastEidClickStruct);
+    }
+}

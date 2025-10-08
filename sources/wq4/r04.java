@@ -1,0 +1,9 @@
+package wq4;
+
+/* loaded from: classes2.dex */
+public class r04 extends com.tencent.mm.protobuf.e {
+    public r04() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "object_id", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(2, "position_num", 2, false, 0)});
+        this.__printBytes = true;
+    }
+}

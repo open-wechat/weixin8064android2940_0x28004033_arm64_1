@@ -1,0 +1,28 @@
+package com.tencent.mm.plugin.appbrand.jsapi.audio;
+
+import java.util.Iterator;
+
+/* loaded from: classes5.dex */
+public class j implements Iterator {
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f74740d = 0;
+
+    public j(k kVar, i iVar) {
+    }
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.f74740d < 1;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        int i16 = this.f74740d;
+        this.f74740d = i16 + 1;
+        if (i16 == 0) {
+            return h.INSTANCE;
+        }
+        throw new IndexOutOfBoundsException("No more elements, total count: 1");
+    }
+}

@@ -1,0 +1,9 @@
+package wq4;
+
+/* loaded from: classes2.dex */
+public class hs5 extends com.tencent.mm.protobuf.e {
+    public hs5() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "appid", 1, false, null), com.tencent.mm.protobuf.j.c(2, "nickname", 1, false, null)});
+        this.__printBytes = true;
+    }
+}

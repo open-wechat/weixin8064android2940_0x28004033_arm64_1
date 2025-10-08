@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:background="@color/aiw"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:foreground="?attr/ih">
+        <ImageView
+            android:id="@+id/hmq"
+            android:visibility="gone"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/ah2"
+            android:contentDescription="logo"/>
+        <TextView
+            android:textSize="12sp"
+            android:gravity="center"
+            android:id="@+id/oq5"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="NULL"
+            android:layout_toRightOf="@+id/hmq"
+            android:layout_centerVertical="true"/>
+        <TextView
+            android:textSize="12sp"
+            android:gravity="right"
+            android:id="@+id/ony"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="5dp"
+            android:text="NULL"
+            android:layout_toRightOf="@+id/oq5"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/hyl"
+        android:visibility="visible"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content">
+        <include layout="@layout/b2t"/>
+    </RelativeLayout>
+</RelativeLayout>

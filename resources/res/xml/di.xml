@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res-auto">
+    <CheckBoxPreference
+        android:defaultValue="false"
+        android:key="settings_mutual_interaction_switch"
+        android:summary="@string/o9b"
+        android:title="@string/o9g"/>
+    <PreferenceSmallCategory/>
+    <com.tencent.mm.ui.base.preference.ButtonPreference
+        android:btn_title="@string/o91"
+        android:key="settings_clear_all_msg"
+        android:title_color="@color/Red_100"/>
+</PreferenceScreen>

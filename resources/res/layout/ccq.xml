@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textAppearance="@style/kc"
+    android:textColor="@color/a0c"
+    android:ellipsize="marquee"
+    android:gravity="center"
+    android:background="@null"
+    android:paddingLeft="20dp"
+    android:paddingRight="20dp"
+    android:clickable="false"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/ik"
+    android:checkMark="@drawable/axu"
+    android:maxHeight="48dp"
+    android:minHeight="48dp"
+    android:text="@string/knh"/>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_width="@dimen/dj"
+        android:layout_height="@dimen/dj"
+        android:layout_marginTop="@dimen/db"
+        android:layout_marginBottom="@dimen/cz"
+        android:src="@raw/wechat_pay_medium"
+        app:iconColor="@color/Brand_100"/>
+    <TextView
+        android:textSize="17dp"
+        android:textColor="@color/abw"
+        android:gravity="center"
+        android:id="@+id/sof"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/n_b"/>
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/abw"
+        android:gravity="center"
+        android:id="@+id/sod"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/cn"
+        android:text="@string/n_a"/>
+</LinearLayout>

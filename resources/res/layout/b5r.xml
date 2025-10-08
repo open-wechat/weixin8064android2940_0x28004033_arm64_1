@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.plugin.finder.view.FinderPostFooter
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:id="@+id/eat"
+        android:background="@color/b"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/dj">
+        <RelativeLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/dj">
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:id="@+id/ogr"
+                android:visibility="gone"
+                android:layout_width="@dimen/d7"
+                android:layout_height="@dimen/d7"
+                android:src="@raw/finder_outlined_tag"
+                android:layout_marginStart="@dimen/cz"
+                app:iconColor="@color/FG_0"/>
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:id="@+id/a5h"
+                android:visibility="gone"
+                android:layout_width="@dimen/d7"
+                android:layout_height="@dimen/d7"
+                android:src="@raw/finder_outline_at"
+                android:layout_toRightOf="@+id/ogr"
+                android:layout_marginStart="@dimen/cn"
+                app:iconColor="@color/FG_0"/>
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:id="@+id/n0r"
+                android:layout_width="@dimen/d7"
+                android:layout_height="@dimen/d7"
+                android:src="@raw/icons_outlined_emoji"
+                android:layout_alignParentRight="true"
+                android:layout_marginEnd="@dimen/cz"
+                app:iconColor="@color/FG_0"/>
+        </RelativeLayout>
+    </com.tencent.mm.plugin.finder.view.FinderPostFooter>
+</merge>

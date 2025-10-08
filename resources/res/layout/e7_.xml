@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.ui.widget.RoundCornerLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/t5e"
+    android:background="#804c4c4c"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/dv"
+    app:cornerRadius="@dimen/bn">
+    <TextView
+        android:textSize="@dimen/j4"
+        android:textColor="@color/BW_100_Alpha_0_8"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/t5g"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="@dimen/c6"
+        android:text="@string/ngb"
+        android:maxLines="1"
+        android:textAlignment="center"/>
+    <View
+        android:id="@+id/t5f"
+        android:background="@color/BW_100_Alpha_0_3"
+        android:layout_width="1dp"
+        android:layout_height="@dimen/ca"
+        android:layout_marginStart="@dimen/bn"/>
+    <com.tencent.mm.plugin.finder.thanksbutton.FinderThanksButton
+        android:id="@+id/t5h"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="-12dp"/>
+</com.tencent.mm.ui.widget.RoundCornerLinearLayout>

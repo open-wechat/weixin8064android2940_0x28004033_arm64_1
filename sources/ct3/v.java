@@ -1,0 +1,28 @@
+package ct3;
+
+import com.tencent.mm.plugin.sns.ad.landingpage.ui.activity.DynamicCanvasPageUI;
+import com.tencent.mm.plugin.sns.ui.monitor.SnsMethodCalculate;
+
+/* loaded from: classes4.dex */
+public final class v extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ DynamicCanvasPageUI f205937d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public v(DynamicCanvasPageUI dynamicCanvasPageUI) {
+        super(0);
+        this.f205937d = dynamicCanvasPageUI;
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        SnsMethodCalculate.markStartTimeMs("invoke", "com.tencent.mm.plugin.sns.ad.landingpage.ui.activity.DynamicCanvasPageUI$parseData$6");
+        SnsMethodCalculate.markStartTimeMs("invoke", "com.tencent.mm.plugin.sns.ad.landingpage.ui.activity.DynamicCanvasPageUI$parseData$6");
+        qs3.j.a(this.f205937d.v4().F());
+        SnsMethodCalculate.markEndTimeMs("invoke", "com.tencent.mm.plugin.sns.ad.landingpage.ui.activity.DynamicCanvasPageUI$parseData$6");
+        oh5.f0 f0Var = oh5.f0.f319900a;
+        SnsMethodCalculate.markEndTimeMs("invoke", "com.tencent.mm.plugin.sns.ad.landingpage.ui.activity.DynamicCanvasPageUI$parseData$6");
+        return f0Var;
+    }
+}

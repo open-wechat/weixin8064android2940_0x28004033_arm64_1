@@ -1,0 +1,164 @@
+package com.tencent.mm.boot.svg.code.drawable;
+
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.os.Looper;
+import com.tencent.mm.svg.WeChatSVGRenderC2Java;
+import ev4.c;
+
+/* loaded from: classes12.dex */
+public class text_state_default_image_11_filled_colorful extends c {
+    private final int width = 400;
+    private final int height = 640;
+
+    @Override // ev4.c
+    public int doCommand(int i16, Object... objArr) {
+        if (i16 == 0) {
+            return 400;
+        }
+        if (i16 == 1) {
+            return 640;
+        }
+        if (i16 != 2) {
+            return 0;
+        }
+        Canvas canvas = (Canvas) objArr[0];
+        Looper looper = (Looper) objArr[1];
+        Matrix matrixInstanceMatrix = c.instanceMatrix(looper);
+        float[] fArrInstanceMatrixArray = c.instanceMatrixArray(looper);
+        Paint paintInstancePaint = c.instancePaint(looper);
+        paintInstancePaint.setFlags(385);
+        paintInstancePaint.setStyle(Paint.Style.FILL);
+        Paint paintInstancePaint2 = c.instancePaint(looper);
+        paintInstancePaint2.setFlags(385);
+        paintInstancePaint2.setStyle(Paint.Style.STROKE);
+        paintInstancePaint.setColor(-16777216);
+        paintInstancePaint2.setStrokeWidth(1.0f);
+        paintInstancePaint2.setStrokeCap(Paint.Cap.BUTT);
+        paintInstancePaint2.setStrokeJoin(Paint.Join.MITER);
+        paintInstancePaint2.setStrokeMiter(4.0f);
+        paintInstancePaint2.setPathEffect(null);
+        canvas.save();
+        Paint paintInstancePaint3 = c.instancePaint(looper);
+        paintInstancePaint3.setFlags(385);
+        paintInstancePaint3.setStyle(Paint.Style.FILL);
+        Paint paintInstancePaint4 = c.instancePaint(looper);
+        paintInstancePaint4.setFlags(385);
+        paintInstancePaint4.setStyle(Paint.Style.STROKE);
+        paintInstancePaint3.setColor(-16777216);
+        paintInstancePaint4.setStrokeWidth(1.0f);
+        paintInstancePaint4.setStrokeCap(Paint.Cap.BUTT);
+        paintInstancePaint4.setStrokeJoin(Paint.Join.MITER);
+        paintInstancePaint4.setStrokeMiter(4.0f);
+        paintInstancePaint4.setPathEffect(null);
+        Path pathInstancePath = c.instancePath(looper);
+        c.instancePaint(paintInstancePaint3, looper).setColor(-1);
+        Path pathInstancePath2 = c.instancePath(looper);
+        pathInstancePath2.moveTo(0.0f, 0.0f);
+        pathInstancePath2.lineTo(400.0f, 0.0f);
+        pathInstancePath2.lineTo(400.0f, 640.0f);
+        pathInstancePath2.lineTo(0.0f, 640.0f);
+        pathInstancePath2.lineTo(0.0f, 0.0f);
+        pathInstancePath2.close();
+        float[] matrixFloatArray = c.setMatrixFloatArray(fArrInstanceMatrixArray, 1.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 1.0f);
+        matrixInstanceMatrix.reset();
+        matrixInstanceMatrix.setValues(matrixFloatArray);
+        WeChatSVGRenderC2Java.addPath(pathInstancePath, matrixInstanceMatrix, pathInstancePath2, true);
+        canvas.clipPath(pathInstancePath);
+        canvas.restore();
+        canvas.save();
+        Paint paintInstancePaint5 = c.instancePaint(paintInstancePaint, looper);
+        paintInstancePaint5.setColor(-1);
+        Path pathInstancePath3 = c.instancePath(looper);
+        pathInstancePath3.moveTo(0.0f, 0.0f);
+        pathInstancePath3.lineTo(400.0f, 0.0f);
+        pathInstancePath3.lineTo(400.0f, 640.0f);
+        pathInstancePath3.lineTo(0.0f, 640.0f);
+        pathInstancePath3.lineTo(0.0f, 0.0f);
+        pathInstancePath3.close();
+        canvas.drawPath(pathInstancePath3, paintInstancePaint5);
+        canvas.restore();
+        canvas.save();
+        Paint paintInstancePaint6 = c.instancePaint(paintInstancePaint, looper);
+        Path pathInstancePath4 = c.instancePath(looper);
+        pathInstancePath4.moveTo(-120.0f, 0.0f);
+        pathInstancePath4.lineTo(520.0f, 0.0f);
+        pathInstancePath4.lineTo(520.0f, 640.0f);
+        pathInstancePath4.lineTo(-120.0f, 640.0f);
+        pathInstancePath4.lineTo(-120.0f, 0.0f);
+        pathInstancePath4.close();
+        Paint paintInstancePaint7 = c.instancePaint(looper);
+        paintInstancePaint7.setFlags(385);
+        paintInstancePaint7.setStyle(Paint.Style.FILL);
+        Paint paintInstancePaint8 = c.instancePaint(looper);
+        paintInstancePaint8.setFlags(385);
+        paintInstancePaint8.setStyle(Paint.Style.STROKE);
+        paintInstancePaint7.setColor(-16777216);
+        paintInstancePaint8.setStrokeWidth(1.0f);
+        paintInstancePaint8.setStrokeCap(Paint.Cap.BUTT);
+        paintInstancePaint8.setStrokeJoin(Paint.Join.MITER);
+        paintInstancePaint8.setStrokeMiter(4.0f);
+        paintInstancePaint8.setPathEffect(null);
+        paintInstancePaint6.setColor(-13421773);
+        canvas.drawPath(pathInstancePath4, paintInstancePaint6);
+        canvas.restore();
+        canvas.saveLayerAlpha(null, 204, 31);
+        Paint paintInstancePaint9 = c.instancePaint(paintInstancePaint2, looper);
+        paintInstancePaint9.setColor(-1);
+        paintInstancePaint9.setStrokeWidth(0.3f);
+        Path pathInstancePath5 = c.instancePath(looper);
+        pathInstancePath5.moveTo(200.5f, 11.167999f);
+        pathInstancePath5.cubicTo(371.27417f, 11.167999f, 509.714f, 149.6293f, 509.714f, 320.43f);
+        pathInstancePath5.cubicTo(509.714f, 491.23068f, 371.27417f, 629.692f, 200.5f, 629.692f);
+        pathInstancePath5.cubicTo(29.725815f, 629.692f, -108.71399f, 491.23068f, -108.71399f, 320.43f);
+        pathInstancePath5.cubicTo(-108.71399f, 149.6293f, 29.725815f, 11.167999f, 200.5f, 11.167999f);
+        pathInstancePath5.close();
+        canvas.saveLayerAlpha(null, 12, 31);
+        canvas.drawPath(pathInstancePath5, c.instancePaint(paintInstancePaint9, looper));
+        canvas.restore();
+        Paint paintInstancePaint10 = c.instancePaint(paintInstancePaint2, looper);
+        paintInstancePaint10.setColor(-1);
+        paintInstancePaint10.setStrokeWidth(0.3f);
+        Path pathInstancePath6 = c.instancePath(looper);
+        pathInstancePath6.moveTo(200.5f, 79.89299f);
+        pathInstancePath6.cubicTo(333.3245f, 79.89299f, 441.0f, 187.58507f, 441.0f, 320.43f);
+        pathInstancePath6.cubicTo(441.0f, 453.2749f, 333.3245f, 560.967f, 200.5f, 560.967f);
+        pathInstancePath6.cubicTo(67.67551f, 560.967f, -40.0f, 453.2749f, -40.0f, 320.43f);
+        pathInstancePath6.cubicTo(-40.0f, 187.58507f, 67.67551f, 79.89299f, 200.5f, 79.89299f);
+        pathInstancePath6.close();
+        canvas.saveLayerAlpha(null, 20, 31);
+        canvas.drawPath(pathInstancePath6, c.instancePaint(paintInstancePaint10, looper));
+        canvas.restore();
+        Paint paintInstancePaint11 = c.instancePaint(paintInstancePaint2, looper);
+        paintInstancePaint11.setColor(-1);
+        paintInstancePaint11.setStrokeWidth(0.3f);
+        Path pathInstancePath7 = c.instancePath(looper);
+        pathInstancePath7.moveTo(200.5f, 148.618f);
+        pathInstancePath7.cubicTo(295.3748f, 148.618f, 372.286f, 225.54083f, 372.286f, 320.43f);
+        pathInstancePath7.cubicTo(372.286f, 415.31915f, 295.3748f, 492.242f, 200.5f, 492.242f);
+        pathInstancePath7.cubicTo(105.625206f, 492.242f, 28.714005f, 415.31915f, 28.714005f, 320.43f);
+        pathInstancePath7.cubicTo(28.714005f, 225.54083f, 105.625206f, 148.618f, 200.5f, 148.618f);
+        pathInstancePath7.close();
+        canvas.saveLayerAlpha(null, 23, 31);
+        canvas.drawPath(pathInstancePath7, c.instancePaint(paintInstancePaint11, looper));
+        canvas.restore();
+        Paint paintInstancePaint12 = c.instancePaint(paintInstancePaint2, looper);
+        paintInstancePaint12.setColor(-1);
+        paintInstancePaint12.setStrokeWidth(0.3f);
+        Path pathInstancePath8 = c.instancePath(looper);
+        pathInstancePath8.moveTo(200.498f, 217.31198f);
+        pathInstancePath8.cubicTo(257.42255f, 217.31198f, 303.569f, 263.4656f, 303.569f, 320.399f);
+        pathInstancePath8.cubicTo(303.569f, 377.33237f, 257.42255f, 423.486f, 200.498f, 423.486f);
+        pathInstancePath8.cubicTo(143.57346f, 423.486f, 97.427f, 377.33237f, 97.427f, 320.399f);
+        pathInstancePath8.cubicTo(97.427f, 263.4656f, 143.57346f, 217.31198f, 200.498f, 217.31198f);
+        pathInstancePath8.close();
+        canvas.saveLayerAlpha(null, 25, 31);
+        canvas.drawPath(pathInstancePath8, c.instancePaint(paintInstancePaint12, looper));
+        canvas.restore();
+        canvas.restore();
+        c.done(looper);
+        return 0;
+    }
+}

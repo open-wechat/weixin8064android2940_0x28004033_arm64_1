@@ -1,0 +1,26 @@
+package rr3;
+
+import android.animation.ValueAnimator;
+import android.view.View;
+import com.tencent.mm.plugin.sns.ui.monitor.SnsMethodCalculate;
+
+/* loaded from: classes2.dex */
+public final class j implements ValueAnimator.AnimatorUpdateListener {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ View f348790d;
+
+    public j(View view) {
+        this.f348790d = view;
+    }
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator it) {
+        SnsMethodCalculate.markStartTimeMs("onAnimationUpdate", "com.tencent.mm.plugin.sns.ad.helper.randompickcard.PickCardAnimBuilder$createPickedMaskFlipAnimSet$a2$1$1");
+        kotlin.jvm.internal.o.g(it, "it");
+        Object animatedValue = it.getAnimatedValue();
+        kotlin.jvm.internal.o.e(animatedValue, "null cannot be cast to non-null type kotlin.Float");
+        this.f348790d.setRotationY(((Float) animatedValue).floatValue());
+        SnsMethodCalculate.markEndTimeMs("onAnimationUpdate", "com.tencent.mm.plugin.sns.ad.helper.randompickcard.PickCardAnimBuilder$createPickedMaskFlipAnimSet$a2$1$1");
+    }
+}

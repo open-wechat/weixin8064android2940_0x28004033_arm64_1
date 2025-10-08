@@ -1,0 +1,49 @@
+package aq0;
+
+import android.view.View;
+import android.view.ViewGroup;
+import java.util.List;
+
+/* loaded from: classes6.dex */
+public final class k extends androidx.viewpager.widget.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final List f8694d;
+
+    public k(List tabs) {
+        kotlin.jvm.internal.o.g(tabs, "tabs");
+        this.f8694d = tabs;
+    }
+
+    @Override // androidx.viewpager.widget.a
+    public void destroyItem(ViewGroup container, int i16, Object any) {
+        kotlin.jvm.internal.o.g(container, "container");
+        kotlin.jvm.internal.o.g(any, "any");
+        container.removeView((View) any);
+    }
+
+    @Override // androidx.viewpager.widget.a
+    public int getCount() {
+        return this.f8694d.size();
+    }
+
+    @Override // androidx.viewpager.widget.a
+    public CharSequence getPageTitle(int i16) {
+        return ((dq0.n) this.f8694d.get(i16)).f215449a;
+    }
+
+    @Override // androidx.viewpager.widget.a
+    public Object instantiateItem(ViewGroup container, int i16) {
+        kotlin.jvm.internal.o.g(container, "container");
+        View view = ((dq0.n) this.f8694d.get(i16)).f215451c;
+        container.addView(view);
+        return view;
+    }
+
+    @Override // androidx.viewpager.widget.a
+    public boolean isViewFromObject(View view, Object any) {
+        kotlin.jvm.internal.o.g(view, "view");
+        kotlin.jvm.internal.o.g(any, "any");
+        return kotlin.jvm.internal.o.b(view, any);
+    }
+}

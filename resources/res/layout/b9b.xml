@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="148dp"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintTop_toTopOf="0">
+        <FrameLayout
+            android:id="@+id/mgs"
+            android:background="@drawable/yn"
+            android:layout_width="@dimen/d7"
+            android:layout_height="@dimen/d7">
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:layout_gravity="center"
+                android:layout_width="@dimen/c9"
+                android:layout_height="@dimen/cz"
+                android:src="@raw/icons_filled_arrow"
+                app:iconColor="@color/BW_70"/>
+        </FrameLayout>
+        <TextView
+            android:textSize="@dimen/j4"
+            android:textColor="@color/FG_0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/cn"
+            android:text="@string/cxb"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

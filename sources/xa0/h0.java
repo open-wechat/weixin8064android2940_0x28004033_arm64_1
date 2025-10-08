@@ -1,0 +1,6 @@
+package xa0;
+
+@cv4.b
+/* loaded from: classes5.dex */
+public final class h0 extends bv4.w implements a0 {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="kl">440dp</dimen>
+    <dimen name="ks">55%</dimen>
+    <dimen name="kt">80%</dimen>
+</resources>

@@ -1,0 +1,25 @@
+package gj4;
+
+/* loaded from: classes3.dex */
+public class f2 implements Runnable {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ String f247380d;
+
+    /* renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ m f247381e;
+
+    public f2(m mVar, String str) {
+        this.f247381e = mVar;
+        this.f247380d = str;
+    }
+
+    @Override // java.lang.Runnable
+    public void run() {
+        try {
+            this.f247381e.f247423a.evaluateJavascript("javascript:WeixinJSBridge._handleMessageFromWeixin(" + this.f247380d + ")", null);
+        } catch (Exception e16) {
+            com.tencent.mm.sdk.platformtools.m2.e("MicroMsg.JsApiHandler", "onGetMsgProofItems fail, ex = %s", e16.getMessage());
+        }
+    }
+}

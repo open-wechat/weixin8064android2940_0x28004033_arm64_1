@@ -1,0 +1,9 @@
+package wq4;
+
+/* loaded from: classes2.dex */
+public class ss0 extends com.tencent.mm.protobuf.e {
+    public ss0() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "collection_topic_id", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(2, "collection_name", 1, false, null), com.tencent.mm.protobuf.j.c(3, "collection_desc", 1, false, null), com.tencent.mm.protobuf.j.c(4, "cover_img_url", 1, false, null), com.tencent.mm.protobuf.j.c(5, "feed_count", 2, false, 0), com.tencent.mm.protobuf.j.c(6, "read_count", 2, false, 0), com.tencent.mm.protobuf.j.c(7, "feed_sort_id", 2, false, 0), com.tencent.mm.protobuf.j.c(8, "last_createtime", 2, false, 0), com.tencent.mm.protobuf.j.c(9, "next_object_id", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(10, "collection_type", 2, false, 0), com.tencent.mm.protobuf.j.c(11, "collection_enter_type", 2, false, 0), com.tencent.mm.protobuf.j.c(12, "feed_pos_id", 2, false, 0), com.tencent.mm.protobuf.j.c(13, "colletcion_buffer", 6, false, null), com.tencent.mm.protobuf.j.c(14, "high_priority_than_jump_info", 7, false, Boolean.FALSE), com.tencent.mm.protobuf.j.c(15, "category_id", 1, false, null), com.tencent.mm.protobuf.j.c(16, "collection_type_wording", 1, false, null), com.tencent.mm.protobuf.j.c(17, "is_landscape", 2, false, 0), com.tencent.mm.protobuf.j.c(18, "business_type", 2, false, 0), com.tencent.mm.protobuf.j.c(19, "member_zone_flag", 2, false, 0), com.tencent.mm.protobuf.j.b(20, "next_object_info", 8, false, jc2.class, null), com.tencent.mm.protobuf.j.c(21, "collection_topic_id_str", 1, false, null), com.tencent.mm.protobuf.j.c(22, "collection_topic_type", 2, false, 0), com.tencent.mm.protobuf.j.c(23, "collection_topic_buffer", 6, false, null), com.tencent.mm.protobuf.j.b(24, "play_history", 8, false, us0.class, null)});
+        this.__printBytes = true;
+    }
+}

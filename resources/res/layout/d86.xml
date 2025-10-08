@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.wallet_core.ui.MMScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:wallet="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/pf3"
+    android:background="@color/a_v"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:paddingTop="0dp"
+        style="@style/s9">
+        <TextView
+            android:autoLink="phone"
+            android:id="@+id/pex"
+            android:text="@string/kyd"
+            style="@style/sk"/>
+        <LinearLayout style="@style/sy">
+            <com.tencent.mm.wallet_core.ui.formview.WalletFormView
+                android:id="@+id/aec"
+                wallet:contentHint="@string/ky9"
+                wallet:titleText="@string/ky9"
+                style="@style/op"/>
+            <com.tencent.mm.wallet_core.ui.formview.WalletFormView
+                android:id="@+id/cqm"
+                android:visibility="gone"
+                wallet:contentHint="@string/khu"
+                wallet:titleText="@string/khz"
+                style="@style/si"/>
+            <com.tencent.mm.wallet_core.ui.formview.WalletFormView
+                android:id="@+id/cpz"
+                android:visibility="gone"
+                wallet:contentHint="@string/khr"
+                wallet:titleText="@string/khs"
+                style="@style/sh"/>
+            <com.tencent.mm.plugin.wallet_core.ui.view.WalletPhoneInputView
+                android:id="@+id/jn7"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                wallet:phoneHint="@string/kim"
+                wallet:phoneTitle="@string/kyb"/>
+        </LinearLayout>
+        <Button
+            android:id="@+id/kao"
+            android:layout_marginTop="15dp"
+            android:text="@string/ww"
+            style="@style/su"/>
+    </LinearLayout>
+</com.tencent.mm.wallet_core.ui.MMScrollView>

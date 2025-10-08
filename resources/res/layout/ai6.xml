@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/eee"
+    android:background="@drawable/y_"
+    android:paddingTop="@dimen/dv"
+    android:paddingBottom="@dimen/dv"
+    android:visibility="visible"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/cn">
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@+id/eef"
+        android:layout_width="@dimen/cn"
+        android:layout_height="@dimen/cn"
+        android:layout_marginStart="@dimen/dv"/>
+    <TextView
+        android:textSize="@dimen/j4"
+        android:textColor="@color/BW_F_Alpha_0_8"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/eeg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="原作者：今天也是开心的一天"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:layout_marginStart="@dimen/bl"/>
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_width="@dimen/dv"
+        android:layout_height="@dimen/cn"
+        android:src="@raw/icons_filled_arrow"
+        android:layout_marginStart="@dimen/bl"
+        android:layout_marginEnd="@dimen/c9"
+        app:iconColor="@color/BW_F_Alpha_0_8"/>
+</LinearLayout>

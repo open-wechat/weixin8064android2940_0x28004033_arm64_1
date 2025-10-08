@@ -1,0 +1,59 @@
+package com.tencent.mm.autogen.mmdata.rpt;
+
+import ql3.a;
+
+/* loaded from: classes14.dex */
+public final class FinderTraceActionStruct extends a {
+
+    /* renamed from: e, reason: collision with root package name */
+    public long f55098e;
+
+    /* renamed from: h, reason: collision with root package name */
+    public long f55101h;
+
+    /* renamed from: d, reason: collision with root package name */
+    public String f55097d = "";
+
+    /* renamed from: f, reason: collision with root package name */
+    public String f55099f = "";
+
+    /* renamed from: g, reason: collision with root package name */
+    public String f55100g = "";
+
+    @Override // ql3.a
+    public int g() {
+        return 19433;
+    }
+
+    @Override // ql3.a
+    public String m() {
+        StringBuffer stringBuffer = new StringBuffer();
+        stringBuffer.append(this.f55097d);
+        stringBuffer.append(",");
+        stringBuffer.append(this.f55098e);
+        stringBuffer.append(",");
+        stringBuffer.append(this.f55099f);
+        stringBuffer.append(",");
+        stringBuffer.append(this.f55100g);
+        stringBuffer.append(",");
+        stringBuffer.append(this.f55101h);
+        String string = stringBuffer.toString();
+        a(string);
+        return string;
+    }
+
+    @Override // ql3.a
+    public String n() {
+        StringBuffer stringBuffer = new StringBuffer("Action:");
+        stringBuffer.append(this.f55097d);
+        stringBuffer.append("\r\nActionTime:");
+        stringBuffer.append(this.f55098e);
+        stringBuffer.append("\r\nContextId:");
+        stringBuffer.append(this.f55099f);
+        stringBuffer.append("\r\nSessionId:");
+        stringBuffer.append(this.f55100g);
+        stringBuffer.append("\r\nInnerVersion:");
+        stringBuffer.append(this.f55101h);
+        return stringBuffer.toString();
+    }
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:id="@+id/bah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/hx"
+        android:layout_marginTop="@dimen/hf"
+        android:layout_marginRight="@dimen/hx"
+        android:layout_marginBottom="@dimen/hq"
+        android:text="@string/avl"
+        style="@style/dz"/>
+</LinearLayout>

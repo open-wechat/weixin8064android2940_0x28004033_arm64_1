@@ -1,0 +1,36 @@
+package com.tencent.mm.plugin.teenmode.ui;
+
+import android.content.Intent;
+import android.view.View;
+import java.util.ArrayList;
+import java.util.Collections;
+
+/* loaded from: classes.dex */
+public class z3 implements View.OnClickListener {
+
+    /* renamed from: d */
+    public final /* synthetic */ SettingsTeenModeMain f163296d;
+
+    public z3(SettingsTeenModeMain settingsTeenModeMain) {
+        this.f163296d = settingsTeenModeMain;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(view);
+        Object[] array = arrayList.toArray();
+        arrayList.clear();
+        ie0.a.b("com/tencent/mm/plugin/teenmode/ui/SettingsTeenModeMain$19", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V", this, array);
+        Intent intent = new Intent(this.f163296d, (Class<?>) SettingsTeenModeMainOther.class);
+        intent.putExtra("biz_type", 4);
+        SettingsTeenModeMain settingsTeenModeMain = this.f163296d;
+        ArrayList arrayList2 = new ArrayList();
+        arrayList2.add(intent);
+        Collections.reverse(arrayList2);
+        ie0.a.d(settingsTeenModeMain, arrayList2.toArray(), "com/tencent/mm/plugin/teenmode/ui/SettingsTeenModeMain$19", "onClick", "(Landroid/view/View;)V", "Undefined", "startActivity", "(Landroid/content/Intent;)V");
+        settingsTeenModeMain.startActivity((Intent) arrayList2.get(0));
+        ie0.a.f(settingsTeenModeMain, "com/tencent/mm/plugin/teenmode/ui/SettingsTeenModeMain$19", "onClick", "(Landroid/view/View;)V", "Undefined", "startActivity", "(Landroid/content/Intent;)V");
+        ie0.a.h(this, "com/tencent/mm/plugin/teenmode/ui/SettingsTeenModeMain$19", "android/view/View$OnClickListener", "onClick", "(Landroid/view/View;)V");
+    }
+}

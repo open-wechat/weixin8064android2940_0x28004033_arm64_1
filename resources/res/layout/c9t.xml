@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ilg"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dj"
+    style="@style/hb">
+    <TextView
+        android:textSize="15dp"
+        android:textColor="@color/a5n"
+        android:id="@+id/ili"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"/>
+</RelativeLayout>

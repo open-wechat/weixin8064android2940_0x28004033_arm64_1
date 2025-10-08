@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/pya"
+    android:background="@color/aaw"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:importantForAccessibility="no">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/pyl"
+        android:background="@drawable/ckr"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp">
+        <TextView
+            android:textSize="@dimen/h2"
+            android:textColor="@color/zx"
+            android:id="@+id/pyn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/lhc"/>
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:layout_width="8dp"
+            android:layout_height="6dp"
+            android:layout_marginRight="12dp"
+            android:src="@raw/wallet_down_arrow"
+            app:iconColor="@color/FG_0"/>
+    </LinearLayout>
+    <View style="@style/fh"/>
+    <include layout="@layout/de1"/>
+</LinearLayout>

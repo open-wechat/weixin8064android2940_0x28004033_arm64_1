@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.sns.ad.widget.countdown.PromotionBarLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="30dp">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="16dp"
+        android:textColor="@color/a4s"
+        android:id="@+id/kn"
+        android:maxWidth="76dp"
+        android:maxLines="1"
+        android:layout_alignBaseline="@+id/n2b"
+        android:layout_marginStart="6dp"
+        android:layout_alignParentStart="true"
+        app:autoSizeMaxTextSize="16dp"
+        app:autoSizeMinTextSize="1dp"
+        app:autoSizeTextType="0"
+        style="@style/fa"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/n2b"
+        android:maxWidth="80dp"
+        android:maxLines="1"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="4dp"
+        android:layout_toStartOf="@+id/km"
+        app:autoSizeMaxTextSize="12dp"
+        app:autoSizeMinTextSize="1dp"
+        app:autoSizeTextType="0"
+        style="@style/fa"/>
+    <com.tencent.mm.plugin.sns.ad.widget.countdown.CountDownTimerLayout
+        android:id="@+id/km"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="8dp"
+        android:layout_alignParentEnd="true"/>
+</com.tencent.mm.plugin.sns.ad.widget.countdown.PromotionBarLayout>

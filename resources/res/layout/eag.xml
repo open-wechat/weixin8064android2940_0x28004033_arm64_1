@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/tqh"
+        android:background="@color/a"
+        android:layout_width="@dimen/bj"
+        android:layout_height="match_parent"/>
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/FG_1"
+        android:ellipsize="end"
+        android:id="@+id/tqk"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dv"
+        android:layout_marginRight="@dimen/dv"
+        android:maxLines="2"
+        android:layout_weight="1"/>
+    <FrameLayout
+        android:id="@+id/tqj"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/tqg"
+            android:layout_width="@dimen/d7"
+            android:layout_height="@dimen/d7"
+            android:scaleType="centerCrop"/>
+        <com.tencent.mm.ui.widget.imageview.WeImageView
+            android:layout_gravity="center"
+            android:id="@+id/tqi"
+            android:visibility="gone"
+            android:layout_width="@dimen/cn"
+            android:layout_height="@dimen/cn"
+            android:src="@raw/shortvideo_play_btn"
+            app:iconColor="@color/an"/>
+    </FrameLayout>
+</LinearLayout>

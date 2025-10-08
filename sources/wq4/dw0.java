@@ -1,0 +1,12 @@
+package wq4;
+
+import com.tencent.live2.jsplugin.V2TXJSAdapterConstants;
+import com.tencent.thumbplayer.tplayer.plugins.report.TPReportKeys;
+
+/* loaded from: classes9.dex */
+public class dw0 extends com.tencent.mm.protobuf.e {
+    public dw0() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "feedId", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(2, "pageIndex", 2, false, 0), com.tencent.mm.protobuf.j.c(3, TPReportKeys.PlayerStep.PLAYER_BUFFERING_SCENE, 2, false, 0), com.tencent.mm.protobuf.j.c(4, "preloadBytes", 2, false, 0), com.tencent.mm.protobuf.j.c(5, "downloadedBytes", 2, false, 0), com.tencent.mm.protobuf.j.c(6, "fileBytes", 2, false, 0), com.tencent.mm.protobuf.j.c(7, "duration", 2, false, 0), com.tencent.mm.protobuf.j.c(8, "totalPlayTimeMs", 2, false, 0), com.tencent.mm.protobuf.j.c(9, "totalWaitTimeMs", 2, false, 0), com.tencent.mm.protobuf.j.c(10, "downloadSpeedKbps", 2, false, 0), com.tencent.mm.protobuf.j.b(11, "waitDetails", 8, true, yt2.class, null), com.tencent.mm.protobuf.j.c(12, "stopPlayTimestamp", 2, false, 0), com.tencent.mm.protobuf.j.c(13, "playPosition", 2, false, 0), com.tencent.mm.protobuf.j.c(14, "firstLoadTimeMs", 2, false, 0), com.tencent.mm.protobuf.j.c(15, "codingFormat", 1, false, null), com.tencent.mm.protobuf.j.c(16, "preloadStrategyId", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(17, "rttMs", 2, false, 0), com.tencent.mm.protobuf.j.c(18, "networkId", 2, false, 0), com.tencent.mm.protobuf.j.c(19, "svrIp", 1, false, null), com.tencent.mm.protobuf.j.c(20, "svrPort", 2, false, 0), com.tencent.mm.protobuf.j.c(21, "fileFormat", 1, false, null), com.tencent.mm.protobuf.j.c(22, "mega_video_id", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(23, "play_count", 2, false, 0), com.tencent.mm.protobuf.j.b(24, "download_speed", 8, false, wb0.class, null), com.tencent.mm.protobuf.j.c(25, "preload_max_bit_rate", 2, false, 0), com.tencent.mm.protobuf.j.c(26, "request_format", 1, false, null), com.tencent.mm.protobuf.j.c(27, "duration_ms", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(28, "position", 2, false, 0), com.tencent.mm.protobuf.j.c(29, "total_downloaded_bytes", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(30, "buffer_length_ms", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(31, V2TXJSAdapterConstants.PUSHER_KEY_FPS, 2, false, 0), com.tencent.mm.protobuf.j.c(32, "player_fps", 2, false, 0)});
+        this.__printBytes = true;
+    }
+}

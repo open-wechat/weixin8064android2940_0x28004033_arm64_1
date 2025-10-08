@@ -1,0 +1,14 @@
+package vj;
+
+import java.util.Iterator;
+
+/* loaded from: classes5.dex */
+public class e4 implements Iterable {
+    public e4(c4 c4Var) {
+    }
+
+    @Override // java.lang.Iterable
+    public Iterator iterator() {
+        return new d4(this, null);
+    }
+}

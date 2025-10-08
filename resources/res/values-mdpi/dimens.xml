@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="a2x">40dp</dimen>
+    <dimen name="a2y">42dp</dimen>
+    <dimen name="a2z">16dp</dimen>
+    <dimen name="a31">30dp</dimen>
+    <dimen name="a32">20dp</dimen>
+    <dimen name="a33">10dp</dimen>
+    <dimen name="a5c">60dp</dimen>
+    <dimen name="abm">70dp</dimen>
+</resources>

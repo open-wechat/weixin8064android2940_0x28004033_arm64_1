@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.wallet_core.ui.formview.WalletFormView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:wallet="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/aii"
+    wallet:infoIvVisibility="8"
+    wallet:layoutRes="@layout/d5d"
+    wallet:titleTvVisibility="8"
+    style="@style/f0"/>

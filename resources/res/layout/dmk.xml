@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/db">
+    <TableLayout
+        android:id="@+id/qzh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:shrinkColumns="1"
+        android:layout_centerVertical="true">
+        <TableRow android:gravity="center_vertical">
+            <ImageView
+                android:id="@+id/qzj"
+                android:layout_width="@dimen/cn"
+                android:layout_height="@dimen/cn"
+                app:layout_constraintBottom_toBottomOf="0"
+                app:layout_constraintStart_toStartOf="0"
+                app:layout_constraintTop_toTopOf="0"/>
+            <TextView
+                android:textSize="17dp"
+                android:textStyle="bold"
+                android:textColor="@color/t"
+                android:ellipsize="end"
+                android:id="@+id/qzk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:layout_marginStart="@dimen/bn"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBottom_toBottomOf="0"
+                app:layout_constraintHorizontal_bias="0"
+                app:layout_constraintHorizontal_chainStyle="2"
+                app:layout_constraintStart_toEndOf="@+id/qzj"
+                app:layout_constraintTop_toTopOf="0"/>
+            <TextView
+                android:textSize="14dp"
+                android:textColor="@color/UN_BW_0_Alpha_0_3"
+                android:id="@+id/qzi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/m3s"
+                android:layout_marginStart="@dimen/dv"
+                app:layout_constraintBottom_toBottomOf="0"
+                app:layout_constraintStart_toEndOf="@+id/qzk"
+                app:layout_constraintTop_toTopOf="0"/>
+            <com.tencent.mm.ui.widget.imageview.WeImageView
+                android:layout_width="@dimen/c8"
+                android:layout_height="@dimen/cs"
+                android:src="@raw/icons_outlined_arrow"
+                app:iconColor="@color/UN_BW_0_Alpha_0_3"
+                app:layout_constraintBottom_toBottomOf="0"
+                app:layout_constraintStart_toEndOf="@+id/qzi"
+                app:layout_constraintTop_toTopOf="0"/>
+        </TableRow>
+    </TableLayout>
+</RelativeLayout>

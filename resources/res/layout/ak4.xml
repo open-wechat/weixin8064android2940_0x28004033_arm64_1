@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tencent.mm.plugin.finder.feed.FinderGridRcLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/eh1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/eh2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+    <com.tencent.mm.ui.widget.imageview.WeImageView
+        android:layout_gravity="start|top"
+        android:id="@+id/h86"
+        android:visibility="gone"
+        android:layout_width="@dimen/cn"
+        android:layout_height="@dimen/cn"
+        android:layout_margin="@dimen/c9"
+        android:src="@raw/icons_filled_album"
+        app:iconColor="@color/an"/>
+</com.tencent.mm.plugin.finder.feed.FinderGridRcLayout>

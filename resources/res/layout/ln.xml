@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/n6">
+    <ListView
+        android:id="@+id/ar8"
+        android:background="@color/ew"
+        style="@style/js"/>
+    <TextView
+        android:id="@+id/dfo"
+        android:visibility="gone"
+        style="@style/iw"/>
+</LinearLayout>

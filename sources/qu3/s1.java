@@ -1,0 +1,27 @@
+package qu3;
+
+import com.tencent.mm.plugin.sns.ui.monitor.SnsMethodCalculate;
+
+/* loaded from: classes3.dex */
+public class s1 implements mx3.e0 {
+    public s1(String str) {
+    }
+
+    @Override // mx3.e0
+    public void b(String str) {
+        SnsMethodCalculate.markStartTimeMs("onDownloaded", "com.tencent.mm.plugin.sns.ad.timeline.helper.TimeLineAdPreloadHelper$3");
+        SnsMethodCalculate.markEndTimeMs("onDownloaded", "com.tencent.mm.plugin.sns.ad.timeline.helper.TimeLineAdPreloadHelper$3");
+    }
+
+    @Override // mx3.e0
+    public void c() {
+        SnsMethodCalculate.markStartTimeMs("onStartDownload", "com.tencent.mm.plugin.sns.ad.timeline.helper.TimeLineAdPreloadHelper$3");
+        SnsMethodCalculate.markEndTimeMs("onStartDownload", "com.tencent.mm.plugin.sns.ad.timeline.helper.TimeLineAdPreloadHelper$3");
+    }
+
+    @Override // mx3.e0
+    public void d() {
+        SnsMethodCalculate.markStartTimeMs("onDownloadError", "com.tencent.mm.plugin.sns.ad.timeline.helper.TimeLineAdPreloadHelper$3");
+        SnsMethodCalculate.markEndTimeMs("onDownloadError", "com.tencent.mm.plugin.sns.ad.timeline.helper.TimeLineAdPreloadHelper$3");
+    }
+}

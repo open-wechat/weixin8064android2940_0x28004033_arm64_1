@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android1="http://schemas.android.com/apk/res/android" xmlns:android="http://schemas.android.com/apk/res-auto">
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.AddFriendSearchPreference android:key="find_friends_by_input"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.AddFriendItemPreference
+        android:icon="@raw/scan_regular"
+        android:iconColor="@color/Indigo_100"
+        android:key="find_friends_by_qrcode"
+        android:summary="@string/cft"
+        android:title="@string/cfs"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.AddFriendItemPreference
+        android:icon="@raw/phone_rectangle_regular"
+        android:iconColor="@color/Brand_100"
+        android:key="find_friends_by_other_way"
+        android:summary="@string/cfr"
+        android:title="@string/cfq"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.AddFriendItemPreference
+        android:icon="@raw/radar_regular"
+        android:iconColor="@color/Purple_100"
+        android:key="find_friends_by_radar"
+        android:summary="@string/cfv"
+        android:title="@string/cfu"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.AddFriendItemPreference
+        android:icon="@raw/email_regular"
+        android:iconColor="@color/Indigo_100"
+        android:key="find_friends_by_invite"
+        android:summary="@string/cfn"
+        android:title="@string/cfm"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.AddFriendItemPreference
+        android:icon="@raw/enterprisewechat_filled_colorful"
+        android:key="find_friends_by_ww"
+        android:summary="@string/cs"
+        android:title="@string/ct"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.AddFriendItemPreference
+        android:icon="@raw/person_2_regular"
+        android:iconColor="@color/Brand_100"
+        android:key="find_friends_create_pwdgroup"
+        android:summary="@string/cfy"
+        android:title="@string/cfx"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.BottomAddFriendItemPreference
+        android:icon="@raw/subscriptions_regular"
+        android:iconColor="@color/Indigo_100"
+        android:key="find_friends_by_web"
+        android:summary="@string/cfw"
+        android:title="@string/c5z"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.BottomAddFriendItemPreference
+        android:icon="@raw/icon_add_more_friends_brand_service"
+        android:key="find_friends_by_brand_service"
+        android:summary="@string/ndj"
+        android:title="@string/ndi"/>
+    <com.tencent.mm.plugin.subapp.ui.pluginapp.QRCodeFooterPreference android:key="find_friends_bottom_qr_code_info"/>
+</PreferenceScreen>

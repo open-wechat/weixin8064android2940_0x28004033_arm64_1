@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:importantForAccessibility="no">
+    <LinearLayout
+        android:id="@+id/qbz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/dgp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/qc0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/dgp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/qc1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/dgp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/qc2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/dgp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/qc3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/dgp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/qc4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/dgp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/qc5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/dgp"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.tencent.mm.plugin.finder.widget.record.EdgeTransparentView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:edge_position="0x4"
+        app:edge_width="50dp">
+        <com.tencent.mm.plugin.game.chatroom.view.ChatMemberListView
+            android:id="@+id/bgb"
+            android:scrollbars="none"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="@dimen/dv"
+            android:layout_marginTop="12dp"
+            android:overScrollMode="never"/>
+    </com.tencent.mm.plugin.finder.widget.record.EdgeTransparentView>
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/nv8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dv"
+        android:layout_marginRight="@dimen/dv"
+        app:tabBackground="@color/a9e"
+        app:tabGravity="1"
+        app:tabIndicatorHeight="0dp"
+        app:tabMaxWidth="200dp"
+        app:tabMinWidth="20dp"
+        app:tabMode="0"
+        app:tabPaddingEnd="@dimen/dv"
+        app:tabPaddingStart="@dimen/dv"
+        app:tabRippleColor="@color/a9e"
+        app:tabSelectedTextColor="@color/BW_100_Alpha_0_8"
+        app:tabTextAppearance="@style/hj"
+        app:tabTextColor="@color/BW_100_Alpha_0_5"/>
+</LinearLayout>

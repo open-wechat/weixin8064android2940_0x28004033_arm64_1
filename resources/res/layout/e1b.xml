@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/d1">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="@dimen/h2"
+            android:textColor="@color/agu"
+            android:gravity="center"
+            android:id="@+id/obc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/g9e"
+            android:layout_weight="1"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/tg7"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="@dimen/h2"
+                android:textColor="@color/Link_100"
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="@dimen/bl"
+                android:text="@string/nxs"/>
+        </LinearLayout>
+    </LinearLayout>
+    <com.tencent.mm.plugin.label.ui.widget.MMLabelPanel
+        android:id="@+id/tb7"
+        android:paddingTop="@dimen/c9"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:horizontalSpacing="@dimen/j3"
+        app:verticalSpacing="@dimen/j3"/>
+</LinearLayout>

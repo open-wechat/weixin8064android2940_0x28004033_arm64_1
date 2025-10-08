@@ -1,0 +1,14 @@
+package x11;
+
+import android.graphics.Bitmap;
+
+/* loaded from: classes8.dex */
+public class g implements w11.j {
+    public g(h hVar) {
+    }
+
+    @Override // w11.j
+    public void a(w11.i iVar, String str, Bitmap bitmap) {
+        iVar.invalidate();
+    }
+}

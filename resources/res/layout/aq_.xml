@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/qtp"
+    android:background="@color/c"
+    android:paddingLeft="@dimen/cn"
+    android:paddingRight="@dimen/cn"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/dg3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ProgressBar
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/lbi"
+            android:layout_width="@dimen/cz"
+            android:layout_height="@dimen/cz"
+            android:layout_marginTop="@dimen/c6"
+            android:indeterminateDrawable="@drawable/avj"/>
+        <TextView
+            android:textSize="@dimen/h2"
+            android:textColor="@color/a0c"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/m2g"
+            android:paddingTop="@dimen/c6"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/cuw"/>
+    </FrameLayout>
+    <FrameLayout
+        android:orientation="vertical"
+        android:id="@+id/qw8"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:enableFooterFollowWhenNoMoreData="true"
+        app:enableLoadMoreWhenContentNotFull="true"
+        app:enableRefresh="false">
+        <com.tencent.mm.view.recyclerview.WxRecyclerView
+            android:id="@+id/qto"
+            android:descendantFocusability="blocksDescendants"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </FrameLayout>
+</RelativeLayout>

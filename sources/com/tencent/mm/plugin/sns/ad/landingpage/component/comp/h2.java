@@ -1,0 +1,7 @@
+package com.tencent.mm.plugin.sns.ad.landingpage.component.comp;
+
+/* loaded from: classes4.dex */
+public final class h2 {
+    public h2(kotlin.jvm.internal.i iVar) {
+    }
+}

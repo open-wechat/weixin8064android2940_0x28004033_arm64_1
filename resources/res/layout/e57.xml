@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/d7"
+    android:layout_marginRight="@dimen/cn"
+    android:layout_centerVertical="true">
+    <View
+        android:id="@+id/tyh"
+        android:background="@drawable/d05"
+        android:layout_width="@dimen/cz"
+        android:layout_height="@dimen/cz"
+        android:layout_centerInParent="true"/>
+    <ImageView
+        android:id="@+id/tyg"
+        android:background="@drawable/d05"
+        android:layout_width="@dimen/cs"
+        android:layout_height="@dimen/cs"
+        android:scaleType="centerCrop"
+        android:layout_centerInParent="true"
+        android:clipToOutline="true"/>
+</RelativeLayout>

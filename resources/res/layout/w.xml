@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/c9">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="@dimen/j4"
+            android:textColor="@color/FG_0"
+            android:gravity="center_vertical"
+            android:id="@+id/c7b"
+            android:background="@color/BW_93"
+            android:paddingLeft="@dimen/c9"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/db"
+            android:text="@string/cpi"/>
+        <include layout="@layout/cyw"/>
+        <FrameLayout
+            android:id="@+id/mvg"
+            android:paddingTop="2dp"
+            android:paddingBottom="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="52dp">
+            <include layout="@layout/cys"/>
+        </FrameLayout>
+        <View
+            android:id="@+id/nfg"
+            android:background="@color/BW_90"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/x9"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="52dp"/>
+        <include
+            android:id="@+id/dfg"
+            android:visibility="gone"
+            layout="@layout/cyt"/>
+    </LinearLayout>
+    <View
+        android:id="@+id/dz8"
+        android:background="@color/m9"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

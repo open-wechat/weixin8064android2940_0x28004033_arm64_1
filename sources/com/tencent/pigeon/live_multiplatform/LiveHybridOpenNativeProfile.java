@@ -1,0 +1,103 @@
+package com.tencent.pigeon.live_multiplatform;
+
+import java.util.Arrays;
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.jvm.internal.i;
+import kotlin.jvm.internal.o;
+import ph5.c0;
+
+@Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0012\n\u0002\b\t\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0086\b\u0018\u0000 \u00152\u00020\u0001:\u0001\u0015B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u00a2\u0006\u0002\u0010\u0005J\t\u0010\t\u001a\u00020\u0003H\u00c6\u0003J\u000b\u0010\n\u001a\u0004\u0018\u00010\u0003H\u00c6\u0003J\u001f\u0010\u000b\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0003H\u00c6\u0001J\u0013\u0010\f\u001a\u00020\r2\b\u0010\u000e\u001a\u0004\u0018\u00010\u0001H\u00d6\u0003J\t\u0010\u000f\u001a\u00020\u0010H\u00d6\u0001J\u000e\u0010\u0011\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u0012J\t\u0010\u0013\u001a\u00020\u0014H\u00d6\u0001R\u0011\u0010\u0002\u001a\u00020\u0003\u00a2\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007R\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u00a2\u0006\b\n\u0000\u001a\u0004\b\b\u0010\u0007\u00a8\u0006\u0016"}, d2 = {"Lcom/tencent/pigeon/live_multiplatform/LiveHybridOpenNativeProfile;", "", "contactPBData", "", "feedPBData", "([B[B)V", "getContactPBData", "()[B", "getFeedPBData", "component1", "component2", "copy", "equals", "", "other", "hashCode", "", "toList", "", "toString", "", "Companion", "mm_auto_gen_release"}, k = 1, mv = {1, 9, 0}, xi = 48)
+/* loaded from: classes9.dex */
+public final /* data */ class LiveHybridOpenNativeProfile {
+
+    /* renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+    private final byte[] contactPBData;
+    private final byte[] feedPBData;
+
+    @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002\u00a2\u0006\u0002\u0010\u0002J\u0016\u0010\u0003\u001a\u00020\u00042\u000e\u0010\u0005\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u0006\u00a8\u0006\u0007"}, d2 = {"Lcom/tencent/pigeon/live_multiplatform/LiveHybridOpenNativeProfile$Companion;", "", "()V", "fromList", "Lcom/tencent/pigeon/live_multiplatform/LiveHybridOpenNativeProfile;", "list", "", "mm_auto_gen_release"}, k = 1, mv = {1, 9, 0}, xi = 48)
+    public static final class Companion {
+        private Companion() {
+        }
+
+        public /* synthetic */ Companion(i iVar) {
+            this();
+        }
+
+        public final LiveHybridOpenNativeProfile fromList(List<? extends Object> list) {
+            o.g(list, "list");
+            Object obj = list.get(0);
+            o.e(obj, "null cannot be cast to non-null type kotlin.ByteArray");
+            return new LiveHybridOpenNativeProfile((byte[]) obj, (byte[]) list.get(1));
+        }
+    }
+
+    public LiveHybridOpenNativeProfile(byte[] contactPBData, byte[] bArr) {
+        o.g(contactPBData, "contactPBData");
+        this.contactPBData = contactPBData;
+        this.feedPBData = bArr;
+    }
+
+    public static /* synthetic */ LiveHybridOpenNativeProfile copy$default(LiveHybridOpenNativeProfile liveHybridOpenNativeProfile, byte[] bArr, byte[] bArr2, int i16, Object obj) {
+        if ((i16 & 1) != 0) {
+            bArr = liveHybridOpenNativeProfile.contactPBData;
+        }
+        if ((i16 & 2) != 0) {
+            bArr2 = liveHybridOpenNativeProfile.feedPBData;
+        }
+        return liveHybridOpenNativeProfile.copy(bArr, bArr2);
+    }
+
+    /* renamed from: component1, reason: from getter */
+    public final byte[] getContactPBData() {
+        return this.contactPBData;
+    }
+
+    /* renamed from: component2, reason: from getter */
+    public final byte[] getFeedPBData() {
+        return this.feedPBData;
+    }
+
+    public final LiveHybridOpenNativeProfile copy(byte[] contactPBData, byte[] feedPBData) {
+        o.g(contactPBData, "contactPBData");
+        return new LiveHybridOpenNativeProfile(contactPBData, feedPBData);
+    }
+
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof LiveHybridOpenNativeProfile)) {
+            return false;
+        }
+        LiveHybridOpenNativeProfile liveHybridOpenNativeProfile = (LiveHybridOpenNativeProfile) other;
+        return o.b(this.contactPBData, liveHybridOpenNativeProfile.contactPBData) && o.b(this.feedPBData, liveHybridOpenNativeProfile.feedPBData);
+    }
+
+    public final byte[] getContactPBData() {
+        return this.contactPBData;
+    }
+
+    public final byte[] getFeedPBData() {
+        return this.feedPBData;
+    }
+
+    public int hashCode() {
+        int iHashCode = Arrays.hashCode(this.contactPBData) * 31;
+        byte[] bArr = this.feedPBData;
+        return iHashCode + (bArr == null ? 0 : Arrays.hashCode(bArr));
+    }
+
+    public final List<Object> toList() {
+        return c0.i(this.contactPBData, this.feedPBData);
+    }
+
+    public String toString() {
+        return "LiveHybridOpenNativeProfile(contactPBData=" + Arrays.toString(this.contactPBData) + ", feedPBData=" + Arrays.toString(this.feedPBData) + ')';
+    }
+
+    public /* synthetic */ LiveHybridOpenNativeProfile(byte[] bArr, byte[] bArr2, int i16, i iVar) {
+        this(bArr, (i16 & 2) != 0 ? null : bArr2);
+    }
+}

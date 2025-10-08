@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android1="http://schemas.android.com/apk/res/android" xmlns:android="http://schemas.android.com/apk/res-auto">
+    <CheckBoxPreference
+        android:key="still_notify_message_at_me_pref"
+        android:layout="@layout/byv"
+        android:title="@string/o60"/>
+    <CheckBoxPreference
+        android:key="still_notify_message_at_all_pref"
+        android:layout="@layout/byv"
+        android:title="@string/o5z"/>
+    <CheckBoxPreference
+        android:key="still_notify_message_announcement_pref"
+        android:layout="@layout/byv"
+        android:title="@string/o62"/>
+    <PreferenceTitleCategory android:title="@string/o5v"/>
+    <com.tencent.mm.chatroom.ui.preference.StillNotifyMessageManagerFollowMemberPreference
+        android:key="still_notify_message_follow_member"
+        android:layout="@layout/byv"
+        android:title=""/>
+    <PreferenceTitleCategory android:title="@string/o5x"/>
+</PreferenceScreen>

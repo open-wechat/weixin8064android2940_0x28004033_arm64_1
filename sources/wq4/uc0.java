@@ -1,0 +1,9 @@
+package wq4;
+
+/* loaded from: classes7.dex */
+public class uc0 extends com.tencent.mm.protobuf.e {
+    public uc0() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "order_id", 1, false, null), com.tencent.mm.protobuf.j.b(2, "shop_info", 8, false, gs5.class, null), com.tencent.mm.protobuf.j.b(3, "sku_list", 8, true, du5.class, null), com.tencent.mm.protobuf.j.b(4, "delivery_info", 8, false, qt5.class, null), com.tencent.mm.protobuf.j.c(5, oa.b.PRICE, 3, false, new Long(0L)), com.tencent.mm.protobuf.j.b(6, "sales_finder_info", 8, false, uh5.class, null), com.tencent.mm.protobuf.j.c(7, "order_state", 2, false, 0), com.tencent.mm.protobuf.j.c(8, "order_create_time", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(9, "order_close_time", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(10, "after_sales_state", 2, false, 0), com.tencent.mm.protobuf.j.c(11, "order_detail_json_list", 1, false, null), com.tencent.mm.protobuf.j.c(12, oa.b.INDEX, 1, false, null), com.tencent.mm.protobuf.j.c(13, "order_state_str", 1, false, null), com.tencent.mm.protobuf.j.c(14, "app_user_name", 1, false, null), com.tencent.mm.protobuf.j.c(15, "page_path", 1, false, null), com.tencent.mm.protobuf.j.c(16, "evaluation_status", 2, false, 0), com.tencent.mm.protobuf.j.c(17, "evaluation_page_path", 1, false, null), com.tencent.mm.protobuf.j.c(18, "evaluation_app_user_name", 1, false, null), com.tencent.mm.protobuf.j.c(19, "src_id", 2, false, 0), com.tencent.mm.protobuf.j.c(20, "price_type", 2, false, 0), com.tencent.mm.protobuf.j.c(21, "price_unit", 1, false, null), com.tencent.mm.protobuf.j.b(22, "price_info", 8, false, tt5.class, null), com.tencent.mm.protobuf.j.c(23, "total_product_cnt", 2, false, 0), com.tencent.mm.protobuf.j.b(24, "price_wording_part_list", 8, true, q05.class, null)});
+        this.__printBytes = true;
+    }
+}

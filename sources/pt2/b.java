@@ -1,0 +1,28 @@
+package pt2;
+
+import com.tencent.mm.plugin.gallery.picker.view.ImageCropUI;
+import com.tencent.mm.ui.widget.dialog.r3;
+
+/* loaded from: classes3.dex */
+public final class b extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ ImageCropUI f330618d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public b(ImageCropUI imageCropUI) {
+        super(0);
+        this.f330618d = imageCropUI;
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        ImageCropUI imageCropUI = this.f330618d;
+        r3 r3Var = imageCropUI.f130089t;
+        if (r3Var != null) {
+            r3Var.dismiss();
+        }
+        imageCropUI.finish();
+        return oh5.f0.f319900a;
+    }
+}

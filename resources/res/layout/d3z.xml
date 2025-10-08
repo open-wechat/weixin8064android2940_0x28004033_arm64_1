@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/ab0"
+        android:gravity="center"
+        android:id="@+id/p32"
+        android:background="#e64340"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:text="@string/g31"/>
+</FrameLayout>

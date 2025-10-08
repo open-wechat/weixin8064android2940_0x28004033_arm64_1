@@ -1,0 +1,24 @@
+package cg1;
+
+import android.content.DialogInterface;
+import com.tencent.mm.sdk.platformtools.m2;
+
+/* loaded from: classes14.dex */
+public class m0 implements DialogInterface.OnClickListener {
+
+    /* renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ n0 f23618d;
+
+    public m0(n0 n0Var) {
+        this.f23618d = n0Var;
+    }
+
+    @Override // android.content.DialogInterface.OnClickListener
+    public void onClick(DialogInterface dialogInterface, int i16) {
+        m2.j("MicroMsg.BackupMoveRecoverUI", "user click close. stop recover, backupState[%d].", Integer.valueOf(this.f23618d.f23620d));
+        com.tencent.mm.plugin.report.service.g0.INSTANCE.idkeyStat(485L, 44L, 1L, false);
+        bg1.d.i().j().c(11789, 5);
+        bg1.d.i().h().e();
+        bg1.d.i().j().e(true, true, -100);
+    }
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:id="@+id/nqm"
+        android:background="@drawable/asm"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/cz"
+        android:layout_marginStart="@dimen/cn">
+        <TextView
+            android:textSize="14dp"
+            android:id="@+id/nqn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:layout_centerInParent="true"
+            android:layout_marginStart="@dimen/dv"
+            android:layout_marginEnd="@dimen/dv"/>
+    </RelativeLayout>
+</FrameLayout>

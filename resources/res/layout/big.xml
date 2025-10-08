@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/gtb"
+    android:background="@drawable/bmn"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/j">
+    <com.tencent.mm.ui.MMImageView
+        android:id="@+id/mr9"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@raw/default_avatar"
+        android:scaleType="centerCrop"/>
+    <TextView
+        android:textSize="16dp"
+        android:textColor="@color/ab0"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/mr3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:singleLine="true"/>
+</LinearLayout>

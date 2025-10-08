@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_weight="1">
+    <TextView
+        android:id="@+id/obc"
+        android:layout_width="@dimen/f7"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/hq"
+        android:singleLine="true"
+        style="@style/ix"/>
+    <ImageView
+        android:id="@+id/h9o"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/j8"
+        android:src="@raw/card_photoicon"/>
+    <TextView
+        android:textColor="@color/vo"
+        android:ellipsize="end"
+        android:id="@+id/ns9"
+        android:singleLine="true"
+        style="@style/j0"/>
+</LinearLayout>

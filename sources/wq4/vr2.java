@@ -1,0 +1,9 @@
+package wq4;
+
+/* loaded from: classes2.dex */
+public class vr2 extends com.tencent.mm.protobuf.e {
+    public vr2() {
+        super(new com.tencent.mm.protobuf.j[]{com.tencent.mm.protobuf.j.c(1, "topic", 1, false, null), com.tencent.mm.protobuf.j.c(2, "topicId", 3, false, new Long(0L)), com.tencent.mm.protobuf.j.c(3, "feedCount", 2, false, 0), com.tencent.mm.protobuf.j.c(4, "topicNonceId", 1, false, null), com.tencent.mm.protobuf.j.c(5, "topicType", 2, false, 0), com.tencent.mm.protobuf.j.c(6, "followFlag", 2, false, 0), com.tencent.mm.protobuf.j.c(7, "coverUrl", 1, false, null), com.tencent.mm.protobuf.j.c(8, "friendFollowCount", 2, false, 0), com.tencent.mm.protobuf.j.c(9, "displayId", 2, false, 0), com.tencent.mm.protobuf.j.c(10, "canFollow", 2, false, 0), com.tencent.mm.protobuf.j.b(11, "music_info", 8, false, bb2.class, null), com.tencent.mm.protobuf.j.c(12, "onlineViewed", 2, false, 0), com.tencent.mm.protobuf.j.b(13, "followFeedInfo", 8, false, sr2.class, null), com.tencent.mm.protobuf.j.c(14, "feed_follow_permission_flag", 2, false, 0), com.tencent.mm.protobuf.j.b(15, "tmpl_info", 8, false, tq2.class, null), com.tencent.mm.protobuf.j.c(16, "disabledFlag", 2, false, 0), com.tencent.mm.protobuf.j.b(17, "event", 8, false, sw0.class, null), com.tencent.mm.protobuf.j.c(18, "read_count", 2, false, 0), com.tencent.mm.protobuf.j.c(19, "head_url", 1, false, null), com.tencent.mm.protobuf.j.b(20, "music_topic", 8, false, jb2.class, null), com.tencent.mm.protobuf.j.b(21, "hash_tag_info", 8, false, ur2.class, null), com.tencent.mm.protobuf.j.b(22, "music_mv_topic", 8, false, db2.class, null), com.tencent.mm.protobuf.j.b(23, "words_topic_ext", 8, false, du2.class, null), com.tencent.mm.protobuf.j.b(24, "video_template_info", 8, false, wt2.class, null), com.tencent.mm.protobuf.j.b(27, "collection_info", 8, false, ss0.class, null)});
+        this.__printBytes = true;
+    }
+}

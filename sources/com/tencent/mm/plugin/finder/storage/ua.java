@@ -1,0 +1,20 @@
+package com.tencent.mm.plugin.finder.storage;
+
+/* loaded from: classes6.dex */
+public final class ua extends kotlin.jvm.internal.q implements di5.a {
+
+    /* renamed from: d, reason: collision with root package name */
+    public static final ua f120498d = new ua();
+
+    public ua() {
+        super(0);
+    }
+
+    @Override // di5.a
+    public Object invoke() {
+        r32.a aVar = new r32.a(1, "\u62c7\u6307\u8d5e\u5217\u8868\u5f00\u5173", null);
+        o32.g.d(aVar, iw1.d0.clicfg_finder_finger_like_switch, false, 2, null);
+        aVar.a("FINDER_FINGER_LIKE_SWITCH", ph5.c0.i(0, 1), ph5.c0.i("\u5173\u95ed", "\u6253\u5f00"));
+        return aVar;
+    }
+}
